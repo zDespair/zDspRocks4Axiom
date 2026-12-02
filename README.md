@@ -14,3 +14,9 @@ Gerador de rochas e montanhas para o Axiom. Adiciona a ferramenta Rock Formation
 Fabric only. Client-side.
 
 ![Presets](wiki/images/features/shadow-modes.png)
+
+## License
+
+All rights reserved. The mod is free to download and use; the source code is not public.
+
+Todos os direitos reservados. O mod é gratuito para baixar e usar; o código-fonte não é público.
