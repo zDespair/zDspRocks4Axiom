@@ -19,6 +19,10 @@ How the rocks are arranged.
 | Lean To Center | Tilts every rock toward (+) or away from (-) the middle. |
 | Blend Rocks | Smoothly fuses touching rocks. Ignored while Metaballs is on. |
 
+![Layouts](images/features/layouts.png)
+
+![Formation options](images/features/formation-options.png)
+
 ## Transform
 
 **Rotate Step**: degrees per R / T / Y press and the snap of the gizmo rings.
@@ -39,6 +43,12 @@ Yaw, Tilt and Roll for each rock, each with a Variation for randomness. This is 
 | Twist / Twist Variation | Corkscrews the rock from bottom to top. |
 | Bend / Bend Variation | Curves the rock sideways (horns, arched cliffs). |
 
+![Base shapes](images/features/shapes.png)
+
+![Shape options](images/features/shape-options.png)
+
+![Twist](images/gifs/twist.gif) ![Bend](images/gifs/bend.gif)
+
 ## Surface Noise
 
 | Option | What it does |
@@ -50,7 +60,9 @@ Yaw, Tilt and Roll for each rock, each with a Variation for randomness. This is 
 | Domain Warp | Swirls the noise. Good for eroded, melted looks. |
 | Smooth Tops / Top Smoothing | Less noise on the top surfaces so they stay walkable (and the grass looks right). |
 
-![Noise types](images/features/noise-types.png)
+![All noise types](images/features/noise-all.png)
+
+![Noise options](images/features/noise-options.png)
 
 ## Layers / Strata (extra)
 
@@ -60,6 +72,8 @@ Layer Variation, Ledge Sharpness, Layer Direction, Layer Warp (wavy bands), **La
 
 Round cavities and tunnels through the whole rock. Hole Size, Hole Spacing, Hole Density. Alien Mountain is the extreme example.
 
+![Holes](images/features/holes.png)
+
 ## Weathering
 
 | Option | What it does |
@@ -67,6 +81,8 @@ Round cavities and tunnels through the whole rock. Hole Size, Hole Spacing, Hole
 | Edge Wear Passes / Amount | Knocks blocks off corners and edges. |
 | Smoothing Passes | Cleans up single-block spikes and holes. |
 | Pit Depth / Size / Density | Pockmarks, like tafoni or eroded limestone. |
+
+![Weathering](images/features/weathering.png)
 
 ## Cracks (extra)
 

@@ -19,6 +19,10 @@ Como as rochas são distribuídas.
 | Lean To Center | Inclina cada rocha para o centro (+) ou para fora (-). |
 | Blend Rocks | Funde suavemente rochas que se tocam. Ignorado com Metaballs ligado. |
 
+![Layouts](images/features/layouts.png)
+
+![Opções de formação](images/features/formation-options.png)
+
 ## Transform
 
 **Rotate Step**: graus por toque em R / T / Y e o passo dos anéis do gizmo.
@@ -39,6 +43,12 @@ Yaw, Tilt e Roll de cada rocha, cada um com uma Variation para dar aleatoriedade
 | Twist / Twist Variation | Torce a rocha de baixo para cima. |
 | Bend / Bend Variation | Curva a rocha para o lado (chifres, paredões arqueados). |
 
+![Formatos base](images/features/shapes.png)
+
+![Opções de formato](images/features/shape-options.png)
+
+![Twist](images/gifs/twist.gif) ![Bend](images/gifs/bend.gif)
+
 ## Surface Noise
 
 | Opção | O que faz |
@@ -50,7 +60,9 @@ Yaw, Tilt e Roll de cada rocha, cada um com uma Variation para dar aleatoriedade
 | Domain Warp | Retorce o noise. Bom para visual erodido, derretido. |
 | Smooth Tops / Top Smoothing | Menos noise nos topos, para dar para andar (e a grama ficar bonita). |
 
-![Tipos de noise](images/features/noise-types.png)
+![Todos os tipos de noise](images/features/noise-all.png)
+
+![Opções de noise](images/features/noise-options.png)
 
 ## Layers / Strata (extra)
 
@@ -60,6 +72,8 @@ Layer Variation, Ledge Sharpness, Layer Direction, Layer Warp (faixas onduladas)
 
 Cavidades redondas e túneis atravessando a rocha. Hole Size, Hole Spacing, Hole Density. O Alien Mountain é o exemplo extremo.
 
+![Buracos](images/features/holes.png)
+
 ## Weathering (desgaste)
 
 | Opção | O que faz |
@@ -67,6 +81,8 @@ Cavidades redondas e túneis atravessando a rocha. Hole Size, Hole Spacing, Hole
 | Edge Wear Passes / Amount | Tira blocos das quinas e arestas. |
 | Smoothing Passes | Limpa pontas e buracos de um bloco só. |
 | Pit Depth / Size / Density | Cavidades pequenas, tipo tafoni ou calcário erodido. |
+
+![Desgaste](images/features/weathering.png)
 
 ## Cracks (extra)
 

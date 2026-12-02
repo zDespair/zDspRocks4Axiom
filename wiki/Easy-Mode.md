@@ -10,6 +10,7 @@ Hover any option in game to see a short tooltip.
 - **Reset All**: every option back to default. Your block lists for shadow and cover are kept.
 - **Advanced Mode**: shows everything. See [Advanced Mode](Advanced-Mode).
 - **Preset**: numbered like the [Presets](Presets) page. In Easy Mode it's applied as soon as you pick it.
+  This is the main thing in the mod. If you only touch one option, make it this one.
 - **Scale**: makes the whole formation bigger or smaller. **1.0** resets it.
 
 ## Rocks
@@ -29,6 +30,8 @@ Hover any option in game to see a short tooltip.
 
 ![Metaball Radius](images/gifs/metaball-radius.gif)
 
+![Metaball Threshold](images/features/metaball-threshold.png)
+
 ## Size (blocks)
 
 Height, Width and Length, each with a Min and Max. Every rock gets a random size between the two. These are the values at Scale 1.0.
@@ -39,6 +42,8 @@ Height, Width and Length, each with a Min and Max. Every rock gets a random size
 - **Rotate Yaw / Pitch / Roll**: turns the whole formation. Same as the gizmo rings and the R / T / Y keys.
 - **Reset Rotation**: back to 0 / 0 / 0.
 
+![Rotation](images/features/rotation.png)
+
 ## Layers
 
 Sedimentary bands with small ledges, like a cliff made of stacked rock.
@@ -46,6 +51,10 @@ Sedimentary bands with small ledges, like a cliff made of stacked rock.
 - **Layer Thickness**: thickness of each band.
 - **Ledge Depth**: how far each band is pushed in.
 - **Layer Tilt**: 0 is flat, higher values tip the bands.
+
+![Layer options](images/features/layers-options.png)
+
+![Layer Tilt](images/gifs/layer-tilt.gif)
 
 ## Cracks
 
@@ -55,7 +64,9 @@ Sedimentary bands with small ledges, like a cliff made of stacked rock.
 - **Crack Network**: a web of thin cracks, like dry mud or plates. **Network Cell Size** is the size of the plates.
 - **Protect Top Cover From Cracks**: keeps the grass on top in one piece.
 
-![Layers and cracks](images/features/layers-cracks.png)
+![Crack options](images/features/cracks-options.png)
+
+![Crack Count](images/gifs/crack-count.gif)
 
 ## Erosion (slow)
 
@@ -71,6 +82,22 @@ All off by default. Each one makes generation slower, especially on big presets.
 
 ![Thermal erosion](images/gifs/thermal-erosion.gif)
 
+**Thermal**
+
+![Thermal](images/features/erosion-thermal.png)
+
+**Hydraulic**
+
+![Hydraulic](images/features/erosion-hydraulic.png)
+
+**Wind**
+
+![Wind](images/features/erosion-wind.png)
+
+**Coastal**
+
+![Coastal](images/features/erosion-coastal.png)
+
 ## Top Cover (grass)
 
 Puts a block on the flat, upward-facing parts of the rock. Grass is the obvious one, but moss, snow, podzol or anything else works.
@@ -84,6 +111,10 @@ Puts a block on the flat, upward-facing parts of the rock. Grass is the obvious 
 - **Coverage**: below 1 you get patches instead of a full carpet.
 
 ![Top cover](images/features/top-cover.png)
+
+![Cover options](images/features/cover-options.png)
+
+![Coverage](images/gifs/coverage.gif)
 
 ## Shadow Gradient
 
@@ -103,6 +134,10 @@ Swaps the darker parts of the rock for other blocks. The classic test is red woo
 
 ![Sun angle](images/gifs/sun-angle.gif)
 
+![Shadow options](images/features/shadow-options.png)
+
+![Gradient Dither](images/gifs/dither.gif)
+
 ## Placement
 
 - **Deferred Placement**: every right-click adds another formation. Edit any of them before placing all with Enter. See [Getting Started](Getting-Started).
@@ -112,6 +147,8 @@ Swaps the darker parts of the rock for other blocks. The classic test is red woo
 - **Height Offset**: places the formation this many blocks above the click (floating islands).
 - **Preview Opacity**: how solid the preview looks.
 - **Replace**: what the rocks can overwrite: *Air only*, *Air + replaceable* (plants, water, snow) or *Everything*.
+
+![Placement](images/features/placement.png)
 
 ## Seed
 

@@ -1,5 +1,7 @@
 # Controles
 
+![Teclas](images/features/keys-pt.png)
+
 | Tecla / ação | O que faz |
 |---|---|
 | Botão direito | Cria o preview onde você clicou. Se já existir um, ele vai para lá. |
@@ -20,3 +22,5 @@ Algumas observações:
 - Com **Face Player Direction** ligado, cada preview novo vira para onde você está olhando. Os sliders de Rotate somam por cima.
 - Com **Follow Terrain** ligado, mover o preview para o lado reajusta as rochas ao chão do novo lugar. O mesmo vale para metaballs e erosão com **Adapt To Terrain**.
 - **Place Without Confirmation** pula o preview: o clique direito já coloca. Aí o gizmo e o Deferred Placement não se aplicam.
+
+![Rotate](images/features/rotation.png)

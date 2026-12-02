@@ -1,10 +1,12 @@
 # Primeiros Passos
 
+![Do clique até a rocha colocada](images/features/workflow.png)
+
 ## Sua primeira rocha
 
 1. Abra o editor do Axiom e escolha a ferramenta **Rock Formation** (ícone de montanha).
 2. Coloque no **Active Block** do Axiom o bloco que você quer usar: stone, andesite, tuff, o que for. A rocha inteira é feita dele, a não ser que você ligue sombra ou cobertura.
-3. Escolha um **Preset** no topo da janela da ferramenta. Boulder Cluster é um bom começo.
+3. Escolha um **Preset** no topo da janela da ferramenta. Boulder Cluster é um bom começo. **Os presets são a parte principal**: são 78, todos na [Galeria de Presets](Galeria-de-Presets) com os mesmos números do jogo.
 4. Clique com o **botão direito** no chão. Depois de um instante aparece o preview transparente. Presets grandes podem levar alguns segundos; a linha de status avisa quando terminou.
 5. Não gostou? Clique de novo com o direito para gerar outra, ou aperte **Reroll**.
 6. Aperte **Enter** para colocar. **Ctrl+Z** desfaz, como qualquer edição do Axiom.
@@ -20,6 +22,8 @@ Com o preview na tela você pode mover e girar quanto quiser. Nada é colocado a
 - Clicar com o direito em outro lugar leva o preview para lá.
 
 Todas as teclas estão na página [Controles](Controles).
+
+![Girar](images/gifs/yaw.gif)
 
 ## Fácil ou Avançado?
 
@@ -39,3 +43,5 @@ Use o **Scale**. Ele multiplica tudo (tamanho, espaçamento, noise, camadas, rac
 ## Colocar várias formações de uma vez
 
 Ligue o **Deferred Placement** na seção Placement. Cada clique com o direito adiciona uma formação nova e as anteriores ficam esperando como previews mais apagados. Dá para voltar em qualquer uma (Alt + clique direito nela, ou **Edit** na lista), ajustar, e apertar Enter uma vez só para colocar todas. Um Ctrl+Z desfaz o lote inteiro.
+
+![Posicionamento](images/features/placement.png)

@@ -1,10 +1,12 @@
 # Getting Started
 
+![From click to placed rock](images/features/workflow.png)
+
 ## Your first rock
 
 1. Open Axiom's editor and pick the **Rock Formation** tool (the mountain icon).
 2. Choose the block you want in Axiom's **Active Block** slot. Stone, andesite, tuff, whatever. The whole rock is made of it unless you turn on shadows or top cover.
-3. Pick a **Preset** at the top of the tool window. Boulder Cluster is a safe start.
+3. Pick a **Preset** at the top of the tool window. Boulder Cluster is a safe start. **The presets are the main feature**: there are 78 of them, all shown on the [Presets](Presets) page with the same numbers as in game.
 4. **Right-click** the ground. A see-through preview appears after a moment. Big presets can take a few seconds; the status line tells you when it's done.
 5. Not happy with it? Right-click again for a new one, or press **Reroll**.
 6. Press **Enter** to place it. **Ctrl+Z** undoes it like any other Axiom edit.
@@ -20,6 +22,8 @@ Once the preview is there you can move it and turn it as much as you want. Nothi
 - Right-clicking somewhere else moves the preview there.
 
 All the keys are listed on the [Controls](Controls) page.
+
+![Rotate yaw](images/gifs/yaw.gif)
 
 ## Easy or Advanced?
 
@@ -39,3 +43,5 @@ Use **Scale**. It multiplies everything (sizes, spacing, noise, layers, cracks) 
 ## Placing many formations at once
 
 Turn on **Deferred Placement** in the Placement section. Every right-click then adds a new formation and the old ones stay waiting as faint previews. Select any of them again (Alt + right-click on it, or **Edit** in the list), fix it, and press Enter once to place them all. One Ctrl+Z undoes the whole batch.
+
+![Placement](images/features/placement.png)
