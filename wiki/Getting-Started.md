@@ -4,7 +4,7 @@
 
 ## Your first rock
 
-1. Open Axiom's editor and pick the **Rock Formation** tool (the mountain icon).
+1. Open Axiom's editor and pick the **Rock Formation** tool (the rock icon).
 2. Choose the block you want in Axiom's **Active Block** slot. Stone, andesite, tuff, whatever. The whole rock is made of it unless you turn on shadows or top cover.
 3. Pick a **Preset** at the top of the tool window. Boulder Cluster is a safe start. **The presets are the main feature**: there are 78 of them, all shown on the [Presets](Presets) page with the same numbers as in game.
 4. **Right-click** the ground. A see-through preview appears after a moment. Big presets can take a few seconds; the status line tells you when it's done.

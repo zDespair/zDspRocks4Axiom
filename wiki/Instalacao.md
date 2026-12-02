@@ -6,7 +6,7 @@ Você vai precisar de:
 - **Axiom** da mesma versão do Minecraft
 - O arquivo do zDspRocks4Axiom da sua versão (veja a tabela)
 
-Coloque o jar na pasta `mods`, junto com o Axiom, e abra o jogo. A ferramenta aparece na barra do Axiom com um ícone de montanha. Passando o mouse por cima aparece *zDspRocks: Rock Formation*.
+Coloque o jar na pasta `mods`, junto com o Axiom, e abra o jogo. A ferramenta aparece na barra do Axiom com um ícone de pedra (o símbolo de pedra do próprio Axiom). Passando o mouse por cima aparece *zDspRocks: Rock Formation*.
 
 ## Qual arquivo baixar?
 

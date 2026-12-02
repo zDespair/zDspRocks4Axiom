@@ -4,7 +4,7 @@
 
 ## Sua primeira rocha
 
-1. Abra o editor do Axiom e escolha a ferramenta **Rock Formation** (ícone de montanha).
+1. Abra o editor do Axiom e escolha a ferramenta **Rock Formation** (ícone de pedra).
 2. Coloque no **Active Block** do Axiom o bloco que você quer usar: stone, andesite, tuff, o que for. A rocha inteira é feita dele, a não ser que você ligue sombra ou cobertura.
 3. Escolha um **Preset** no topo da janela da ferramenta. Boulder Cluster é um bom começo. **Os presets são a parte principal**: são 78, todos na [Galeria de Presets](Galeria-de-Presets) com os mesmos números do jogo.
 4. Clique com o **botão direito** no chão. Depois de um instante aparece o preview transparente. Presets grandes podem levar alguns segundos; a linha de status avisa quando terminou.
