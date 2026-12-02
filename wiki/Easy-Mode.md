@@ -7,6 +7,7 @@ Hover any option in game to see a short tooltip.
 ## Top of the window
 
 - **Place / Cancel / Reroll**: same as Enter, Delete and a new seed. Only shown while there's a preview.
+- **Wiki**: opens this wiki in your browser.
 - **Reset All**: every option back to default. Your block lists for shadow and cover are kept.
 - **Advanced Mode**: shows everything. See [Advanced Mode](Advanced-Mode).
 - **Preset**: numbered like the [Presets](Presets) page. In Easy Mode it's applied as soon as you pick it.

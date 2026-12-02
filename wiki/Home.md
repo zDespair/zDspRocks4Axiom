@@ -35,4 +35,4 @@ A maioria das pessoas só precisa disso: escolha um destes e coloque. Clique num
 
 ---
 
-<sub>zDspRocks4Axiom is an unofficial addon, not made or endorsed by Moulberry. Axiom is not included; get it from its official page. · Addon não oficial, sem vínculo com o Moulberry. O Axiom não vem junto; baixe na página oficial.</sub>
+<sub>zDspRocks4Axiom is an independent addon. Axiom is required and not included: install it from its official page. · Addon independente. O Axiom é necessário e não vem junto: instale pela página oficial.</sub>

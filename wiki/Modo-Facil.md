@@ -7,6 +7,7 @@ No jogo, passe o mouse em qualquer opção para ver uma dica rápida (em inglês
 ## Topo da janela
 
 - **Place / Cancel / Reroll**: o mesmo que Enter, Delete e uma seed nova. Só aparecem com um preview na tela.
+- **Wiki**: abre esta wiki no navegador.
 - **Reset All**: volta tudo para o padrão. As listas de blocos de sombra e de cobertura continuam.
 - **Advanced Mode**: mostra todas as opções. Veja [Modo Avançado](Modo-Avancado).
 - **Preset**: numerado igual à [Galeria de Presets](Galeria-de-Presets). No Modo Fácil ele é aplicado assim que você escolhe.
