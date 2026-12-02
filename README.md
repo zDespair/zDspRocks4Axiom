@@ -1,6 +1,5 @@
-<img src="icon.png" width="96" align="right">
-
 # zDspRocks4Axiom
+<img src="icon.png" width="96" align="right">
 
 Rock and mountain generator for [Axiom](https://axiom.moulberry.com/). Adds a Rock Formation tool to Axiom's toolbar: click the ground, adjust the preview, press Enter. 78 presets, from boulders and plains slabs to tepuis, sea stacks and crystal clusters.
 
