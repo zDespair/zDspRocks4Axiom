@@ -13,6 +13,7 @@
 | Page Up / Page Down | Move up / down. |
 | Shift + move key | Move 5 times further. |
 | R / T / Y | Rotate yaw / pitch / roll by the Rotate Step (15° by default). Shift goes the other way. |
+| Click on a waiting formation | Deferred Placement only: left or right click on it to edit it. The one under the cursor is highlighted. |
 | Alt + right-click | Deferred Placement only: pick the waiting formation closest to where you click and edit it. |
 | Ctrl + click on a slider | Type an exact value (normal ImGui behaviour). |
 

@@ -42,6 +42,6 @@ Use **Scale**. It multiplies everything (sizes, spacing, noise, layers, cracks) 
 
 ## Placing many formations at once
 
-Turn on **Deferred Placement** in the Placement section. Every right-click then adds a new formation and the old ones stay waiting as faint previews. Select any of them again (Alt + right-click on it, or **Edit** in the list), fix it, and press Enter once to place them all. One Ctrl+Z undoes the whole batch.
+Turn on **Deferred Placement** in the Placement section. Every right-click then adds a new formation and the old ones stay waiting as faint previews. Click on any of them to select it again (the one under the cursor lights up, like in Axiom's Stamp tool), fix it, and press Enter once to place them all. Alt + right-click and the **Edit** button in the list also work. One Ctrl+Z undoes the whole batch.
 
 ![Placement](images/features/placement.png)

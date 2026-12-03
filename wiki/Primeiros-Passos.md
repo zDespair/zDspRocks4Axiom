@@ -42,6 +42,6 @@ Use o **Scale**. Ele multiplica tudo (tamanho, espaçamento, noise, camadas, rac
 
 ## Colocar várias formações de uma vez
 
-Ligue o **Deferred Placement** na seção Placement. Cada clique com o direito adiciona uma formação nova e as anteriores ficam esperando como previews mais apagados. Dá para voltar em qualquer uma (Alt + clique direito nela, ou **Edit** na lista), ajustar, e apertar Enter uma vez só para colocar todas. Um Ctrl+Z desfaz o lote inteiro.
+Ligue o **Deferred Placement** na seção Placement. Cada clique com o direito adiciona uma formação nova e as anteriores ficam esperando como previews mais apagados. Clique em cima de qualquer uma para selecionar de novo (a que está embaixo do cursor fica destacada, como no Stamp do Axiom), ajuste e aperte Enter uma vez só para colocar todas. Alt + clique direito e o botão **Edit** da lista também funcionam. Um Ctrl+Z desfaz o lote inteiro.
 
 ![Posicionamento](images/features/placement.png)

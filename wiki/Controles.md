@@ -13,6 +13,7 @@
 | Page Up / Page Down | Sobe / desce. |
 | Shift + tecla de mover | Move 5 vezes mais. |
 | R / T / Y | Gira yaw / pitch / roll pelo Rotate Step (15° por padrão). Com Shift gira ao contrário. |
+| Clicar numa formação esperando | Só no Deferred Placement: clique (esquerdo ou direito) em cima dela para editar. A que está embaixo do cursor fica destacada. |
 | Alt + botão direito | Só no Deferred Placement: seleciona a formação esperando mais perto do clique para editar. |
 | Ctrl + clique num slider | Digita um valor exato (comportamento normal do ImGui). |
 
