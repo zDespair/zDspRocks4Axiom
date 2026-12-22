@@ -4,6 +4,8 @@ Whole landscapes in one click: mountains, canyons, islands, magic biomes. Pick a
 
 Numbers are the ones you see in the preset menu (presets are listed by topic). Pictures use one fixed seed; every click in game gives a slightly different result.
 
+**Choosing blocks:** every list (Surface, Rock, Snow, Patches...) has **Paint With**. **Blocks** is Axiom's block list, already filled with the blocks of the colours: click an icon to change it, **+** to add, drag to reorder. **Colors** shows the colour pickers, with the icon of the block each colour becomes. Both edit the same list.
+
 Options for any relief, in **Squares, Glitch & Walking** and **Decay**:
 
 - **Squareness** (0 to 1) snaps land and rocks to boxes. **Square Size** is the biggest box. Rocks and trees have the same slider under Shape.

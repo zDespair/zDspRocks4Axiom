@@ -4,6 +4,8 @@ Paisagens inteiras em um clique: montanhas, cânions, ilhas, dunas, vulcões e b
 
 Os números são os mesmos do menu de presets (separados por tópico). As imagens usam uma seed fixa; no jogo, cada clique dá um resultado um pouco diferente.
 
+**Escolher blocos:** cada lista (Surface, Rock, Snow, Patches...) tem **Paint With**. **Blocks** é a lista de blocos do Axiom, já preenchida com os blocos das cores: clique no ícone para trocar, **+** adiciona e arrastar muda a ordem. **Colors** mostra os seletores de cor, com o ícone do bloco que cada cor vira. Os dois editam a mesma lista.
+
 Opções para qualquer relevo, em **Squares, Glitch & Walking** e **Decay**:
 
 - **Squareness** (0 a 1) deixa o terreno e as rochas quadrados. **Square Size** é o maior quadrado. Rochas e árvores têm o mesmo controle em Shape.
