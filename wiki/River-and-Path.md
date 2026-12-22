@@ -20,6 +20,7 @@ Choose **Power Line** as the Type. Every point you click gets a pole, and more p
 
 - **Poles**: Wooden Poles, Concrete Poles or High Voltage Towers.
 - **Height** and **Distance**: size and gap. A pole grows by itself where the cable would come too close to the ground.
+- **Max Range**: how far from the first point the line may go, 1,024 blocks at the start and up to 8,192. The ground is only read in chunks your game has loaded, so for very long lines raise the render distance or place it in parts.
 - **Cables** and **Cable Sag**: how much the cables hang.
 - **Transformers** and **Street Lights**: only on wooden and concrete poles.
 

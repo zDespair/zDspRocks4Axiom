@@ -20,6 +20,7 @@ Escolha **Power Line** no Type. Cada ponto que você clica ganha um poste, e out
 
 - **Poles**: Wooden Poles (madeira), Concrete Poles (concreto) ou High Voltage Towers (alta tensão).
 - **Height** e **Distance**: altura e distância. O poste cresce sozinho onde o fio chegaria perto demais do chão.
+- **Max Range**: até onde a linha pode ir a partir do primeiro ponto, 1.024 blocos no começo e no máximo 8.192. O chão só é lido nos chunks que o jogo carregou. Para linhas muito longas, aumente a distância de renderização ou coloque em partes.
 - **Cables** e **Cable Sag**: o quanto os fios pendem.
 - **Transformers** e **Street Lights**: só nos postes de madeira e concreto.
 

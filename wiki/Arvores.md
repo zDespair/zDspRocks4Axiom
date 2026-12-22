@@ -6,7 +6,9 @@ Escolha primeiro o **Type** (os títulos abaixo) e depois o preset: os números 
 
 **Opções de forma que valem conhecer:** **Crown Start** (quanto tronco aparece), **Roots** com **Root Spread** e **Stilt Roots** (raízes em arco, como no mangue), **Branch Levels**, **Twigs**, **Tiers** (camadas do pinheiro), **Darker Underside** (parte de baixo da copa num bloco mais escuro, que você pode escolher) e **Squareness**.
 
-**Cartoon Trees** têm a opção **Crown Form** (forma da copa): Leaf Pads, Lollipop, Cloud, Stacked Discs, Egg, Soft Ice e Bell Skirts. Em qualquer uma você troca os blocos de Leaves, Pad Tops e Underside.
+**Cartoon Trees** têm a opção **Crown Form** (forma da copa): Leaf Pads, Lollipop, Cloud, Stacked Discs, Egg, Soft Ice e Bell Skirts. Em qualquer uma você troca os blocos de Leaves, Pad Tops e Underside. Nos discos e nas saias, **Pad Tops Amount** define quanta neve ou musgo cobre o topo.
+
+**Mushrooms**: **Stem Curve** curva o caule, **Fork Height** faz vários saírem do mesmo caule, e **Rim** coloca uma borda de outro bloco no chapéu. **Cap Form** tem 12 formatos.
 
 **Tipos:** [Trees](#trees) · [Small Trees](#small-trees) · [Cartoon Trees](#cartoon-trees) · [Flowering Bushes](#flowering-bushes) · [Grassy Bushes](#grassy-bushes) · [Wispy Shrubs](#wispy-shrubs) · [Mushrooms](#mushrooms)
 
@@ -78,4 +80,5 @@ Escolha primeiro o **Type** (os títulos abaixo) e depois o preset: os números 
 | ![Tall Morel](images/trees/117.png)<br>**5. Tall Morel** | ![Purple Bell](images/trees/118.png)<br>**6. Purple Bell** | ![Witch Hat](images/trees/119.png)<br>**7. Witch Hat** | ![Puffball](images/trees/120.png)<br>**8. Puffball** |
 | ![Dark Truffle](images/trees/121.png)<br>**9. Dark Truffle** | ![Orange Chanterelle](images/trees/122.png)<br>**10. Orange Chanterelle** | ![Stacked Shelf Mushroom](images/trees/123.png)<br>**11. Stacked Shelf Mushroom** | ![Teal Mushroom Cluster](images/trees/124.png)<br>**12. Teal Mushroom Cluster** |
 | ![Forest Mushroom Cluster](images/trees/125.png)<br>**13. Forest Mushroom Cluster** | ![Glowing Blue Mushroom](images/trees/126.png)<br>**14. Glowing Blue Mushroom** | ![Crimson Mushroom](images/trees/127.png)<br>**15. Crimson Mushroom** | ![Tiny Red Mushroom](images/trees/128.png)<br>**16. Tiny Red Mushroom** |
-| ![Giant Toadstool](images/trees/129.png)<br>**17. Giant Toadstool** |  |  |  |
+| ![Giant Toadstool](images/trees/129.png)<br>**17. Giant Toadstool** | ![Curvy Red Cones](images/trees/130.png)<br>**18. Curvy Red Cones** | ![Curvy Brown Pair](images/trees/131.png)<br>**19. Curvy Brown Pair** | ![Veiled Lady](images/trees/132.png)<br>**20. Veiled Lady** |
+| ![Wavy Oyster](images/trees/133.png)<br>**21. Wavy Oyster** | ![Tall Fairy Caps](images/trees/134.png)<br>**22. Tall Fairy Caps** |  |  |
