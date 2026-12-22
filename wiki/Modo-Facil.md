@@ -1,4 +1,4 @@
-# Modo Fácil
+# Modo Fácil (Rochas)
 
 É o que aparece quando você abre a ferramenta. Se você usa mais os presets e ajusta poucas coisas, não precisa sair dele. Tudo abaixo está na mesma ordem da janela da ferramenta.
 
@@ -7,11 +7,9 @@ No jogo, passe o mouse em qualquer opção para ver uma dica rápida (em inglês
 ## Topo da janela
 
 - **Place / Cancel / Reroll**: o mesmo que Enter, Delete e uma seed nova. Só aparecem com um preview na tela.
-- **Wiki**: abre esta wiki no navegador.
 - **Reset All**: volta tudo para o padrão. As listas de blocos de sombra e de cobertura continuam.
 - **Advanced Mode**: mostra todas as opções. Veja [Modo Avançado](Modo-Avancado).
 - **Preset**: numerado igual à [Galeria de Presets](Galeria-de-Presets). No Modo Fácil ele é aplicado assim que você escolhe.
-  É a parte principal do mod. Se for mexer em uma opção só, que seja esta.
 - **Scale**: aumenta ou diminui a formação inteira. O botão **1.0** volta ao normal.
 
 ## Rochas
@@ -31,8 +29,6 @@ No jogo, passe o mouse em qualquer opção para ver uma dica rápida (em inglês
 
 ![Metaball Radius](images/gifs/metaball-radius.gif)
 
-![Metaball Threshold](images/features/metaball-threshold.png)
-
 ## Size (tamanho em blocos)
 
 Height (altura), Width (largura) e Length (comprimento), cada um com Min e Max. Cada rocha sai com um tamanho aleatório entre os dois. São os valores com Scale 1.0.
@@ -43,8 +39,6 @@ Height (altura), Width (largura) e Length (comprimento), cada um com Min e Max. 
 - **Rotate Yaw / Pitch / Roll**: gira a formação inteira. É o mesmo que os anéis do gizmo e as teclas R / T / Y.
 - **Reset Rotation**: volta para 0 / 0 / 0.
 
-![Rotação](images/features/rotation.png)
-
 ## Layers (camadas)
 
 Faixas de rocha sedimentar com pequenas saliências, como um paredão de pedra empilhada.
@@ -52,10 +46,6 @@ Faixas de rocha sedimentar com pequenas saliências, como um paredão de pedra e
 - **Layer Thickness**: espessura de cada faixa.
 - **Ledge Depth**: o quanto cada faixa entra para dentro.
 - **Layer Tilt**: 0 é reto, valores maiores inclinam as faixas.
-
-![Opções de camadas](images/features/layers-options.png)
-
-![Layer Tilt](images/gifs/layer-tilt.gif)
 
 ## Cracks (rachaduras)
 
@@ -65,9 +55,7 @@ Faixas de rocha sedimentar com pequenas saliências, como um paredão de pedra e
 - **Crack Network**: uma rede de rachaduras finas, tipo lama seca ou placas. **Network Cell Size** é o tamanho das placas.
 - **Protect Top Cover From Cracks**: mantém a grama do topo inteira.
 
-![Opções de rachaduras](images/features/cracks-options.png)
-
-![Crack Count](images/gifs/crack-count.gif)
+![Camadas e rachaduras](images/features/layers-cracks.png)
 
 ## Erosion (erosão, mais lento)
 
@@ -83,22 +71,6 @@ Tudo desligado por padrão. Cada uma deixa a geração mais lenta, principalment
 
 ![Erosão térmica](images/gifs/thermal-erosion.gif)
 
-**Térmica**
-
-![Térmica](images/features/erosion-thermal.png)
-
-**Hidráulica**
-
-![Hidráulica](images/features/erosion-hydraulic.png)
-
-**Vento**
-
-![Vento](images/features/erosion-wind.png)
-
-**Costeira**
-
-![Costeira](images/features/erosion-coastal.png)
-
 ## Top Cover (grama)
 
 Coloca um bloco nas partes planas viradas para cima. Grama é o óbvio, mas musgo, neve, podzol ou qualquer outro bloco funciona.
@@ -112,10 +84,6 @@ Coloca um bloco nas partes planas viradas para cima. Grama é o óbvio, mas musg
 - **Coverage**: abaixo de 1 a grama sai em manchas em vez de cobrir tudo.
 
 ![Cobertura](images/features/top-cover.png)
-
-![Opções de cobertura](images/features/cover-options.png)
-
-![Coverage](images/gifs/coverage.gif)
 
 ## Shadow Gradient (sombra)
 
@@ -135,10 +103,6 @@ Troca as partes mais escuras da rocha por outros blocos. O teste clássico é l�
 
 ![Ângulo do sol](images/gifs/sun-angle.gif)
 
-![Opções de sombra](images/features/shadow-options.png)
-
-![Gradient Dither](images/gifs/dither.gif)
-
 ## Placement (posicionamento)
 
 - **Deferred Placement**: cada clique adiciona mais uma formação. Dá para editar qualquer uma antes de colocar todas com Enter. Veja [Primeiros Passos](Primeiros-Passos).
@@ -148,8 +112,6 @@ Troca as partes mais escuras da rocha por outros blocos. O teste clássico é l�
 - **Height Offset**: coloca a formação tantos blocos acima do clique (ilhas flutuantes).
 - **Preview Opacity**: o quanto o preview fica sólido.
 - **Replace**: o que as rochas podem substituir: *Air only*, *Air + replaceable* (plantas, água, neve) ou *Everything*.
-
-![Posicionamento](images/features/placement.png)
 
 ## Seed
 

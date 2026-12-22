@@ -1,12 +1,41 @@
 # Primeiros Passos
 
-![Do clique até a rocha colocada](images/features/workflow.png)
+Todas as ferramentas funcionam do mesmo jeito. Aprendeu uma, sabe usar as outras.
+
+| Ferramenta | O que faz | Presets |
+|---|---|---|
+| Rock Formation | Rochas, penhascos, montanhas, arcos, ilhas flutuantes | [Galeria](Galeria-de-Presets) |
+| Terrain | Paisagens inteiras, arenas, terreno com glitch | [Terrenos](Terrenos) |
+| River & Path | Rios, estradas, ruas e trilhos entre os pontos que você clica | [Rios e Caminhos](Rios-e-Caminhos) |
+| Trees | Árvores, arbustos, cogumelos | [Árvores](Arvores) |
+| Buildings: Structures | Casas, torres, templos, cidade, steampunk, postes | [Estruturas](Construcoes) |
+| Buildings: Utilities | Navios, dirigíveis, naves, pontes, placas, labirintos | [Utilitários](Utilitarios) |
+
+![Terreno, árvores, construções, dirigíveis](images/features/tools.png)
+
+## Qualquer ferramenta em cinco passos
+
+1. Abra o editor do Axiom e escolha a ferramenta na barra.
+2. Escolha um **Type** (se a ferramenta tiver) e depois um **Preset**. Os números são os mesmos desta wiki.
+3. Clique com o **botão direito** no chão. Aparece um preview transparente.
+4. Mova com o gizmo ou as setas e gire com **R**. Clique de novo para outra versão. Mexa em qualquer opção e o preview acompanha.
+5. **Enter** coloca e **Delete** cancela. **Ctrl+Z** desfaz.
+
+A exceção é River & Path: cada clique adiciona um ponto, e Enter constrói a linha toda.
+
+## Útil em todas as ferramentas
+
+- **Blocks From** (topo da janela) limita os blocos a uma versão do Minecraft.
+- **Reset** numa seção volta só aquela seção ao preset.
+- **Seed**: mesma seed e mesmas opções dão o mesmo resultado.
+- **Block Noise / Noise** começa desligado, então cada parte usa um bloco só. Ligue para misturar os blocos da lista.
+- A frente das construções aponta para o norte. Gire com a rotação.
 
 ## Sua primeira rocha
 
-1. Abra o editor do Axiom e escolha a ferramenta **Rock Formation** (ícone de pedra).
+1. Abra o editor do Axiom e escolha a ferramenta **Rock Formation** (ícone de montanha).
 2. Coloque no **Active Block** do Axiom o bloco que você quer usar: stone, andesite, tuff, o que for. A rocha inteira é feita dele, a não ser que você ligue sombra ou cobertura.
-3. Escolha um **Preset** no topo da janela da ferramenta. Boulder Cluster é um bom começo. **Os presets são a parte principal**: são 78, todos na [Galeria de Presets](Galeria-de-Presets) com os mesmos números do jogo.
+3. Escolha um **Preset** no topo da janela da ferramenta. Boulder Cluster é um bom começo.
 4. Clique com o **botão direito** no chão. Depois de um instante aparece o preview transparente. Presets grandes podem levar alguns segundos; a linha de status avisa quando terminou.
 5. Não gostou? Clique de novo com o direito para gerar outra, ou aperte **Reroll**.
 6. Aperte **Enter** para colocar. **Ctrl+Z** desfaz, como qualquer edição do Axiom.
@@ -22,8 +51,6 @@ Com o preview na tela você pode mover e girar quanto quiser. Nada é colocado a
 - Clicar com o direito em outro lugar leva o preview para lá.
 
 Todas as teclas estão na página [Controles](Controles).
-
-![Girar](images/gifs/yaw.gif)
 
 ## Fácil ou Avançado?
 
@@ -42,6 +69,4 @@ Use o **Scale**. Ele multiplica tudo (tamanho, espaçamento, noise, camadas, rac
 
 ## Colocar várias formações de uma vez
 
-Ligue o **Deferred Placement** na seção Placement. Cada clique com o direito adiciona uma formação nova e as anteriores ficam esperando como previews mais apagados. Clique em cima de qualquer uma para selecionar de novo (a que está embaixo do cursor fica destacada, como no Stamp do Axiom), ajuste e aperte Enter uma vez só para colocar todas. Alt + clique direito e o botão **Edit** da lista também funcionam. Um Ctrl+Z desfaz o lote inteiro.
-
-![Posicionamento](images/features/placement.png)
+Ligue o **Deferred Placement** na seção Placement. Cada clique com o direito adiciona uma formação nova e as anteriores ficam esperando como previews mais apagados. Dá para voltar em qualquer uma (Alt + clique direito nela, ou **Edit** na lista), ajustar, e apertar Enter uma vez só para colocar todas. Um Ctrl+Z desfaz o lote inteiro.

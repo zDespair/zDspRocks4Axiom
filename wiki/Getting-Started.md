@@ -1,12 +1,41 @@
 # Getting Started
 
-![From click to placed rock](images/features/workflow.png)
+All tools work the same way. Learn one and you know the others.
+
+| Tool | What it makes | Presets |
+|---|---|---|
+| Rock Formation | Rocks, cliffs, mountains, arches, floating islands | [Presets](Presets) |
+| Terrain | Whole landscapes, arenas, glitched land | [Terrain](Terrain) |
+| River & Path | Rivers, roads, streets, railways between points you click | [River & Path](River-and-Path) |
+| Trees | Trees, bushes, mushrooms | [Trees](Trees) |
+| Buildings: Structures | Houses, towers, temples, city, steampunk, lamp posts | [Structures](Buildings) |
+| Buildings: Utilities | Ships, airships, spaceships, bridges, signs, mazes | [Utilities](Building-Utilities) |
+
+![Terrain, trees, buildings, airships](images/features/tools.png)
+
+## Any tool in five steps
+
+1. Open Axiom's editor and pick the tool in the tool bar.
+2. Choose a **Type** (if the tool has one) and then a **Preset**. The numbers match the ones in this wiki.
+3. **Right-click** the ground. A see-through preview appears.
+4. Move it with the gizmo or the arrow keys, turn it with **R**. Right-click again for another version. Change any slider and the preview follows.
+5. Press **Enter** to place it, or **Delete** to cancel. **Ctrl+Z** undoes it.
+
+River & Path is the exception: each click adds a point, and Enter builds the whole line.
+
+## Useful in every tool
+
+- **Blocks From** (top of the window) limits all blocks to one Minecraft version.
+- **Reset** in a section puts only that section back to the preset.
+- **Seed**: same seed and same settings give the same result.
+- **Block Noise / Noise** is off at the start, so each part uses one block. Turn it on to mix the blocks of a list.
+- Fronts of buildings face north. Turn them with the rotation.
 
 ## Your first rock
 
-1. Open Axiom's editor and pick the **Rock Formation** tool (the rock icon).
+1. Open Axiom's editor and pick the **Rock Formation** tool (the mountain icon).
 2. Choose the block you want in Axiom's **Active Block** slot. Stone, andesite, tuff, whatever. The whole rock is made of it unless you turn on shadows or top cover.
-3. Pick a **Preset** at the top of the tool window. Boulder Cluster is a safe start. **The presets are the main feature**: there are 78 of them, all shown on the [Presets](Presets) page with the same numbers as in game.
+3. Pick a **Preset** at the top of the tool window. Boulder Cluster is a safe start.
 4. **Right-click** the ground. A see-through preview appears after a moment. Big presets can take a few seconds; the status line tells you when it's done.
 5. Not happy with it? Right-click again for a new one, or press **Reroll**.
 6. Press **Enter** to place it. **Ctrl+Z** undoes it like any other Axiom edit.
@@ -23,9 +52,7 @@ Once the preview is there you can move it and turn it as much as you want. Nothi
 
 All the keys are listed on the [Controls](Controls) page.
 
-![Rotate yaw](images/gifs/yaw.gif)
-
-## Easy or Advanced?
+## Rocks: Easy or Advanced?
 
 The tool opens in **Easy Mode**. It shows the options you'll actually use most of the time: preset, scale, size, rock count, layers, cracks, erosion, top cover, shadows and placement. Tick **Advanced Mode** at the top when you want to build your own shapes from scratch.
 
@@ -34,14 +61,12 @@ The tool opens in **Easy Mode**. It shows the options you'll actually use most o
 
 **Reset All** (next to the Advanced Mode checkbox) puts every option back to default if you get lost.
 
-## Bigger or smaller
+## Rocks: bigger or smaller
 
 Use **Scale**. It multiplies everything (sizes, spacing, noise, layers, cracks) without touching the sliders, so you can go back with the **1.0** button. A Scale of 2 on Alpine Peak gets you a mountain around 250-300 blocks tall, so keep an eye on the status line.
 
 ![Scale](images/gifs/scale.gif)
 
-## Placing many formations at once
+## Rocks: placing many formations at once
 
-Turn on **Deferred Placement** in the Placement section. Every right-click then adds a new formation and the old ones stay waiting as faint previews. Click on any of them to select it again (the one under the cursor lights up, like in Axiom's Stamp tool), fix it, and press Enter once to place them all. Alt + right-click and the **Edit** button in the list also work. One Ctrl+Z undoes the whole batch.
-
-![Placement](images/features/placement.png)
+Turn on **Deferred Placement** in the Placement section. Every right-click then adds a new formation and the old ones stay waiting as faint previews. Select any of them again (Alt + right-click on it, or **Edit** in the list), fix it, and press Enter once to place them all. One Ctrl+Z undoes the whole batch.

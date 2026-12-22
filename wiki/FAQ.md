@@ -31,3 +31,11 @@ Fabric only.
 
 **The preset numbers changed.**
 The menu is alphabetical, so new presets push the numbers after them. The [Presets](Presets) page always matches the latest version.
+
+## Can I limit the blocks to one Minecraft version?
+
+Yes. **Blocks From**, at the top of every tool, limits colours, block lists, searches and presets to the blocks of one version (1.16.5 to 26.4.1). Newer blocks are replaced by the closest older one of the same shape; a few small plants and candles have none and are left out. The choice is shared by all tools and remembered.
+
+## Does the copper change colour?
+
+No. Every tool always places waxed copper, even if you pick the normal one.
