@@ -14,6 +14,12 @@ Only Rock Formation has an [Easy](Easy-Mode) and an [Advanced](Advanced-Mode) mo
 
 Terrain, Structures and Utilities also have **Extend To Ground**, which fills the gap under the build on uneven ground.
 
+Every tool also has **Favorites & My Presets**:
+
+- **Favorites**: press **+** beside a preset in the menu. Favorites come first in the menu, and this section lists the ones of every Type.
+- **My presets**: type a name and press **Save These Options** to keep every option, blocks and seed included. Press the name to load it. The files are in `config/zdsp4axiom/presets`, so you can copy them to another computer. In Rock Formation, the shadow and cover block lists are not saved.
+- **Show Pictures**: the preset menu shows a small picture of each preset, and a bigger one when you hover. Untick it for a plain list.
+
 ## Terrain
 
 | Section | Use it to |
@@ -34,7 +40,7 @@ Terrain, Structures and Utilities also have **Extend To Ground**, which fills th
 
 | Section | Use it to |
 |---|---|
-| Type | River, stream, road, street, railway, trail or power line. |
+| Type | River, stream, road, street, railway, trail, power line, or wall and fence. |
 | Route | Straight, following the ground, or a natural curve. |
 | Shape | Width, depth, curves and slopes. For a power line: height, distance, cables and sag. |
 | River | Flowing water, waterfalls, rocks, plants and banks. |
@@ -50,6 +56,18 @@ Terrain, Structures and Utilities also have **Extend To Ground**, which fills th
 | Crown | Width, clumps, density and hanging leaves. |
 | Details | Slab and stair trim, ground around the base. |
 | Bush Shape, Mushroom Shape | The same idea for bushes and mushrooms. |
+
+## Palette & Ruins (Structures and Utilities)
+
+**Palette** swaps the wood, stone and painted blocks of the whole build for a ready set, dark for dark and light for light. Glass, lights, metal and plants stay. **Original** goes back to the blocks of the preset.
+
+![One house in the 14 palettes](images/features/palettes.png)
+
+**Ruin Level** goes from 0 (off) to 5. Low levels break glass, open holes and add moss. High levels leave the lower walls, with rubble round them. The seed changes where it breaks.
+
+![Ruin levels 0 to 5](images/features/ruins.png)
+
+Both stay on when you pick another preset.
 
 ## Structures
 

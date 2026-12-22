@@ -6,7 +6,7 @@ Todas as ferramentas funcionam do mesmo jeito. Aprendeu uma, sabe usar as outras
 |---|---|---|
 | Rock Formation | Rochas, penhascos, montanhas, arcos, ilhas flutuantes | [Galeria](Galeria-de-Presets) |
 | Terrain | Paisagens inteiras, arenas, terreno com glitch | [Terrenos](Terrenos) |
-| River & Path | Rios, estradas, ruas, trilhos e linhas de energia entre os pontos que você clica | [Rios e Caminhos](Rios-e-Caminhos) |
+| River & Path | Rios, estradas, ruas, trilhos, linhas de energia e muros entre os pontos que você clica | [Rios e Caminhos](Rios-e-Caminhos) |
 | Trees | Árvores, arbustos, cogumelos | [Árvores](Arvores) |
 | Buildings: Structures | Casas, torres, templos, cidade, steampunk, postes | [Estruturas](Construcoes) |
 | Buildings: Utilities | Navios, dirigíveis, naves, carros, pontes, placas, labirintos | [Utilitários](Utilitarios) |

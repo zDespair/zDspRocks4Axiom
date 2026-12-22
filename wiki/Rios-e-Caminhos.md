@@ -26,4 +26,15 @@ Escolha **Power Line** no Type. Cada ponto que você clica ganha um poste, e out
 
 O tipo Lamp Posts & Power Lines em [Estruturas](Construcoes) continua fazendo uma fila reta.
 
+## Muros e cercas (Wall / Fence)
+
+![Muro de pedra, sebe, cerca, grade, paliçada, muro baixo e muralha](images/paths/walls.png)
+
+Escolha **Wall / Fence** no Type e clique nos cantos. O topo fica nivelado entre dois postes e sobe ou desce em degraus com o chão.
+
+- **Kind**: Stone Wall (pedra), Hedge (sebe), Wooden Fence (cerca), Iron Railing (grade), Palisade (paliçada), Low Wall (muro baixo) ou City Wall (muralha). Também ajusta tamanhos e blocos.
+- **Height**, **Thickness** e **Post Distance**: em ladeira forte, uma distância menor acompanha melhor o chão.
+- **Gates Per Stretch**: aberturas entre cada dois pontos. Para um portão num lugar exato, clique um ponto perto de cada lado dele.
+- **Towers On Points** (City Wall): uma torre redonda em cada ponto. Desmarque para uma muralha simples.
+
 Opções em resumo: Type, Route (Straight / Follow Ground / Natural Route), largura, profundidade, curvas, cachoeiras, pedras, vegetação, pintura das margens, faixas, calçadas, postes, estradas gastas, atalhos (quantidade, largura e dois blocos próprios) e todos os blocos. Cada seção tem um botão **Reset**.

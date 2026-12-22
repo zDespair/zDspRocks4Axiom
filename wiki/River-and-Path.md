@@ -26,4 +26,15 @@ Choose **Power Line** as the Type. Every point you click gets a pole, and more p
 
 The Lamp Posts & Power Lines type in [Structures](Buildings) still makes a straight row.
 
+## Wall / Fence
+
+![Stone wall, hedge, fence, railing, palisade, low wall and city wall](images/paths/walls.png)
+
+Choose **Wall / Fence** as the Type and click the corners. The top stays level between two posts and steps up or down with the ground.
+
+- **Kind**: Stone Wall, Hedge, Wooden Fence, Iron Railing, Palisade, Low Wall or City Wall. It also sets the usual sizes and blocks.
+- **Height**, **Thickness** and **Post Distance**: on a steep slope, a shorter distance follows the ground better.
+- **Gates Per Stretch**: openings between every two points. For a gate in an exact place, click a point close to each side of it.
+- **Towers On Points** (City Wall): a round tower on every point. Untick it for a plain wall.
+
 Options in short: Type, Route (Straight / Follow Ground / Natural Route), width, depth, meander, waterfalls, rocks, vegetation, bank paint, markings, sidewalks, lamps, worn roads, desire paths (Shortcuts amount, width, their own two blocks) and every block. Each section has a **Reset** button.

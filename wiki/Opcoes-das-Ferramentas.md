@@ -14,6 +14,12 @@ Só o Rock Formation tem [Modo Fácil](Modo-Facil) e [Modo Avançado](Modo-Avanc
 
 Terrain, Structures e Utilities também têm **Extend To Ground**, que preenche o vão embaixo da construção em chão irregular.
 
+Toda ferramenta também tem **Favorites & My Presets**:
+
+- **Favoritos**: aperte **+** ao lado de um preset no menu. Os favoritos aparecem primeiro, e esta seção lista os de todos os Types.
+- **Seus presets**: digite um nome e aperte **Save These Options** para guardar todas as opções, com blocos e seed. Clique no nome para carregar. Os arquivos ficam em `config/zdsp4axiom/presets`, então dá para copiar para outro computador. No Rock Formation, as listas de blocos de sombra e cobertura não são salvas.
+- **Show Pictures**: o menu de presets mostra uma imagem pequena de cada um, e uma maior ao passar o mouse. Desmarque para ter só a lista.
+
 ## Terrain
 
 | Seção | Serve para |
@@ -34,7 +40,7 @@ Terrain, Structures e Utilities também têm **Extend To Ground**, que preenche 
 
 | Seção | Serve para |
 |---|---|
-| Type | Rio, riacho, estrada, rua, ferrovia, trilha ou linha de energia. |
+| Type | Rio, riacho, estrada, rua, ferrovia, trilha, linha de energia, ou muro e cerca. |
 | Route | Reta, seguindo o chão ou com curva natural. |
 | Shape | Largura, profundidade, curvas e inclinação. Na linha de energia: altura, distância, fios e curva dos fios. |
 | River | Água corrente, cachoeiras, pedras, plantas e margens. |
@@ -50,6 +56,18 @@ Terrain, Structures e Utilities também têm **Extend To Ground**, que preenche 
 | Crown | Largura, tufos, densidade e folhas penduradas. |
 | Details | Acabamento com slabs e escadas, chão em volta da base. |
 | Bush Shape, Mushroom Shape | A mesma ideia para arbustos e cogumelos. |
+
+## Palette & Ruins (Structures e Utilities)
+
+**Palette** troca a madeira, a pedra e os blocos pintados da construção toda por um conjunto pronto, escuro por escuro e claro por claro. Vidro, luzes, metal e plantas ficam. **Original** volta aos blocos do preset.
+
+![Uma casa nas 14 paletas](images/features/palettes.png)
+
+**Ruin Level** vai de 0 (desligado) a 5. Os níveis baixos quebram vidros, abrem buracos e põem musgo. Os altos deixam as paredes de baixo, com entulho em volta. A seed muda onde quebra.
+
+![Níveis de ruína de 0 a 5](images/features/ruins.png)
+
+Os dois continuam ligados quando você escolhe outro preset.
 
 ## Structures
 

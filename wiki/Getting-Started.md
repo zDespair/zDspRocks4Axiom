@@ -6,7 +6,7 @@ All tools work the same way. Learn one and you know the others.
 |---|---|---|
 | Rock Formation | Rocks, cliffs, mountains, arches, floating islands | [Presets](Presets) |
 | Terrain | Whole landscapes, arenas, glitched land | [Terrain](Terrain) |
-| River & Path | Rivers, roads, streets, railways, power lines between points you click | [River & Path](River-and-Path) |
+| River & Path | Rivers, roads, streets, railways, power lines and walls between points you click | [River & Path](River-and-Path) |
 | Trees | Trees, bushes, mushrooms | [Trees](Trees) |
 | Buildings: Structures | Houses, towers, temples, city, steampunk, lamp posts | [Structures](Buildings) |
 | Buildings: Utilities | Ships, airships, spaceships, cars, bridges, signs, mazes | [Utilities](Building-Utilities) |
