@@ -6,10 +6,10 @@ All tools work the same way. Learn one and you know the others.
 |---|---|---|
 | Rock Formation | Rocks, cliffs, mountains, arches, floating islands | [Presets](Presets) |
 | Terrain | Whole landscapes, arenas, glitched land | [Terrain](Terrain) |
-| River & Path | Rivers, roads, streets, railways between points you click | [River & Path](River-and-Path) |
+| River & Path | Rivers, roads, streets, railways, power lines between points you click | [River & Path](River-and-Path) |
 | Trees | Trees, bushes, mushrooms | [Trees](Trees) |
 | Buildings: Structures | Houses, towers, temples, city, steampunk, lamp posts | [Structures](Buildings) |
-| Buildings: Utilities | Ships, airships, spaceships, bridges, signs, mazes | [Utilities](Building-Utilities) |
+| Buildings: Utilities | Ships, airships, spaceships, cars, bridges, signs, mazes | [Utilities](Building-Utilities) |
 
 ![Terrain, trees, buildings, airships](images/features/tools.png)
 
@@ -18,7 +18,7 @@ All tools work the same way. Learn one and you know the others.
 1. Open Axiom's editor and pick the tool in the tool bar.
 2. Choose a **Type** (if the tool has one) and then a **Preset**. The numbers match the ones in this wiki.
 3. **Right-click** the ground. A see-through preview appears.
-4. Move it with the gizmo or the arrow keys, turn it with **R**. Right-click again for another version. Change any slider and the preview follows.
+4. Move it with the gizmo or the arrow keys, turn it with **R** (Shift + R goes back). Right-click again for another version. Change any slider and the preview follows.
 5. Press **Enter** to place it, or **Delete** to cancel. **Ctrl+Z** undoes it.
 
 River & Path is the exception: each click adds a point, and Enter builds the whole line.

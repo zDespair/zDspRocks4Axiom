@@ -1,5 +1,7 @@
 # Advanced Mode (Rocks)
 
+This page is only about Rock Formation. For the others, see [Options of Each Tool](Tool-Options).
+
 Tick **Advanced Mode** at the top of the tool window. Everything from [Easy Mode](Easy-Mode) is still there; this page only covers what's added. Presets are a good starting point here too: apply one, then see which sliders it uses.
 
 In Advanced Mode picking a preset doesn't apply it until you press **Apply**, so you can't wipe your settings by accident.

@@ -1,6 +1,6 @@
 # Rios e Caminhos
 
-Clique em pontos no chão (como na ferramenta Line do Axiom) e crie entre eles um rio, riacho, estrada, rua, ferrovia ou trilha. Enter coloca, Delete remove o último ponto.
+Clique em pontos no chão (como na ferramenta Line do Axiom) e crie entre eles um rio, riacho, estrada, rua, ferrovia, trilha ou linha de energia. Enter coloca, Delete remove o último ponto.
 
 **Ramificações:** clique com o botão direito num ponto existente para criar um braço a partir dele; os rios podem se juntar e se dividir. O volume de água se soma onde dois rios se encontram (dois rios de largura 10 dão um de uns 14, mais fundo) e se reparte onde eles se dividem.
 
@@ -11,5 +11,18 @@ Clique em pontos no chão (como na ferramenta Line do Axiom) e crie entre eles u
 | ![Rio ramificado](images/paths/river-graph.png)<br>**River:** dois braços se juntando | ![Cachoeira](images/paths/waterfall.png)<br>**Degraus e cachoeira** |
 | ![Cruzamento](images/paths/road-junction.png)<br>**Road:** os braços se encontram num cruzamento só | ![Rua](images/paths/street.png)<br>**Street:** calçadas, meio-fio e postes |
 | ![Ferrovia](images/paths/rail.png)<br>**Railway:** construída sobre pilares até o chão | ![Atalhos](images/paths/desire-paths.png)<br>**Desire paths** (vista de cima): atalhos pela grama onde a estrada dá a volta |
+
+## Linha de energia (Power Line)
+
+![Postes de madeira, de concreto e torres de alta tensão](images/paths/power-line.png)
+
+Escolha **Power Line** no Type. Cada ponto que você clica ganha um poste, e outros são distribuídos por igual entre eles. Os braços viram conforme a linha, e dá para fazer ramificações.
+
+- **Poles**: Wooden Poles (madeira), Concrete Poles (concreto) ou High Voltage Towers (alta tensão).
+- **Height** e **Distance**: altura e distância. O poste cresce sozinho onde o fio chegaria perto demais do chão.
+- **Cables** e **Cable Sag**: o quanto os fios pendem.
+- **Transformers** e **Street Lights**: só nos postes de madeira e concreto.
+
+O tipo Lamp Posts & Power Lines em [Estruturas](Construcoes) continua fazendo uma fila reta.
 
 Opções em resumo: Type, Route (Straight / Follow Ground / Natural Route), largura, profundidade, curvas, cachoeiras, pedras, vegetação, pintura das margens, faixas, calçadas, postes, estradas gastas, atalhos (quantidade, largura e dois blocos próprios) e todos os blocos. Cada seção tem um botão **Reset**.

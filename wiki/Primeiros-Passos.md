@@ -6,10 +6,10 @@ Todas as ferramentas funcionam do mesmo jeito. Aprendeu uma, sabe usar as outras
 |---|---|---|
 | Rock Formation | Rochas, penhascos, montanhas, arcos, ilhas flutuantes | [Galeria](Galeria-de-Presets) |
 | Terrain | Paisagens inteiras, arenas, terreno com glitch | [Terrenos](Terrenos) |
-| River & Path | Rios, estradas, ruas e trilhos entre os pontos que você clica | [Rios e Caminhos](Rios-e-Caminhos) |
+| River & Path | Rios, estradas, ruas, trilhos e linhas de energia entre os pontos que você clica | [Rios e Caminhos](Rios-e-Caminhos) |
 | Trees | Árvores, arbustos, cogumelos | [Árvores](Arvores) |
 | Buildings: Structures | Casas, torres, templos, cidade, steampunk, postes | [Estruturas](Construcoes) |
-| Buildings: Utilities | Navios, dirigíveis, naves, pontes, placas, labirintos | [Utilitários](Utilitarios) |
+| Buildings: Utilities | Navios, dirigíveis, naves, carros, pontes, placas, labirintos | [Utilitários](Utilitarios) |
 
 ![Terreno, árvores, construções, dirigíveis](images/features/tools.png)
 
@@ -18,7 +18,7 @@ Todas as ferramentas funcionam do mesmo jeito. Aprendeu uma, sabe usar as outras
 1. Abra o editor do Axiom e escolha a ferramenta na barra.
 2. Escolha um **Type** (se a ferramenta tiver) e depois um **Preset**. Os números são os mesmos desta wiki.
 3. Clique com o **botão direito** no chão. Aparece um preview transparente.
-4. Mova com o gizmo ou as setas e gire com **R**. Clique de novo para outra versão. Mexa em qualquer opção e o preview acompanha.
+4. Mova com o gizmo ou as setas e gire com **R** (Shift + R volta). Clique de novo para outra versão. Mexa em qualquer opção e o preview acompanha.
 5. **Enter** coloca e **Delete** cancela. **Ctrl+Z** desfaz.
 
 A exceção é River & Path: cada clique adiciona um ponto, e Enter constrói a linha toda.

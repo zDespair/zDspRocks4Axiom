@@ -1,22 +1,63 @@
 # Controles
 
+## Todas as ferramentas com preview
+
+Rock Formation, Terrain, Trees, Structures e Utilities.
+
 | Tecla / ação | O que faz |
 |---|---|
 | Botão direito | Cria o preview onde você clicou. Se já existir um, ele vai para lá. |
-| Enter | Coloca o preview (e todas as formações esperando, no Deferred Placement). |
-| Delete | Cancela o preview. No Deferred Placement remove a que você está editando e volta para a anterior. |
+| Enter | Coloca o preview. |
+| Delete | Cancela o preview. |
 | Ctrl+Z | Desfaz, como qualquer edição do Axiom. |
-| Arrastar o gizmo (esquerdo) | Setas / cubo do meio movem, anéis giram. |
-| Setas | Movem em X / Z. |
+| Arrastar o gizmo (esquerdo) | Setas e cubo do meio movem, o anel gira. |
+| Setas | Movem para frente, trás e lados, a partir de onde você olha. |
 | Page Up / Page Down | Sobe / desce. |
 | Shift + tecla de mover | Move 5 vezes mais. |
-| R / T / Y | Gira yaw / pitch / roll pelo Rotate Step (15° por padrão). Com Shift gira ao contrário. |
-| Alt + botão direito | Só no Deferred Placement: seleciona a formação esperando mais perto do clique para editar. |
-| Ctrl + clique num slider | Digita um valor exato (comportamento normal do ImGui). |
+| R / Shift + R | Gira para um lado / para o outro. O passo está na tabela abaixo. |
+| Ctrl + clique num slider | Digita um valor exato. |
 
-Algumas observações:
+Se você mudou as teclas de mover (nudge) do Axiom, o preview usa as suas em vez das setas.
 
-- As teclas só funcionam com o preview na tela e sem nenhum campo de texto ativo.
-- Com **Face Player Direction** ligado, cada preview novo vira para onde você está olhando. Os sliders de Rotate somam por cima.
-- Com **Follow Terrain** ligado, mover o preview para o lado reajusta as rochas ao chão do novo lugar. O mesmo vale para metaballs e erosão com **Adapt To Terrain**.
-- **Place Without Confirmation** pula o preview: o clique direito já coloca. Aí o gizmo e o Deferred Placement não se aplicam.
+| Ferramenta | Quanto o R gira |
+|---|---|
+| Rock Formation | Rotate Step, 15° no começo. **T** inclina e **Y** rola também. |
+| Terrain | Rotation Step, 15° no começo. |
+| Trees | Sempre 90°. |
+| Structures, Utilities | Rotation Step, 90° no começo. Outros ângulos funcionam, mas ficam menos limpos. |
+
+As teclas só funcionam com o preview na tela e sem nenhum campo de texto ativo.
+
+## River & Path
+
+| Tecla / ação | O que faz |
+|---|---|
+| Botão direito no chão | Adiciona um ponto. |
+| Botão direito num ponto | Continua a partir dele, para fazer um braço. |
+| Enter | Constrói a linha toda. |
+| Delete | Remove o último ponto. |
+
+## Trees: modo Brush
+
+Coloque **Mode** em Brush para plantar várias árvores a cada clique.
+
+| Tecla / ação | O que faz |
+|---|---|
+| Botão direito | Planta árvores em volta do clique. |
+| Enter | Coloca todas as que estão esperando (com **Deferred** ligado). |
+| Delete | Limpa as que estão esperando. |
+| < e > na janela | Escolhem uma árvore, para mover ou girar só ela. |
+
+Com **Deferred** desligado, cada clique já coloca.
+
+## Só no Rock Formation
+
+| Tecla / ação | O que faz |
+|---|---|
+| Alt + botão direito | No Deferred Placement: seleciona a formação esperando mais perto para editar. |
+| Enter | No Deferred Placement: coloca todas as formações esperando. |
+| Delete | No Deferred Placement: remove a que você está editando e volta para a anterior. |
+
+- **Face Player Direction** vira cada preview novo para onde você está olhando. Os sliders de Rotate somam por cima.
+- **Follow Terrain** reajusta as rochas ao chão sempre que você move o preview. **Adapt To Terrain** faz o mesmo para metaballs e erosão.
+- **Place Without Confirmation** pula o preview: o clique direito já coloca.

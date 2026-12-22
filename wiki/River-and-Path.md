@@ -1,6 +1,6 @@
 # River & Path
 
-Click points on the ground (like Axiom's Line tool) and get a river, stream, road, street, railway or trail between them. Enter places it, Delete removes the last point.
+Click points on the ground (like Axiom's Line tool) and get a river, stream, road, street, railway, trail or power line between them. Enter places it, Delete removes the last point.
 
 **Graph:** right click an existing point to branch from it; rivers can join and split. Water volume adds up where rivers meet (two rivers 10 wide give one about 14 wide and deeper) and is shared where they split.
 
@@ -11,5 +11,18 @@ Click points on the ground (like Axiom's Line tool) and get a river, stream, roa
 | ![River graph](images/paths/river-graph.png)<br>**River:** two branches joining | ![Waterfall](images/paths/waterfall.png)<br>**Steps and waterfall** |
 | ![Road junction](images/paths/road-junction.png)<br>**Road:** branches meet in one junction | ![Street](images/paths/street.png)<br>**Street:** sidewalks, kerbs, lamps |
 | ![Rail](images/paths/rail.png)<br>**Railway:** a build, on piers down to the ground | ![Desire paths](images/paths/desire-paths.png)<br>**Desire paths** (top view): shortcuts across the grass where the roads go the long way round |
+
+## Power Line
+
+![Wooden poles, concrete poles, high voltage towers](images/paths/power-line.png)
+
+Choose **Power Line** as the Type. Every point you click gets a pole, and more poles are spread evenly between them. The arms turn to face the line, and branches work too.
+
+- **Poles**: Wooden Poles, Concrete Poles or High Voltage Towers.
+- **Height** and **Distance**: size and gap. A pole grows by itself where the cable would come too close to the ground.
+- **Cables** and **Cable Sag**: how much the cables hang.
+- **Transformers** and **Street Lights**: only on wooden and concrete poles.
+
+The Lamp Posts & Power Lines type in [Structures](Buildings) still makes a straight row.
 
 Options in short: Type, Route (Straight / Follow Ground / Natural Route), width, depth, meander, waterfalls, rocks, vegetation, bank paint, markings, sidewalks, lamps, worn roads, desire paths (Shortcuts amount, width, their own two blocks) and every block. Each section has a **Reset** button.

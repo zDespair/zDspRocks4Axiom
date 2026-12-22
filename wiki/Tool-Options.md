@@ -1,0 +1,79 @@
+# Options of Each Tool
+
+What each section of the window is for. Names are the ones in the mod. Every section has its own **Reset**, and hovering an option shows a tooltip.
+
+Only Rock Formation has an [Easy](Easy-Mode) and an [Advanced](Advanced-Mode) mode. The other tools show only the options that the chosen Type uses.
+
+## In every tool with a preview
+
+| Section | Use it to |
+|---|---|
+| Blocks | Swap any block. Lists take several blocks, each with a percentage. |
+| Placement | Turn, change the Move Step, keep existing blocks and set the preview opacity. |
+| Seed | Repeat a result, or get a new one with every click. |
+
+Terrain, Structures and Utilities also have **Extend To Ground**, which fills the gap under the build on uneven ground.
+
+## Terrain
+
+| Section | Use it to |
+|---|---|
+| Shape | Choose the relief, size, height, roughness, erosion and edge. |
+| Squares, Glitch & Walking | Make it blocky, broken or walkable, or cut out square chunks. |
+| Relief Details | Change what is special about that relief (volcano, dunes, terraces, arena...). |
+| Landmarks | Add big natural features, such as tilted slabs and arches. |
+| Rocks, Caves & Snow | Rock count and size, caves, snow line. |
+| Surface | Strata, cracks, grass and rock on slopes. |
+| Paint With | **Blocks** uses blocks you pick. **Colors** picks blocks close to your colours. |
+| Meadow (Plants) | Grass and flowers. |
+| Decay | Pieces falling apart, in levels 1 to 5. |
+| Blacklist Blocks | Blocks it should never use. |
+| Light | Shadows painted with darker blocks. |
+
+## River & Path
+
+| Section | Use it to |
+|---|---|
+| Type | River, stream, road, street, railway, trail or power line. |
+| Route | Straight, following the ground, or a natural curve. |
+| Shape | Width, depth, curves and slopes. For a power line: height, distance, cables and sag. |
+| River | Flowing water, waterfalls, rocks, plants and banks. |
+| Details | Markings, sidewalks, lamps, worn roads and desire paths. |
+
+## Trees, bushes and mushrooms
+
+| Section | Use it to |
+|---|---|
+| Mode | One tree at a time, or **Brush** for many. Brush can mix several presets. |
+| Shape & Trunk | Height, trunk, crown start, lean and roots. |
+| Branches | Number, angle, length and levels. **Tiers** for pines, **Crown Form** for cartoon trees. |
+| Crown | Width, clumps, density and hanging leaves. |
+| Details | Slab and stair trim, ground around the base. |
+| Bush Shape, Mushroom Shape | The same idea for bushes and mushrooms. |
+
+## Structures
+
+| Section | Use it to |
+|---|---|
+| House Shape, Footprint | Plan (square, L, T, U...), length, width and wings. |
+| Floors & Walls, Floors | Floors, height, jetty, windows and timber. |
+| Roof | Shape, pitch, eaves, ends and chimneys. |
+| Additions | Stair tower, porch, bay windows and sheds. |
+| Facade, Balconies | Windows, pilasters, bands and balconies of tall buildings. |
+| Interior | Stairs, rooms and furniture. |
+| Depth & Relief | Deep windows, wall blocks on corners and columns, ledges. |
+| Seed > Build Variation | Small size changes with every click. |
+
+**Recessed Panels** (Timber Houses with a Jetty) sets the walls one block back between the beams, so the frame stands out. It's on at the start.
+
+## Utilities
+
+| Type | Main sections |
+|---|---|
+| Ship | Hull, Masts & Sails, Water |
+| Airship | Balloon, Ship |
+| Submarine | Hull, Tower & Deck, Fins & Propeller, Inside & Water |
+| Road Vehicle | Vehicle, and Side by Side to park several in a row |
+| Bridge | Bridge, Structure, Deck & Details, Underside & Details |
+| Billboard / Sign | Sign, Content & Neon, LED Rows |
+| Maze | Maze Size, Layout, Details |

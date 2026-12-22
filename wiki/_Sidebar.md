@@ -4,8 +4,9 @@
 - [Installation](Installation)
 - [Getting Started](Getting-Started)
 - [Controls](Controls)
-- [Easy Mode](Easy-Mode)
-- [Advanced Mode](Advanced-Mode)
+- [Options of Each Tool](Tool-Options)
+- [Rocks: Easy Mode](Easy-Mode)
+- [Rocks: Advanced Mode](Advanced-Mode)
 - [Presets](Presets)
 - [FAQ](FAQ)
 
@@ -13,8 +14,9 @@
 - [Instalação](Instalacao)
 - [Primeiros Passos](Primeiros-Passos)
 - [Controles](Controles)
-- [Modo Fácil](Modo-Facil)
-- [Modo Avançado](Modo-Avancado)
+- [Opções de Cada Ferramenta](Opcoes-das-Ferramentas)
+- [Rochas: Modo Fácil](Modo-Facil)
+- [Rochas: Modo Avançado](Modo-Avancado)
 - [Galeria de Presets](Galeria-de-Presets)
 - [Dúvidas](Duvidas)
 

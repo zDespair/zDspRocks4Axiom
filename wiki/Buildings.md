@@ -6,7 +6,7 @@ Pick the **Type** first (the titles below), then the preset: the numbers are the
 
 Useful options: **Build Variation** (sizes change a little with every click), **Wall Paint → Smooth Gradient** (colour falls slowly from the top of each wall), **Windows on the Front Only**, **Staggered Fronts**, **Hillside**, **Passages** (walk under a house) and **Raised Ground Floor** (plinth with front steps).
 
-Timber and village houses have **Additions**: stair tower, porch or veranda, bay windows, lean-to sheds; plus **Roof Ends**, **Timber Pattern** and **Mixed Tiles**. **Interior** adds stairs and furniture.
+Timber and village houses have **Additions**: stair tower, porch or veranda, bay windows, lean-to sheds; plus **Roof Ends**, **Timber Pattern** and **Mixed Tiles**. **Recessed Panels** sets the walls back between the beams of jettied floors. **Interior** adds stairs and furniture.
 
 Apartment towers, twin towers, hospital and hotel have a real inside: a stairwell to every floor, corridors, doors and furnished rooms. Untick **Interior** for an empty shell.
 

@@ -1,5 +1,7 @@
 # Modo Fácil (Rochas)
 
+Esta página é só do Rock Formation. Para as outras, veja [Opções de Cada Ferramenta](Opcoes-das-Ferramentas).
+
 É o que aparece quando você abre a ferramenta. Se você usa mais os presets e ajusta poucas coisas, não precisa sair dele. Tudo abaixo está na mesma ordem da janela da ferramenta.
 
 No jogo, passe o mouse em qualquer opção para ver uma dica rápida (em inglês, como o resto do mod).
