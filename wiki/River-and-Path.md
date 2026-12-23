@@ -37,4 +37,14 @@ Choose **Wall / Fence** as the Type and click the corners. The top stays level b
 - **Gates Per Stretch**: openings between every two points. For a gate in an exact place, click a point close to each side of it.
 - **Towers On Points** (City Wall): a round tower on every point. Untick it for a plain wall.
 
+## Roller Coaster
+
+![A closed circuit with a loop](images/paths/coaster.png)
+
+Choose **Roller Coaster** as the Type and click the way round, in order. The first point is the station, then comes the lift, the big drop and hills that get lower. The track never goes under the ground.
+
+- **Height**: top of the lift.
+- **Loops**: up to 4. They only fit in long, straight stretches after the first drop.
+- **Closed Circuit**: joins the last point to the first one, with three points or more.
+
 Options in short: Type, Route (Straight / Follow Ground / Natural Route), width, depth, meander, waterfalls, rocks, vegetation, bank paint, markings, sidewalks, lamps, worn roads, desire paths (Shortcuts amount, width, their own two blocks) and every block. Each section has a **Reset** button.

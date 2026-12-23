@@ -37,4 +37,14 @@ Escolha **Wall / Fence** no Type e clique nos cantos. O topo fica nivelado entre
 - **Gates Per Stretch**: aberturas entre cada dois pontos. Para um portão num lugar exato, clique um ponto perto de cada lado dele.
 - **Towers On Points** (City Wall): uma torre redonda em cada ponto. Desmarque para uma muralha simples.
 
+## Montanha-russa (Roller Coaster)
+
+![Um circuito fechado com loop](images/paths/coaster.png)
+
+Escolha **Roller Coaster** no Type e clique o trajeto em ordem. O primeiro ponto é a estação. Depois vêm a subida, a grande queda e morros cada vez mais baixos. O trilho nunca passa por baixo do chão.
+
+- **Height**: altura do topo da subida.
+- **Loops**: até 4. Só cabem em trechos longos e retos depois da primeira queda.
+- **Closed Circuit**: liga o último ponto ao primeiro, com três pontos ou mais.
+
 Opções em resumo: Type, Route (Straight / Follow Ground / Natural Route), largura, profundidade, curvas, cachoeiras, pedras, vegetação, pintura das margens, faixas, calçadas, postes, estradas gastas, atalhos (quantidade, largura e dois blocos próprios) e todos os blocos. Cada seção tem um botão **Reset**.

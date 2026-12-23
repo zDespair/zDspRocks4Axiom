@@ -37,7 +37,7 @@ The keys only work while the preview exists and you're not typing in a text fiel
 | Enter | Build the whole line. |
 | Delete | Remove the last point. |
 
-## Forest & Village
+## Area Builder
 
 | Key / action | What it does |
 |---|---|

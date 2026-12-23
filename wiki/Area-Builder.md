@@ -1,0 +1,76 @@
+# Area Builder
+
+Click the corners of an area and it is filled with a whole forest, village, harbor, dungeon or theme park. Choose which one with **Type**.
+
+1. Right-click two opposite corners for a rectangle, or three and more corners for any outline.
+2. Wait for the preview. **Reroll** gives another version with the same options.
+3. **Enter** places everything as one undo step. **Delete** removes the last corner.
+
+An area can be up to 384 blocks long. Big or dense areas take a few seconds. The ground is only read in chunks your game has loaded.
+
+## Forest
+
+![The 18 kinds of forest](images/features/forests.png)
+
+- **Forest**: the mix of trees, bushes, mushrooms, plants and floor.
+- **Density**: from trees far apart to crowns growing into each other.
+- **Small Trees**, **Bushes**, **Mushrooms**, **Plants**, **Fallen Logs** and **Rocks**: how much of each. 0 leaves it out.
+- **Clearings**: open places with grass and flowers.
+- **Soft Edge**: the forest gets thinner towards the outline.
+- **Paint The Floor**: patches of podzol, moss, sand or nylium on the ground.
+
+Plants only stand on earth, so on bare stone you get trees but no grass.
+
+## Village / Town
+
+![The 14 village styles](images/features/villages.png)
+
+The area is cut into blocks by streets. Big buildings go near the middle, and houses line the streets with their fronts to them. Each house has a foundation and a path from its door.
+
+- **Style**: houses, big buildings, streets, trees and lamps. It also sets the usual sizes.
+- **Block Size** and **Street Width**: how the area is cut. Two rows of houses need blocks of about 40.
+- **Houses**, **Gap** and **Front Yard**: how close together it all stands.
+- **Max Slope**: a plot steeper than this stays empty. Raise it on hills.
+- **Palette** and **Ruin Level**: change every building at once, for example into an abandoned village.
+- **Surround With**: a wall, hedge, fence or city wall on the outline, open where a street goes through.
+- **Fields** appear only in villages. **Parked Cars** appear only in European Town, Modern Suburb and City.
+
+If only a few houses fit, click a bigger area or lower **Block Size**. A village needs about 100 x 100 blocks to look right, and a city about 150 x 150.
+
+## Harbor
+
+![Four harbors](images/features/harbors.png)
+
+Click the corners over a shore, with some land and some water inside. The quay follows the shoreline and the water is deepened for the ships. On dry land, a basin is dug and filled with water.
+
+- **Harbor**: Old Harbor, Fishing Docks, Cargo Port or Steampunk Port.
+- **Land Side**: where the land is. Automatic picks the side with the least water.
+- **Ships**: how many places have a ship. **Containers** sets how high they are stacked in a Cargo Port.
+- **Breakwater**: a stone arm with a lighthouse on its end. It needs an area over 60 blocks wide.
+
+It needs at least 36 blocks in both directions. About 100 x 100 looks right, and 130 for a Cargo Port.
+
+## Dungeon
+
+![The 10 kinds of dungeon, without ceilings](images/features/dungeons.png)
+
+Rooms and corridors under the area. Every room can be reached, and a spiral stair leads up to a small stone roof on the surface.
+
+- **See Inside**: the preview shows the dungeon above the ground and without ceilings. It is still placed underground, with ceilings.
+- **Depth**: earth between the lowest ground of the area and the first ceiling. **Levels**: up to 5 floors on top of each other.
+- **Rooms**, **Room Size** and **Extra Ways**: how full and how branched it is.
+- **Cave Rooms**: how many rooms are rough caves.
+- **Furnish**: treasure, library, cells, throne, crypt, pool, forge, altar and store. Turn it off for empty rooms.
+
+It needs at least 25 blocks in both directions.
+
+## Theme Park
+
+![A theme park of 170 x 170 blocks](images/features/park.png)
+
+Paths with rides, stalls, trees and a fence. The big rides stand near the middle: Ferris wheel, roller coaster, circus tent, drop tower, swing ride, pirate swing and haunted house.
+
+- **Big Rides** and **Small Rides & Stalls**: how many of each.
+- The street, gap, palette and wall options work as in a village.
+
+About 150 x 150 blocks fit most of the big rides. For a roller coaster of your own, use the **Roller Coaster** type in [River & Path](River-and-Path).

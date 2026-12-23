@@ -46,7 +46,7 @@ Every tool also has **Favorites & My Presets**:
 | River | Flowing water, waterfalls, rocks, plants and banks. |
 | Details | Markings, sidewalks, lamps, worn roads and desire paths. |
 
-See [Forest & Village](Forest-and-Village) for the options of that tool.
+See [Area Builder](Area-Builder) for the options of that tool.
 
 ## Trees, bushes and mushrooms
 

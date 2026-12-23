@@ -37,7 +37,7 @@ As teclas só funcionam com o preview na tela e sem nenhum campo de texto ativo.
 | Enter | Constrói a linha toda. |
 | Delete | Remove o último ponto. |
 
-## Forest & Village
+## Area Builder
 
 | Tecla / ação | O que faz |
 |---|---|
