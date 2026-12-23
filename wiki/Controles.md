@@ -49,7 +49,7 @@ No Forest com **Fill** em Brush: segure o botão direito para pintar, Enter colo
 
 ## Mover os pontos
 
-River & Path, Area Builder, Cloth Builder e Loft deixam mover os pontos que você clicou.
+River & Path, Area Builder, Cloth Builder, Loft e Biome Land deixam mover os pontos que você clicou.
 
 | Tecla / ação | O que faz |
 |---|---|

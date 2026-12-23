@@ -49,7 +49,7 @@ In Forest with **Fill** on Brush: hold the right mouse button to paint, Enter pl
 
 ## Moving points
 
-River & Path, Area Builder, Cloth Builder and Loft all let you move the points you clicked.
+River & Path, Area Builder, Cloth Builder, Loft and Biome Land all let you move the points you clicked.
 
 | Key / action | What it does |
 |---|---|

@@ -23,6 +23,7 @@
 
 **Other tools**
 - [Terrain Presets](Terrain)
+- [Biome Land](Biome-Land)
 - [River & Path](River-and-Path)
 - [Area Builder](Area-Builder)
 - [Cloth Builder](Cloth-Builder)
@@ -33,6 +34,7 @@
 
 **Outras ferramentas**
 - [Presets de Terreno](Terrenos)
+- [Terra de Biomas](Terra-de-Biomas)
 - [Rios e Caminhos](Rios-e-Caminhos)
 - [Construtor de Áreas](Construtor-de-Areas)
 - [Construtor de Tecidos](Construtor-de-Tecidos)

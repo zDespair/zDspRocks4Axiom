@@ -1,0 +1,36 @@
+# Terra de Biomas (Biome Land)
+
+Clique o contorno de um terreno novo, desenhe regiões com bioma próprio dentro dele e coloque pontos de altura. O terreno nasce sobre o chão que já existe e se encontra com ele no contorno.
+
+![Quatro terrenos feitos em chão irregular](images/features/land.png)
+
+1. Clique o contorno com o botão direito: dois pontos para um retângulo, três ou mais para qualquer forma. Escolha o **Biome** dele.
+2. Aperte **New Region**, escolha um bioma e clique o contorno da região dentro do terreno. Dá para ter até 12 regiões.
+3. Para um morro ou vale seu, ligue **Clicks Add Height Points**, clique dentro do terreno e puxe o ponto para cima ou para baixo.
+4. **Enter** coloca tudo, como um só passo de desfazer. **Delete** tira o último ponto.
+
+Todo ponto pode ser movido com as setas ou em **Points**. Onde duas regiões se cobrem, vale a mais nova.
+
+## Biomas
+
+Planície, colinas de floresta, terras altas de pinheiro, colinas de bétula, floresta escura, colinas de selva, colinas de outono, campo de cerejeiras, pântano, savana, montanhas rochosas, picos nevados, floresta nevada, deserto, badlands, vulcão, terra de cogumelos, lago, praia, campo de flores, terra carmesim e terra distorcida.
+
+- Montanhas e vulcões sobem em direção ao meio da região. Uma região maior dá uma montanha mais larga.
+- O lago nunca fica mais alto que o ponto mais baixo da margem.
+
+## O terreno que já existe
+
+- **Follow Old Land**: 1 = os morros novos ficam em cima dos antigos. 0 = o chão antigo é alisado antes.
+- **Edge Width**: blocos do contorno até o terreno ter a altura completa.
+- **Keep Buildings**: tábuas, tijolos, pedregulho, lajes e outros blocos de construção ficam, e o terreno se aplaina perto deles. O que for feito só de terra, pedra, areia ou terracota conta como terreno.
+- **Clear Old Trees And Plants**: desligado = as plantas ficam, e o terreno mais alto as soterra.
+
+## Bordas e forma
+
+- **Blend Width** e **Irregular Borders**: como um bioma vira o outro.
+- **Curved Outlines**: desligado = linhas retas de ponto a ponto.
+- **Height** vale para o terreno todo, **Height Of This Region** para uma região.
+- **Erosion**: a chuva abre vales nas encostas.
+- **Biomes By Themselves**: divide a primeira região em até 12 lugares de um tema. As regiões desenhadas ficam como estão.
+
+O terreno pode ter até 384 blocos de comprimento. Um muito alto e grande é recusado com um aviso.

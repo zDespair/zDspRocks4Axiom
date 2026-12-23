@@ -9,6 +9,7 @@ Todas as ferramentas funcionam do mesmo jeito. Aprendeu uma, sabe usar as outras
 | River & Path | Rios, estradas, ruas, trilhos, linhas de energia e muros entre os pontos que você clica | [Rios e Caminhos](Rios-e-Caminhos) |
 | Area Builder | Uma floresta, vila, cidade, porto, dungeon ou parque de diversões na área que você clica | [Construtor de Áreas](Construtor-de-Areas) |
 | Cloth Builder | Toldos, velas, cortinas, bandeiras, tendas e tapetes entre os pontos que você clica | [Construtor de Tecidos](Construtor-de-Tecidos) |
+| Biome Land | Terreno novo com regiões de biomas diferentes, sobre o chão que já existe | [Terra de Biomas](Terra-de-Biomas) |
 | Loft | Canos, túneis, colunas, sofás curvos, telhados e cascos pelos pontos que você clica | [Ferramenta de Loft](Ferramenta-de-Loft) |
 | Trees | Árvores, arbustos, cogumelos | [Árvores](Arvores) |
 | Buildings: Structures | Casas, torres, templos, cidade, steampunk, postes | [Estruturas](Construcoes) |
