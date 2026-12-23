@@ -47,6 +47,21 @@ The keys only work while the preview exists and you're not typing in a text fiel
 
 In Forest with **Fill** on Brush: hold the right mouse button to paint, Enter places, and Delete takes back the last stroke.
 
+## Moving points
+
+River & Path, Area Builder, Cloth Builder and Loft all let you move the points you clicked.
+
+| Key / action | What it does |
+|---|---|
+| Left-click a marker | Choose that point. It turns orange. |
+| Drag the arrows | Move the point. The preview follows a moment after you stop. |
+| **Points** in the tool window | Move it by 1 or 5 blocks, or remove it. |
+
+- In River & Path and Area Builder, a point moved sideways follows the ground.
+- Up and down works in Cloth Builder and Loft, for Furnish Room and Change Palette, and for roads, streets and railways with **Route** on Straight.
+- Rocks, terrains, trees and buildings already have the arrows on the whole preview.
+- The forest brush has no points to move.
+
 ## Cloth Builder and Loft
 
 | Key / action | What it does |

@@ -47,6 +47,21 @@ As teclas só funcionam com o preview na tela e sem nenhum campo de texto ativo.
 
 No Forest com **Fill** em Brush: segure o botão direito para pintar, Enter coloca e Delete desfaz a última passada.
 
+## Mover os pontos
+
+River & Path, Area Builder, Cloth Builder e Loft deixam mover os pontos que você clicou.
+
+| Tecla / ação | O que faz |
+|---|---|
+| Botão esquerdo no marcador | Escolhe aquele ponto. Ele fica laranja. |
+| Arrastar as setas | Move o ponto. A prévia acompanha logo depois que você para. |
+| **Points** na janela da ferramenta | Move 1 ou 5 blocos por vez, ou remove o ponto. |
+
+- Em River & Path e Area Builder, o ponto movido para o lado segue o chão.
+- Subir e descer funciona em Cloth Builder e Loft, em Furnish Room e Change Palette, e em estradas, ruas e ferrovias com **Route** em Straight.
+- Rochas, terrenos, árvores e construções já têm as setas na prévia inteira.
+- O pincel de floresta não tem pontos para mover.
+
 ## Cloth Builder e Loft
 
 | Tecla / ação | O que faz |
