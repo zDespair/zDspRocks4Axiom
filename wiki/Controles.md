@@ -58,7 +58,7 @@ River & Path, Area Builder, Cloth Builder, Loft e Biome Land deixam mover os pon
 | **Points** na janela da ferramenta | Move 1 ou 5 blocos por vez, ou remove o ponto. |
 
 - Em River & Path e Area Builder, o ponto movido para o lado segue o chão.
-- Subir e descer funciona em Cloth Builder e Loft, em Furnish Room e Change Palette, e em estradas, ruas e ferrovias com **Route** em Straight.
+- Subir e descer funciona em Cloth Builder e Loft, em Furnish Room e Palette Changer, e em estradas, ruas e ferrovias com **Route** em Straight.
 - Rochas, terrenos, árvores e construções já têm as setas na prévia inteira.
 - O pincel de floresta não tem pontos para mover.
 

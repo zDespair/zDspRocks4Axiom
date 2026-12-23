@@ -93,6 +93,19 @@ Se couberem poucas casas, clique uma área maior ou diminua o **Block Size**. Um
 
 É um estilo próprio na lista **Style**, logo abaixo da **European Town** normal. As casas ficam coladas em volta de cada quarteirão, com uma casa de esquina em toda esquina e jardins no meio. A praça ocupa um quarteirão inteiro, com fonte e árvores, para que todos os outros fiquem fechados; ela precisa de uma área com quatro quarteirões ou mais. As opções são as de **City Blocks**. Com **Closed** em 1, as casas acompanham até chão inclinado, e as árvores no caminho são cortadas.
 
+## Cidade de prédios altos (High-Rise City)
+
+![As 16 cidades](images/features/cities.png)
+
+Clique uma área de uns 250 x 250 blocos. A cidade fica em um nível só, cada quarteirão é preenchido com torres cortadas para o lote, e viadutos, trens e passarelas passam por cima das ruas e por dentro das torres, em túneis.
+
+- **City**: Modern, Art Deco, Steampunk, Cyberpunk, Old Brick, Green Future, Concrete e Stacked Old City, cada uma com suas torres, pilares, trens, passarelas e postes. As **Tall & Chaotic** têm até 240 blocos de altura, com torres em cima de torres e viadutos uns sobre os outros.
+- **Tower Height**, **Chaos**, **Block Size**, **Street Width**: a forma da cidade. **Chaos** 0 = organizada e mais alta no centro.
+- **Rooms Inside**: paredes, escadas e móveis. Usa muito mais blocos.
+- **Road Viaducts**, **Train Lines**, **Height**, **Bends**: o que passa no alto. Cada linha tem um trem e, onde couber, uma estação com torre de elevador.
+- **Through The Towers**: desligado = os viadutos ficam sobre as ruas.
+- **Bridges Between Towers**, **Traffic**, **In The Air** (dirigíveis na steampunk, carros voadores na cyberpunk).
+
 ## Rios e lagos (Rivers & Lakes)
 
 ![Rios e lagos em quatro tipos de terreno, vistos de cima](images/features/rivers.png)
@@ -236,11 +249,12 @@ Em **Place**, escolha uma peça em vez de Whole Room e clique com o botão direi
 
 **Christmas Tree** coloca uma árvore decorada com presentes no cômodo, onde houver espaço.
 
-## Trocar a paleta (Change Palette)
+## Trocar a paleta (Palette Changer)
 
 ![Uma casa nos blocos dela e em três paletas](images/features/repaint.png)
 
 Clique em dois cantos em volta de uma construção pronta para dar a ela uma das 13 paletas. Madeira, pedra, concreto, terracota e lã mudam. Formas, vidro, luzes, metal e plantas ficam.
 
+- **Change Single Blocks**: todos os materiais da construção com ícone. Clique no ícone e escolha outro bloco; escadas, lajes, muros e troncos mudam junto. A mesma lista existe nas vilas, cidades, portos e ruas, e na ferramenta de construções em **Palette & Ruins**, antes de colocar.
 - **Height Above** e **Depth Below**: quanto a caixa passa acima e abaixo dos cantos.
 - **Keep Ground** e **Keep Trees**: o chão natural e as árvores ficam como estão. Se uma parte da construção for confundida com eles, desligue a opção.

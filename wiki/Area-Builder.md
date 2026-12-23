@@ -93,6 +93,19 @@ If only a few houses fit, click a bigger area or lower **Block Size**. A village
 
 A style of its own in the **Style** list, below the normal **European Town**. Row houses stand wall to wall round every block, with a corner house on every corner and gardens inside. The square is a whole block with a fountain and trees, so all the others stay closed; it needs an area with four blocks or more. The options are those of **City Blocks**. With **Closed** at 1 the houses follow even steep ground, and trees in the way are cut.
 
+## High-Rise City
+
+![The 16 cities](images/features/cities.png)
+
+Click about 250 x 250 blocks. The city stands on one level, every block is filled with towers cut to their plot, and road viaducts, trains and bridges go over the streets and through the towers in tunnels.
+
+- **City**: Modern, Art Deco, Steampunk, Cyberpunk, Old Brick, Green Future, Concrete and Stacked Old City, each with its own towers, piers, trains, bridges and lamps. The **Tall & Chaotic** ones are up to 240 blocks high, with towers on the roofs of other towers and ways one over the other.
+- **Tower Height**, **Chaos**, **Block Size**, **Street Width**: the shape of the city. **Chaos** 0 = orderly and highest in the middle.
+- **Rooms Inside**: walls, stairs and furniture. Needs many more blocks.
+- **Road Viaducts**, **Train Lines**, **Height**, **Bends**: what runs up high. Every train line gets a train and, where there is room, a station with a lift tower.
+- **Through The Towers**: off = the viaducts stay over the streets.
+- **Bridges Between Towers**, **Traffic**, **In The Air** (airships over the steampunk city, flying cars over the cyberpunk one).
+
 ## Rivers & Lakes
 
 ![Rivers and lakes on four kinds of ground, from above](images/features/rivers.png)
@@ -236,11 +249,12 @@ Set **Place** to a piece instead of Whole Room, and right-click the floor where 
 
 **Christmas Tree** adds a decorated tree with presents to a whole room, where there is space for it.
 
-## Change Palette
+## Palette Changer
 
 ![One house in its own blocks and in three palettes](images/features/repaint.png)
 
 Click two corners round a finished build to give it one of the 13 palettes. Wood, stone, concrete, terracotta and wool change. Shapes, glass, lights, metal and plants stay.
 
+- **Change Single Blocks**: every material of the build with its icon. Click an icon to choose another block; its stairs, slabs, walls and logs change with it. The same list is there for villages, cities, harbors and streets, and in the building tool under **Palette & Ruins**, before you place anything.
 - **Height Above** and **Depth Below**: how far the box reaches over and under the corners.
 - **Keep Ground** and **Keep Trees**: natural ground and trees stay as they are. If a part of the build is taken for one of them, turn that option off.

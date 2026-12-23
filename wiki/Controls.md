@@ -58,7 +58,7 @@ River & Path, Area Builder, Cloth Builder, Loft and Biome Land all let you move 
 | **Points** in the tool window | Move it by 1 or 5 blocks, or remove it. |
 
 - In River & Path and Area Builder, a point moved sideways follows the ground.
-- Up and down works in Cloth Builder and Loft, for Furnish Room and Change Palette, and for roads, streets and railways with **Route** on Straight.
+- Up and down works in Cloth Builder and Loft, for Furnish Room and Palette Changer, and for roads, streets and railways with **Route** on Straight.
 - Rocks, terrains, trees and buildings already have the arrows on the whole preview.
 - The forest brush has no points to move.
 

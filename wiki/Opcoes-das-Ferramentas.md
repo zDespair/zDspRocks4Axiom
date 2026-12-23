@@ -9,7 +9,7 @@ Só o Rock Formation tem [Modo Fácil](Modo-Facil) e [Modo Avançado](Modo-Avanc
 | Seção | Serve para |
 |---|---|
 | Blocks | Trocar qualquer bloco. As listas aceitam vários, cada um com uma porcentagem. |
-| Placement | Girar, mudar o Move Step, manter blocos existentes e a opacidade do preview. |
+| Placement | **Clicked Block Is** (qual parte da construção fica no bloco clicado), **Front Looks At Me** (a frente vira para você), girar, mudar o Move Step, manter blocos existentes e a opacidade do preview. |
 | Seed | Repetir um resultado, ou ter um novo a cada clique. |
 
 Terrain, Structures e Utilities também têm **Extend To Ground**, que preenche o vão embaixo da construção em chão irregular.

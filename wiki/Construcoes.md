@@ -113,6 +113,7 @@ Marcos do mundo e de fantasia, 33 presets em 13 planos.
 - **Rust Port**: pilhas de caixas irregulares sob telhados de telha. Com mais de 75 blocos de largura vira duas pilhas, com engrenagens, pontes e um bonde entre elas.
 - **Sky Palace**: fileiras de janelas acesas, torrinhas com relógio, uma torre-lanterna e, com mais de 60 blocos de largura, uma torre redonda com cúpula.
 - **Gear Forge House**, **Scrap House**, **Copper City Block**, **Steam Inn** e **Clock Tower On A Rock**.
+- **Steam Court**, **Great Steam Court**, **Rust Port Court** e **Steam Town Square** são quadrados com o centro vazio. Em **Layout & Flying** você muda o tamanho do vazio.
 - **Gear Wheel** e **Belt Drive** são peças avulsas. **Gear Size** vai até 41.
 - Os presets voadores usam **Layout & Flying**, que funciona em todos os outros também.
 - **Clássicos**: Sky Forge, Clock Arch, Steam Town Hall, Gear City, Clock Tower Dock e Perched Houses. **Free Plan** sorteia alas, torre do relógio, chaminés, cúpulas, caldeiras e engrenagens a cada semente.

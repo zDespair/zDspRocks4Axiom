@@ -113,6 +113,7 @@ Landmarks of the world and of fantasy, 33 presets on 13 plans.
 - **Rust Port**: stacks of odd boxes under tiled roofs. Over 75 blocks wide it becomes two stacks with gears, bridges and a tram between them.
 - **Sky Palace**: rows of lit windows, clock turrets, a lantern tower and, over 60 blocks wide, a round domed tower.
 - **Gear Forge House**, **Scrap House**, **Copper City Block**, **Steam Inn** and **Clock Tower On A Rock**.
+- **Steam Court**, **Great Steam Court**, **Rust Port Court** and **Steam Town Square** are squares with an empty centre. **Layout & Flying** changes the size of the empty middle.
 - **Gear Wheel** and **Belt Drive** are single parts. **Gear Size** goes up to 41.
 - The flying presets use **Layout & Flying**; it works on every other one too.
 - **Classic ones**: Sky Forge, Clock Arch, Steam Town Hall, Gear City, Clock Tower Dock and Perched Houses. **Free Plan** draws wings, clock tower, chimneys, domes, boilers and gears anew with each seed.

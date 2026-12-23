@@ -9,7 +9,7 @@ Only Rock Formation has an [Easy](Easy-Mode) and an [Advanced](Advanced-Mode) mo
 | Section | Use it to |
 |---|---|
 | Blocks | Swap any block. Lists take several blocks, each with a percentage. |
-| Placement | Turn, change the Move Step, keep existing blocks and set the preview opacity. |
+| Placement | **Clicked Block Is** (which part of the build stands on the clicked block), **Front Looks At Me**, turn, change the Move Step, keep existing blocks and set the preview opacity. |
 | Seed | Repeat a result, or get a new one with every click. |
 
 Terrain, Structures and Utilities also have **Extend To Ground**, which fills the gap under the build on uneven ground.
