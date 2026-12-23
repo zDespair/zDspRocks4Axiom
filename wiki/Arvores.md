@@ -10,7 +10,7 @@ Escolha primeiro o **Type** (os títulos abaixo) e depois o preset: os números 
 
 **Mushrooms**: **Stem Curve** curva o caule, **Fork Height** faz vários saírem do mesmo caule, e **Rim** coloca uma borda de outro bloco no chapéu. **Cap Form** tem 12 formatos.
 
-**Tipos:** [Trees](#trees) · [Small Trees](#small-trees) · [Cartoon Trees](#cartoon-trees) · [Flowering Bushes](#flowering-bushes) · [Grassy Bushes](#grassy-bushes) · [Wispy Shrubs](#wispy-shrubs) · [Mushrooms](#mushrooms)
+**Tipos:** [Trees](#trees) · [Small Trees](#small-trees) · [Cartoon Trees](#cartoon-trees) · [Stylized Trees](#stylized-trees) · [God Trees](#god-trees) · [Flowering Bushes](#flowering-bushes) · [Grassy Bushes](#grassy-bushes) · [Wispy Shrubs](#wispy-shrubs) · [Mushrooms](#mushrooms)
 
 ## Trees
 
@@ -50,6 +50,23 @@ Escolha primeiro o **Type** (os títulos abaixo) e depois o preset: os números 
 | ![Cartoon Candy Cloud](images/trees/80.png)<br>**80. Cartoon Candy Cloud** | ![Cartoon Cotton Candy](images/trees/81.png)<br>**81. Cartoon Cotton Candy** | ![Cartoon Disc Pine](images/trees/82.png)<br>**82. Cartoon Disc Pine** | ![Cartoon Snowy Disc Pine](images/trees/83.png)<br>**83. Cartoon Snowy Disc Pine** |
 | ![Cartoon Egg Tree](images/trees/84.png)<br>**84. Cartoon Egg Tree** | ![Cartoon Autumn Cloud](images/trees/85.png)<br>**85. Cartoon Autumn Cloud** | ![Cartoon Soft Ice](images/trees/86.png)<br>**86. Cartoon Soft Ice** | ![Cartoon Bell Pine](images/trees/87.png)<br>**87. Cartoon Bell Pine** |
 | ![Cartoon Snowy Bell Pine](images/trees/88.png)<br>**88. Cartoon Snowy Bell Pine** |  |  |  |
+
+## Stylized Trees
+
+![As 14 árvores estilizadas](images/features/stylized-trees.png)
+
+Árvores como um builder faz: tronco torcido de dois materiais, com sulcos e ocos escuros, galhos curvos com nuvens separadas e blocos incomuns (lã, concreto, vidro, minério, terracota esmaltada) para dar cor e textura.
+
+- As listas de blocos vão da sombra para a luz: o primeiro bloco fica embaixo, o último em cima. **Light And Shade** ajusta a força.
+- **Trunk & Roots**: altura, inclinação, curvas, torção, sulcos, base larga, ocos e raízes. **Limbs**: quantidade, comprimento, subida, curva, divisões e gravetos.
+- **Crown**: nuvens, pratos, guarda-chuva, galhos caídos ou sem folhas; borda irregular, folhas soltas, coisas penduradas, plantas em cima.
+- Elas vêm sem terreno. **Stands On** pode colocar uma pedra ou um morro.
+
+## God Trees
+
+![As 7 god trees](images/features/god-trees.png)
+
+A mesma árvore com mais de 100 blocos de altura e raízes longas que se dividem. A altura vai até 300; uma grande tem de 60 mil a 100 mil blocos. As menores também aparecem nas florestas **Stylized Wood** e **Stylized Fantasy**.
 
 ## Flowering Bushes
 
