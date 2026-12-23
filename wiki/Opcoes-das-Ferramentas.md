@@ -71,6 +71,16 @@ Veja [Construtor de Áreas](Construtor-de-Areas) e [Construtor de Tecidos](Const
 
 Os dois continuam ligados quando você escolhe outro preset.
 
+### Paletas com as cores
+
+![Uma casa em 12 paletas, um castelo em 12, e árvores](images/features/generated-palettes.png)
+
+- Toda paleta, estilo de blocos e menu de cor mostra as cores ao lado do nome. Numa construção, os quadradinhos mostram no que os blocos **dela** se transformam.
+- **Blocks of this build**, abaixo dos presets: os blocos principais do que está na tela. Pare o mouse num quadradinho para ver o nome.
+- **Generate Palettes** cria oito novas para clicar; aperte de novo para outras oito. Está em Structures, Utilities, nas ferramentas de área, em Terrain (rocha, chão e terra juntos, ou uma lista só), Trees, Rock Formation e nos cânions.
+- **Every Copy Another Palette** (Layout & Flying) e **Every House Another** (vilas e ruas) dão cores próprias a cada construção.
+- 30 paletas prontas.
+
 ## Structures
 
 | Seção | Serve para |

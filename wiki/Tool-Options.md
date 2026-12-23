@@ -63,13 +63,23 @@ See [Area Builder](Area-Builder), [Cloth Builder](Cloth-Builder) and [Loft](Loft
 
 **Palette** swaps the wood, stone and painted blocks of the whole build for a ready set, dark for dark and light for light. Glass, lights, metal and plants stay. **Original** goes back to the blocks of the preset.
 
-![One house in the 14 palettes](images/features/palettes.png)
+![One house in 14 of the palettes](images/features/palettes.png)
 
 **Ruin Level** goes from 0 (off) to 5. Low levels break glass, open holes and add moss. High levels leave the lower walls, with rubble round them. The seed changes where it breaks.
 
 ![Ruin levels 0 to 5](images/features/ruins.png)
 
 Both stay on when you pick another preset.
+
+### Palettes with their colours
+
+![One house in 12 palettes, one castle in 12, and trees](images/features/generated-palettes.png)
+
+- Every palette, block style and colour menu shows its colours beside the name. For a build the squares show what **its own** blocks turn into.
+- **Blocks of this build** under the presets: the main blocks of what is shown now. Rest the mouse on a square for its name.
+- **Generate Palettes** makes eight new ones to click on; press again for eight others. It is in Structures, Utilities, the area tools, Terrain (rock, ground and soil together, or one list), Trees, Rock Formation and canyons.
+- **Every Copy Another Palette** (Layout & Flying) and **Every House Another** (villages and streets) give each build colours of its own.
+- 30 ready palettes.
 
 ## Structures
 

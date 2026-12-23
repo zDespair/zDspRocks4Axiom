@@ -12,6 +12,20 @@ Clique em pontos no chão (como na ferramenta Line do Axiom) e crie entre eles u
 | ![Cruzamento](images/paths/road-junction.png)<br>**Road:** os braços se encontram num cruzamento só | ![Rua](images/paths/street.png)<br>**Street:** calçadas, meio-fio e postes |
 | ![Ferrovia](images/paths/rail.png)<br>**Railway:** construída sobre pilares até o chão | ![Atalhos](images/paths/desire-paths.png)<br>**Desire paths** (vista de cima): atalhos pela grama onde a estrada dá a volta |
 
+## Cânion (Canyon)
+
+![Os 14 estilos, aqui com rio](images/paths/canyons.png)
+
+São dois tipos: **Canyon** (seco) e **Canyon With River** (com rio). Clique nos pontos por onde ele passa. A rocha é escavada de verdade, então há paredes que se inclinam para fora, degraus, torres de pedra e pontes naturais.
+
+- **Style**: 14 estilos, do Grand Canyon e do cânion estreito até uma fenda de lava. Define tamanho, blocos e plantas, e tudo pode ser mudado.
+- **Width**, **Depth**, **Floor Width**: até 200 de largura e 150 de profundidade.
+- **Raise The Land**: levanta o terreno em vez de cavar. Em mundo plano, ou onde falta profundidade, isso acontece sozinho.
+- **Open Ends**: as pontas sobem até a superfície, para dar para entrar andando.
+- **Side Gullies**, **Rubble**, **Rock Towers**, **Natural Bridges**, **Side Falls**, **Plants & Trees**.
+- **Generate Palettes** cria oito conjuntos de cores de rocha para escolher.
+- Um cânion grande demais para a memória é feito menor, e a linha de status avisa.
+
 ## Linha de energia (Power Line)
 
 ![Postes de madeira, de concreto e torres de alta tensão](images/paths/power-line.png)

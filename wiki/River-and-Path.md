@@ -12,6 +12,20 @@ Click points on the ground (like Axiom's Line tool) and get a river, stream, roa
 | ![Road junction](images/paths/road-junction.png)<br>**Road:** branches meet in one junction | ![Street](images/paths/street.png)<br>**Street:** sidewalks, kerbs, lamps |
 | ![Rail](images/paths/rail.png)<br>**Railway:** a build, on piers down to the ground | ![Desire paths](images/paths/desire-paths.png)<br>**Desire paths** (top view): shortcuts across the grass where the roads go the long way round |
 
+## Canyon
+
+![The 14 styles, here with a river](images/paths/canyons.png)
+
+Two types: **Canyon** (dry) and **Canyon With River**. Click the points where it should run. The rock is really hollowed out, so walls lean out, and there are ledges, rock towers and natural bridges.
+
+- **Style**: 14 of them, from the Grand Canyon and a narrow slot canyon to a lava rift. It sets sizes, blocks and plants; all of it can be changed.
+- **Width**, **Depth**, **Floor Width**: up to 200 wide and 150 deep.
+- **Raise The Land**: builds the land up instead of cutting down. On a flat world, or wherever there is not enough depth, this happens by itself.
+- **Open Ends**: the ends climb to the surface, so you can walk in.
+- **Side Gullies**, **Rubble**, **Rock Towers**, **Natural Bridges**, **Side Falls**, **Plants & Trees**.
+- **Generate Palettes** makes eight sets of rock colours to choose from.
+- A canyon that is too big for the memory is made smaller, and the status line says so.
+
 ## Power Line
 
 ![Wooden poles, concrete poles, high voltage towers](images/paths/power-line.png)
