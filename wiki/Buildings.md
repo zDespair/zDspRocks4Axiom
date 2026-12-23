@@ -59,9 +59,13 @@ Whole quarters piled up into one build.
 
 ![The castles and cathedrals](images/features/castles.png)
 
-Castles and cathedrals of a great size, up to 300 blocks wide and high.
+Castles and cathedrals of a great size, up to 400 blocks wide and 380 high.
 
 - **Plan**: Stone Fortress, Gothic Castle, Spire Towers On Bridges, Fairytale Castle, Chateau On Piers, Cathedral, Bell Tower and Castle Wing.
+- **Citadel On Terraces** is the biggest: up to 6 **Terraces** of a crooked outline, each with walls, gates and corner towers, a keep with a hall to every side, and bridges out to towers that stand alone. A great one has about a million blocks and takes a few seconds.
+
+![A citadel from the front and from behind](images/features/citadel.png)
+
 - **Tower Tops**: battlements, spires or mixed. **Pointed**: 0 gives round arches, 1 gothic ones.
 - The wall list runs from the ground to the top, and the weights say how much of the height each block gets. **Weathering** makes them run into each other.
 - Towers have plank floors inside, but no rooms or stairs.
@@ -93,6 +97,7 @@ Single pieces to build with. **Piece** chooses what it is, **Kind Of It** the va
 A section every building type has, near the bottom of the options.
 
 - **Layout**: Hollow Square (Empty Centre), U, L, two rows face to face, or a long row. **Empty Width** and **Empty Depth** set the open middle, exactly from front to front, for mines and lobbies. **Fronts Look** inside or outside.
+- **Grouped On All Sides** joins relatives of other sizes on to the build: front, back, left and right in turn, high on its walls, on its roof, and lower when it flies. **Parts** sets how many, **Up And Down** how many leave the ground.
 - Stacked cities and castles stretch to the length of each side. Other types stand side by side, each with its own seed.
 - **Flying: Below It** hangs stone shafts, a cone, broken masonry or a machine hull under the build. Place it in the air.
 

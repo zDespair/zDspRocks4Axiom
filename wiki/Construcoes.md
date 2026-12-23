@@ -59,9 +59,13 @@ Bairros inteiros empilhados numa construção só.
 
 ![Os castelos e catedrais](images/features/castles.png)
 
-Castelos e catedrais bem grandes, até 300 blocos de largura e de altura.
+Castelos e catedrais bem grandes, até 400 blocos de largura e 380 de altura.
 
 - **Plan**: Stone Fortress, Gothic Castle, Spire Towers On Bridges, Fairytale Castle, Chateau On Piers, Cathedral, Bell Tower e Castle Wing.
+- **Citadel On Terraces** é o maior: até 6 **Terraces** de contorno irregular, cada um com muros, portões e torres nos cantos, uma torre central com um salão para cada lado e pontes até torres isoladas. Uma grande tem cerca de um milhão de blocos e leva alguns segundos.
+
+![Uma cidadela de frente e de costas](images/features/citadel.png)
+
 - **Tower Tops**: ameias, pontas ou misturado. **Pointed**: 0 dá arcos redondos, 1 góticos.
 - A lista da parede vai do chão ao topo, e os pesos dizem quanto da altura cada bloco ocupa. **Weathering** mistura um no outro.
 - As torres têm pisos de madeira por dentro, mas sem cômodos nem escadas.
@@ -93,6 +97,7 @@ Peças avulsas para construir. **Piece** escolhe o que é, **Kind Of It** a vari
 Uma seção que todo tipo de construção tem, perto do fim das opções.
 
 - **Layout**: Hollow Square (Empty Centre), U, L, duas fileiras frente a frente ou uma fileira longa. **Empty Width** e **Empty Depth** definem o meio aberto, exato de fachada a fachada, para minas e lobbies. **Fronts Look** para dentro ou para fora.
+- **Grouped On All Sides** junta parentes de outros tamanhos à construção: frente, trás, esquerda e direita, no alto das paredes, no telhado, e mais baixo quando ela voa. **Parts** define quantos, **Up And Down** quantos saem do chão.
 - Cidades empilhadas e castelos se esticam até o tamanho de cada lado. Os outros tipos ficam lado a lado, cada um com sua seed.
 - **Flying: Below It** pendura colunas de pedra, um cone, alvenaria quebrada ou um casco de máquina embaixo da construção. Coloque no ar.
 
