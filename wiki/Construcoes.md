@@ -23,6 +23,12 @@ Os prédios, o hospital e o hotel têm interior de verdade: escada até o terra�
 
 **Tipos:** [Storybook Houses](#storybook-houses) · [Grand Town Houses](#grand-town-houses) · [Stacked Cities](#stacked-cities) · [Great Castles](#great-castles) · [Great Steampunk](#great-steampunk) · [Cyberpunk Buildings](#cyberpunk-buildings) · [Walls, Arches & Pillars](#walls-arches--pillars) · [Layout & Flying](#layout--flying) · [Detailed Houses](#detailed-houses) · [Timber Houses](#timber-houses) · [Village Houses](#village-houses) · [Modern Houses](#modern-houses) · [European House](#european-house) · [Japanese Houses](#japanese-houses) · [Swiss Chalets](#swiss-chalets) · [Mediterranean Houses](#mediterranean-houses) · [Pueblo Houses](#pueblo-houses) · [Viking Longhouses](#viking-longhouses) · [Log Cabins](#log-cabins) · [Fairy House](#fairy-house) · [Mushroom House](#mushroom-house) · [Haunted House](#haunted-house) · [Pirate House](#pirate-house) · [Ship House](#ship-house) · [Magic Shrine](#magic-shrine) · [City Buildings](#city-buildings) · [Public Buildings](#public-buildings) · [Steampunk Buildings](#steampunk-buildings) · [Airship Platform](#airship-platform) · [Apartments & Towers](#apartments--towers) · [Town Houses (Row)](#town-houses-row) · [Corner Buildings](#corner-buildings) · [Favela](#favela) · [Tower](#tower) · [Grand Tower](#grand-tower) · [Lighthouse](#lighthouse) · [Palace](#palace) · [Church](#church) · [Cathedral](#cathedral) · [Arabic Palace](#arabic-palace) · [Egyptian Temple](#egyptian-temple) · [Mayan Pyramid](#mayan-pyramid) · [Chinese Temple](#chinese-temple) · [Lamp Posts & Power Lines](#lamp-posts--power-lines)
 
+### Cada clique, outra casa
+
+![Seis sementes de seis presets de casas](images/features/variety-houses.png)
+
+**Variety** fica no topo das opções de todos os tipos de casa, apartamento, navio e estrutura. Cada semente muda os tamanhos e troca esquerda e direita; com **Random Shapes** ligado, também sorteia planta, andares, telhado, varanda, torres e janelas do telhado. Ponha Variety em 0 (e Build Variation em 0) para ter a casa exata, ou desligue Random Shapes para manter a forma que você escolheu. Pontes, muros e arcos mantêm o comprimento que você dá, e as placas o texto; labirintos só mudam os caminhos, e postes, veículos e brinquedos ficam como são.
+
 ## Storybook Houses
 
 ![As 19 casas de conto](images/features/storybook.png)
@@ -76,7 +82,7 @@ Castelos e catedrais bem grandes, até 400 blocos de largura e 380 de altura.
 
 ![Seis sementes de quatro presets](images/features/variety.png)
 
-Valem para Great Castles, Great Steampunk e Cyberpunk Buildings (só **Variety** em Stacked Cities e Grand Town Houses).
+Valem para Great Castles, Great Steampunk e Cyberpunk Buildings (só **Variety** em Stacked Cities).
 
 - **Variety**: quanto cada semente muda largura, profundidade, altura, posição e altura das partes, troca esquerda e direita e acrescenta torres e alas. 0 = sempre o mesmo plano e tamanho.
 - **Random Plan**: cada semente escolhe um dos planos do tipo, com os blocos que você escolheu.

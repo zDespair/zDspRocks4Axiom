@@ -23,6 +23,12 @@ Apartment towers, twin towers, hospital and hotel have a real inside: a stairwel
 
 **Types:** [Storybook Houses](#storybook-houses) · [Grand Town Houses](#grand-town-houses) · [Stacked Cities](#stacked-cities) · [Great Castles](#great-castles) · [Great Steampunk](#great-steampunk) · [Cyberpunk Buildings](#cyberpunk-buildings) · [Walls, Arches & Pillars](#walls-arches--pillars) · [Layout & Flying](#layout--flying) · [Detailed Houses](#detailed-houses) · [Timber Houses](#timber-houses) · [Village Houses](#village-houses) · [Modern Houses](#modern-houses) · [European House](#european-house) · [Japanese Houses](#japanese-houses) · [Swiss Chalets](#swiss-chalets) · [Mediterranean Houses](#mediterranean-houses) · [Pueblo Houses](#pueblo-houses) · [Viking Longhouses](#viking-longhouses) · [Log Cabins](#log-cabins) · [Fairy House](#fairy-house) · [Mushroom House](#mushroom-house) · [Haunted House](#haunted-house) · [Pirate House](#pirate-house) · [Ship House](#ship-house) · [Magic Shrine](#magic-shrine) · [City Buildings](#city-buildings) · [Public Buildings](#public-buildings) · [Steampunk Buildings](#steampunk-buildings) · [Airship Platform](#airship-platform) · [Apartments & Towers](#apartments--towers) · [Town Houses (Row)](#town-houses-row) · [Corner Buildings](#corner-buildings) · [Favela](#favela) · [Tower](#tower) · [Grand Tower](#grand-tower) · [Lighthouse](#lighthouse) · [Palace](#palace) · [Church](#church) · [Cathedral](#cathedral) · [Arabic Palace](#arabic-palace) · [Egyptian Temple](#egyptian-temple) · [Mayan Pyramid](#mayan-pyramid) · [Chinese Temple](#chinese-temple) · [Lamp Posts & Power Lines](#lamp-posts--power-lines)
 
+### Every click another house
+
+![Six seeds of six house presets](images/features/variety-houses.png)
+
+**Variety** stands at the top of the options of every house, apartment, ship and structure type. Each seed changes the sizes and swaps left and right; with **Random Shapes** on it also draws the plan, floors, roof, porch, towers and dormers anew. Set Variety to 0 (and Build Variation to 0) for the exact house, or turn Random Shapes off to keep the shape you set. Bridges, walls and arches keep the length you give, signs their text; mazes only change their paths, and lamps, vehicles and rides stay as they are.
+
 ## Storybook Houses
 
 ![The 19 storybook houses](images/features/storybook.png)
@@ -76,7 +82,7 @@ Castles and cathedrals of a great size, up to 400 blocks wide and 380 high.
 
 ![Six seeds of four presets](images/features/variety.png)
 
-For Great Castles, Great Steampunk and Cyberpunk Buildings (only **Variety** for Stacked Cities and Grand Town Houses).
+For Great Castles, Great Steampunk and Cyberpunk Buildings (only **Variety** for Stacked Cities).
 
 - **Variety**: how much each seed changes the width, depth and height, the places and heights of the parts, swaps left and right and adds towers and wings. 0 = always the same plan and size.
 - **Random Plan**: each seed picks one of the plans of the type, with the blocks you chose.
