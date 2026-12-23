@@ -21,7 +21,7 @@ Apartment towers, twin towers, hospital and hotel have a real inside: a stairwel
 
 **Lamp Posts & Power Lines**: the Form option picks one of 16 kinds (street lamps, lanterns, string lights, power poles, high voltage towers). **Posts** puts them in a row, **Spacing** sets the gap, and power poles get **Cables** between them. Single arms reach north, over the road.
 
-**Types:** [Storybook Houses](#storybook-houses) · [Grand Town Houses](#grand-town-houses) · [Stacked Cities](#stacked-cities) · [Detailed Houses](#detailed-houses) · [Timber Houses](#timber-houses) · [Village Houses](#village-houses) · [Modern Houses](#modern-houses) · [European House](#european-house) · [Japanese Houses](#japanese-houses) · [Swiss Chalets](#swiss-chalets) · [Mediterranean Houses](#mediterranean-houses) · [Pueblo Houses](#pueblo-houses) · [Viking Longhouses](#viking-longhouses) · [Log Cabins](#log-cabins) · [Fairy House](#fairy-house) · [Mushroom House](#mushroom-house) · [Haunted House](#haunted-house) · [Pirate House](#pirate-house) · [Ship House](#ship-house) · [Magic Shrine](#magic-shrine) · [City Buildings](#city-buildings) · [Public Buildings](#public-buildings) · [Steampunk Buildings](#steampunk-buildings) · [Airship Platform](#airship-platform) · [Apartments & Towers](#apartments--towers) · [Town Houses (Row)](#town-houses-row) · [Corner Buildings](#corner-buildings) · [Favela](#favela) · [Tower](#tower) · [Grand Tower](#grand-tower) · [Lighthouse](#lighthouse) · [Palace](#palace) · [Church](#church) · [Cathedral](#cathedral) · [Arabic Palace](#arabic-palace) · [Egyptian Temple](#egyptian-temple) · [Mayan Pyramid](#mayan-pyramid) · [Chinese Temple](#chinese-temple) · [Lamp Posts & Power Lines](#lamp-posts--power-lines)
+**Types:** [Storybook Houses](#storybook-houses) · [Grand Town Houses](#grand-town-houses) · [Stacked Cities](#stacked-cities) · [Great Castles](#great-castles) · [Walls, Arches & Pillars](#walls-arches--pillars) · [Layout & Flying](#layout--flying) · [Detailed Houses](#detailed-houses) · [Timber Houses](#timber-houses) · [Village Houses](#village-houses) · [Modern Houses](#modern-houses) · [European House](#european-house) · [Japanese Houses](#japanese-houses) · [Swiss Chalets](#swiss-chalets) · [Mediterranean Houses](#mediterranean-houses) · [Pueblo Houses](#pueblo-houses) · [Viking Longhouses](#viking-longhouses) · [Log Cabins](#log-cabins) · [Fairy House](#fairy-house) · [Mushroom House](#mushroom-house) · [Haunted House](#haunted-house) · [Pirate House](#pirate-house) · [Ship House](#ship-house) · [Magic Shrine](#magic-shrine) · [City Buildings](#city-buildings) · [Public Buildings](#public-buildings) · [Steampunk Buildings](#steampunk-buildings) · [Airship Platform](#airship-platform) · [Apartments & Towers](#apartments--towers) · [Town Houses (Row)](#town-houses-row) · [Corner Buildings](#corner-buildings) · [Favela](#favela) · [Tower](#tower) · [Grand Tower](#grand-tower) · [Lighthouse](#lighthouse) · [Palace](#palace) · [Church](#church) · [Cathedral](#cathedral) · [Arabic Palace](#arabic-palace) · [Egyptian Temple](#egyptian-temple) · [Mayan Pyramid](#mayan-pyramid) · [Chinese Temple](#chinese-temple) · [Lamp Posts & Power Lines](#lamp-posts--power-lines)
 
 ## Storybook Houses
 
@@ -54,6 +54,37 @@ Whole quarters piled up into one build.
 - **Patchwork Tower**: two wings with different floors, every bay another idea (galleries of poles, arches, shops, barred windows, planters), thick ledges, hanging pods, chimneys and aerials.
 - **Layered Cyber City**: a cavern, a park behind glass, a plaza with a cut-off motorway, a ring road and a dark tower with lit windows, fans and signs. **Signs** takes your own words, **Cavern Below** can be turned off.
 - **Colour Patches** mixes each colour with two blocks close to it. Off, every house has one block.
+
+## Great Castles
+
+![The castles and cathedrals](images/features/castles.png)
+
+Castles and cathedrals of a great size, up to 300 blocks wide and high.
+
+- **Plan**: Stone Fortress, Gothic Castle, Spire Towers On Bridges, Fairytale Castle, Chateau On Piers, Cathedral, Bell Tower and Castle Wing.
+- **Tower Tops**: battlements, spires or mixed. **Pointed**: 0 gives round arches, 1 gothic ones.
+- The wall list runs from the ground to the top, and the weights say how much of the height each block gets. **Weathering** makes them run into each other.
+- Towers have plank floors inside, but no rooms or stairs.
+
+## Walls, Arches & Pillars
+
+![The single pieces](images/features/pieces.png)
+
+Single pieces to build with. **Piece** chooses what it is, **Kind Of It** the variant.
+
+- Castle walls, wall towers, viaducts, little bridges, gothic arches, colonnades (also of wall blocks), palisades, garden walls, broken fences and pillared fronts.
+- **Tracery Window** and **Rose Window** draw the stonework for any width.
+- **Great Door**: gothic portal, old copper door, dungeon door and columned portico.
+
+## Layout & Flying
+
+![A hollow favela, a flying fortress, a castle court](images/features/layout.png)
+
+A section every building type has, near the bottom of the options.
+
+- **Layout**: Hollow Square (Empty Centre), U, L, two rows face to face, or a long row. **Empty Width** and **Empty Depth** set the open middle, exactly from front to front, for mines and lobbies. **Fronts Look** inside or outside.
+- Stacked cities and castles stretch to the length of each side. Other types stand side by side, each with its own seed.
+- **Flying: Below It** hangs stone shafts, a cone, broken masonry or a machine hull under the build. Place it in the air.
 
 ## Detailed Houses
 
