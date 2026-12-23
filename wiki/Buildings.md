@@ -21,7 +21,7 @@ Apartment towers, twin towers, hospital and hotel have a real inside: a stairwel
 
 **Lamp Posts & Power Lines**: the Form option picks one of 16 kinds (street lamps, lanterns, string lights, power poles, high voltage towers). **Posts** puts them in a row, **Spacing** sets the gap, and power poles get **Cables** between them. Single arms reach north, over the road.
 
-**Types:** [Storybook Houses](#storybook-houses) · [Grand Town Houses](#grand-town-houses) · [Stacked Cities](#stacked-cities) · [Great Castles](#great-castles) · [Great Steampunk](#great-steampunk) · [Walls, Arches & Pillars](#walls-arches--pillars) · [Layout & Flying](#layout--flying) · [Detailed Houses](#detailed-houses) · [Timber Houses](#timber-houses) · [Village Houses](#village-houses) · [Modern Houses](#modern-houses) · [European House](#european-house) · [Japanese Houses](#japanese-houses) · [Swiss Chalets](#swiss-chalets) · [Mediterranean Houses](#mediterranean-houses) · [Pueblo Houses](#pueblo-houses) · [Viking Longhouses](#viking-longhouses) · [Log Cabins](#log-cabins) · [Fairy House](#fairy-house) · [Mushroom House](#mushroom-house) · [Haunted House](#haunted-house) · [Pirate House](#pirate-house) · [Ship House](#ship-house) · [Magic Shrine](#magic-shrine) · [City Buildings](#city-buildings) · [Public Buildings](#public-buildings) · [Steampunk Buildings](#steampunk-buildings) · [Airship Platform](#airship-platform) · [Apartments & Towers](#apartments--towers) · [Town Houses (Row)](#town-houses-row) · [Corner Buildings](#corner-buildings) · [Favela](#favela) · [Tower](#tower) · [Grand Tower](#grand-tower) · [Lighthouse](#lighthouse) · [Palace](#palace) · [Church](#church) · [Cathedral](#cathedral) · [Arabic Palace](#arabic-palace) · [Egyptian Temple](#egyptian-temple) · [Mayan Pyramid](#mayan-pyramid) · [Chinese Temple](#chinese-temple) · [Lamp Posts & Power Lines](#lamp-posts--power-lines)
+**Types:** [Storybook Houses](#storybook-houses) · [Grand Town Houses](#grand-town-houses) · [Stacked Cities](#stacked-cities) · [Great Castles](#great-castles) · [Great Steampunk](#great-steampunk) · [Cyberpunk Buildings](#cyberpunk-buildings) · [Walls, Arches & Pillars](#walls-arches--pillars) · [Layout & Flying](#layout--flying) · [Detailed Houses](#detailed-houses) · [Timber Houses](#timber-houses) · [Village Houses](#village-houses) · [Modern Houses](#modern-houses) · [European House](#european-house) · [Japanese Houses](#japanese-houses) · [Swiss Chalets](#swiss-chalets) · [Mediterranean Houses](#mediterranean-houses) · [Pueblo Houses](#pueblo-houses) · [Viking Longhouses](#viking-longhouses) · [Log Cabins](#log-cabins) · [Fairy House](#fairy-house) · [Mushroom House](#mushroom-house) · [Haunted House](#haunted-house) · [Pirate House](#pirate-house) · [Ship House](#ship-house) · [Magic Shrine](#magic-shrine) · [City Buildings](#city-buildings) · [Public Buildings](#public-buildings) · [Steampunk Buildings](#steampunk-buildings) · [Airship Platform](#airship-platform) · [Apartments & Towers](#apartments--towers) · [Town Houses (Row)](#town-houses-row) · [Corner Buildings](#corner-buildings) · [Favela](#favela) · [Tower](#tower) · [Grand Tower](#grand-tower) · [Lighthouse](#lighthouse) · [Palace](#palace) · [Church](#church) · [Cathedral](#cathedral) · [Arabic Palace](#arabic-palace) · [Egyptian Temple](#egyptian-temple) · [Mayan Pyramid](#mayan-pyramid) · [Chinese Temple](#chinese-temple) · [Lamp Posts & Power Lines](#lamp-posts--power-lines)
 
 ## Storybook Houses
 
@@ -69,6 +69,18 @@ Castles and cathedrals of a great size, up to 400 blocks wide and 380 high.
 - **Tower Tops**: battlements, spires or mixed. **Pointed**: 0 gives round arches, 1 gothic ones.
 - The wall list runs from the ground to the top, and the weights say how much of the height each block gets. **Weathering** makes them run into each other.
 - Towers have plank floors inside, but no rooms or stairs.
+- **Free Plan** draws everything anew with each seed: wings, towers, the great tower, a wall with a gate, lone towers with a bridge. **Style**: square, round or mixed towers, or a chateau.
+- **Broken Sky Castle**: separate pieces in the air with points hanging below, joined by thin bridges and covered stairs.
+
+### Variety and Random Plan
+
+![Six seeds of four presets](images/features/variety.png)
+
+For Great Castles, Great Steampunk and Cyberpunk Buildings (only **Variety** for Stacked Cities and Grand Town Houses).
+
+- **Variety**: how much each seed changes the width, depth and height, the places and heights of the parts, swaps left and right and adds towers and wings. 0 = always the same plan and size.
+- **Random Plan**: each seed picks one of the plans of the type, with the blocks you chose.
+
 
 ## Great Steampunk
 
@@ -79,6 +91,20 @@ Castles and cathedrals of a great size, up to 400 blocks wide and 380 high.
 - **Gear Forge House**, **Scrap House**, **Copper City Block**, **Steam Inn** and **Clock Tower On A Rock**.
 - **Gear Wheel** and **Belt Drive** are single parts. **Gear Size** goes up to 41.
 - The flying presets use **Layout & Flying**; it works on every other one too.
+- **Classic ones**: Sky Forge, Clock Arch, Steam Town Hall, Gear City, Clock Tower Dock and Perched Houses. **Free Plan** draws wings, clock tower, chimneys, domes, boilers and gears anew with each seed.
+- **Pagoda Roofs** (Rust Port): on gives the tiled eastern roofs, off a slate roof with chimneys.
+- In **Layout & Flying**, **The Build Goes On Down** lets the build itself run on below and end in points.
+
+## Cyberpunk Buildings
+
+![The cyberpunk buildings](images/features/cyber.png)
+
+- **Stacked Mega Block**: one to three bodies of different façades piled up, signs, a giant fan, a crane and flats on top.
+- **Neon Shop House**: an open, lit shop with a letter sign and upper floors set in and out.
+- **Asian Flats**: rounded balcony bands beside a block with tiled roofs; **On Stilts** sets it on legs, for water.
+- **Sign Corner**, **Gate Under Pagodas** and **Flats Over A Store**.
+- **Signs**: the words of the glowing signs, with spaces between them.
+
 
 ## Walls, Arches & Pillars
 
