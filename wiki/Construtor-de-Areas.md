@@ -132,9 +132,22 @@ Um clique no mar faz a ilha inteira: praia, morro, floresta, vila e um porto na 
 
 ## Mobiliar um cômodo (Furnish Room)
 
-![Cozinha, sala, taverna, loja e escritório](images/features/rooms.png)
+![Sala de jantar, sala, quarto, cozinha, bar, ferreiro, estufa, sala de jogos e mezanino](images/features/rooms.png)
 
-Clique no chão de um cômodo fechado que já existe. São 11 tipos, de quarto a depósito.
+Clique no chão de um cômodo fechado que já existe. São 17 tipos, como quarto, cozinha, sala, bar, ferreiro, adega, sala de jogos, estufa e açougue.
+
+| Style | Visual |
+|---|---|
+| Mansion | Cadeiras de encosto alto, painéis de madeira, lareira, lustre de vidro |
+| Modern | Quartzo, sofá curvo nas salas grandes, luminárias de end rod |
+| Medieval | Cercas, pedra, velas e lanternas |
+| Simple | Só blocos comuns |
+
+Os três primeiros usam estados de bloco do debug stick, como portas de encosto e escadas de canto como pés de mesa. Eles ficam assim até um bloco vizinho mudar.
+
+- **Second Wood** é a madeira dos encostos, braços, portas e painéis. **Colour** também escolhe o material dos assentos.
+- **Wall Panels**: painéis no pé das paredes e moldura no teto.
+- **Loft Floor**: um mezanino em parte do cômodo, com escada e guarda-corpo. **Upstairs** escolhe para que ele serve. O cômodo precisa ter 7 blocos de altura ou mais.
 
 - Os móveis ficam nas paredes, baixos embaixo das janelas. As portas ficam livres, e dá para andar até todo canto.
 - Portas e passagens de um bloco de largura contam como o fim do cômodo. Ele pode ter até 900 blocos de chão e precisa de teto.

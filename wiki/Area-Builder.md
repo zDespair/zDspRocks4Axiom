@@ -132,9 +132,22 @@ One click over the sea makes a whole island: beach, hill, forest, a village and 
 
 ## Furnish Room
 
-![Kitchen, living room, tavern, shop and study](images/features/rooms.png)
+![Dining room, living room, bedroom, kitchen, bar, blacksmith, greenhouse, game room and loft floor](images/features/rooms.png)
 
-Click the floor inside a closed room that is already built. There are 11 kinds of rooms, from bedroom to store room.
+Click the floor inside a closed room that is already built. There are 17 kinds of rooms, such as bedroom, kitchen, living room, bar, blacksmith, wine cellar, game room, greenhouse and butcher.
+
+| Style | Look |
+|---|---|
+| Mansion | High chair backs, wooden panels, fireplace, glass chandelier |
+| Modern | Quartz, curved sofa in big living rooms, lamps made of rods |
+| Medieval | Fences, stone, candles and lanterns |
+| Simple | Plain blocks only |
+
+The first three use block states of the debug stick, such as doors as chair backs and corner stairs as table legs. They stay as placed until a block next to them changes.
+
+- **Second Wood** is for chair backs, arms, doors and panels. **Colour** also chooses the material of the seats.
+- **Wall Panels**: panels at the foot of the walls and a cornice under the ceiling.
+- **Loft Floor**: a second floor over a part of the room, with stairs and a railing. **Upstairs** chooses what it is for. The room has to be 7 blocks high or more.
 
 - Furniture goes along the walls and stays low under windows. Doors stay free, and every place can be walked to.
 - Doors and openings one block wide count as the end of the room. A room can have up to 900 floor blocks and needs a ceiling.

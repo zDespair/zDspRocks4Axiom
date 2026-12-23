@@ -9,6 +9,7 @@ All tools work the same way. Learn one and you know the others.
 | River & Path | Rivers, roads, streets, railways, power lines and walls between points you click | [River & Path](River-and-Path) |
 | Area Builder | A whole forest, village, city, harbor, dungeon or theme park in the area you click | [Area Builder](Area-Builder) |
 | Cloth Builder | Awnings, sails, curtains, flags, tents and carpets between the points you click | [Cloth Builder](Cloth-Builder) |
+| Loft | Pipes, tunnels, columns, curved sofas, roofs and hulls through the points you click | [Loft](Loft) |
 | Trees | Trees, bushes, mushrooms | [Trees](Trees) |
 | Buildings: Structures | Houses, towers, temples, city, steampunk, lamp posts | [Structures](Buildings) |
 | Buildings: Utilities | Ships, airships, spaceships, cars, bridges, signs, mazes | [Utilities](Building-Utilities) |

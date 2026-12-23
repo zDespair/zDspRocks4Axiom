@@ -47,7 +47,7 @@ The keys only work while the preview exists and you're not typing in a text fiel
 
 In Forest with **Fill** on Brush: hold the right mouse button to paint, Enter places, and Delete takes back the last stroke.
 
-## Cloth Builder
+## Cloth Builder and Loft
 
 | Key / action | What it does |
 |---|---|

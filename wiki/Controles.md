@@ -47,7 +47,7 @@ As teclas só funcionam com o preview na tela e sem nenhum campo de texto ativo.
 
 No Forest com **Fill** em Brush: segure o botão direito para pintar, Enter coloca e Delete desfaz a última passada.
 
-## Cloth Builder
+## Cloth Builder e Loft
 
 | Tecla / ação | O que faz |
 |---|---|
