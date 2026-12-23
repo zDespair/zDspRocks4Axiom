@@ -21,7 +21,7 @@ Os prédios, o hospital e o hotel têm interior de verdade: escada até o terra�
 
 **Lamp Posts & Power Lines**: a opção Form escolhe um de 16 tipos (postes de rua, lanternas, varal de luzes, postes de energia, torres de alta tensão). **Posts** coloca vários em fila, **Spacing** é a distância entre eles, e os postes de energia ganham fios com **Cables**. O braço simples aponta para o norte, sobre a rua.
 
-**Tipos:** [Storybook Houses](#storybook-houses) · [Grand Town Houses](#grand-town-houses) · [Detailed Houses](#detailed-houses) · [Timber Houses](#timber-houses) · [Village Houses](#village-houses) · [Modern Houses](#modern-houses) · [European House](#european-house) · [Japanese Houses](#japanese-houses) · [Swiss Chalets](#swiss-chalets) · [Mediterranean Houses](#mediterranean-houses) · [Pueblo Houses](#pueblo-houses) · [Viking Longhouses](#viking-longhouses) · [Log Cabins](#log-cabins) · [Fairy House](#fairy-house) · [Mushroom House](#mushroom-house) · [Haunted House](#haunted-house) · [Pirate House](#pirate-house) · [Ship House](#ship-house) · [Magic Shrine](#magic-shrine) · [City Buildings](#city-buildings) · [Public Buildings](#public-buildings) · [Steampunk Buildings](#steampunk-buildings) · [Airship Platform](#airship-platform) · [Apartments & Towers](#apartments--towers) · [Town Houses (Row)](#town-houses-row) · [Corner Buildings](#corner-buildings) · [Favela](#favela) · [Tower](#tower) · [Grand Tower](#grand-tower) · [Lighthouse](#lighthouse) · [Palace](#palace) · [Church](#church) · [Cathedral](#cathedral) · [Arabic Palace](#arabic-palace) · [Egyptian Temple](#egyptian-temple) · [Mayan Pyramid](#mayan-pyramid) · [Chinese Temple](#chinese-temple) · [Lamp Posts & Power Lines](#lamp-posts--power-lines)
+**Tipos:** [Storybook Houses](#storybook-houses) · [Grand Town Houses](#grand-town-houses) · [Stacked Cities](#stacked-cities) · [Detailed Houses](#detailed-houses) · [Timber Houses](#timber-houses) · [Village Houses](#village-houses) · [Modern Houses](#modern-houses) · [European House](#european-house) · [Japanese Houses](#japanese-houses) · [Swiss Chalets](#swiss-chalets) · [Mediterranean Houses](#mediterranean-houses) · [Pueblo Houses](#pueblo-houses) · [Viking Longhouses](#viking-longhouses) · [Log Cabins](#log-cabins) · [Fairy House](#fairy-house) · [Mushroom House](#mushroom-house) · [Haunted House](#haunted-house) · [Pirate House](#pirate-house) · [Ship House](#ship-house) · [Magic Shrine](#magic-shrine) · [City Buildings](#city-buildings) · [Public Buildings](#public-buildings) · [Steampunk Buildings](#steampunk-buildings) · [Airship Platform](#airship-platform) · [Apartments & Towers](#apartments--towers) · [Town Houses (Row)](#town-houses-row) · [Corner Buildings](#corner-buildings) · [Favela](#favela) · [Tower](#tower) · [Grand Tower](#grand-tower) · [Lighthouse](#lighthouse) · [Palace](#palace) · [Church](#church) · [Cathedral](#cathedral) · [Arabic Palace](#arabic-palace) · [Egyptian Temple](#egyptian-temple) · [Mayan Pyramid](#mayan-pyramid) · [Chinese Temple](#chinese-temple) · [Lamp Posts & Power Lines](#lamp-posts--power-lines)
 
 ## Storybook Houses
 
@@ -43,6 +43,17 @@ Casas europeias altas: pilastras em faixas, janelas em painéis, cornijas com su
 - **Size** é contado em vãos: janelas lado a lado na frente e nas laterais.
 - **Decorated Sides** serve para casa de esquina ou isolada. Desligado, elas se encaixam parede com parede.
 - **Corner**: cortada com sacadas, ou um ou dois torreões. **Top**: mansarda, mansarda com empenas, empena em degraus ou balaustrada.
+
+## Stacked Cities
+
+![As 10 cidades empilhadas](images/features/stacked.png)
+
+Bairros inteiros empilhados numa construção só.
+
+- **Favela Mountain**: casinhas pintadas empilhadas num núcleo em degraus, sem as bordas se alinharem, cada uma com sua cor, janelas, sacada e telhado. **Steps** e **Step Back** vão de um bloco reto a um morro em terraços, **Stands Out** empurra as casas para fora da parede.
+- **Patchwork Tower**: duas alas com andares diferentes, cada vão com uma ideia (galerias de postes, arcos, lojas, janelas gradeadas, floreiras), beirais grossos, coisas penduradas, chaminés e antenas.
+- **Layered Cyber City**: caverna, parque atrás de vidro, praça com uma avenida cortada, anel viário e uma torre escura com janelas acesas, ventiladores e letreiros. **Signs** aceita suas próprias palavras, **Cavern Below** pode ser desligado.
+- **Colour Patches** mistura cada cor com dois blocos parecidos. Desligado, cada casa usa um bloco só.
 
 ## Detailed Houses
 
