@@ -19,7 +19,25 @@ An area can be up to 384 blocks long. Big or dense areas take a few seconds. The
 - **Soft Edge**: the forest gets thinner towards the outline.
 - **Paint The Floor**: patches of podzol, moss, sand or nylium on the ground.
 
-Plants only stand on earth, so on bare stone you get trees but no grass.
+- **Only On Earth**: roads, floors, stone, sand and snow blocks stay as they are, and no trees grow on them.
+
+Plants only stand on earth, so on bare stone you get trees but no grass. Nothing grows under water, except in shallow water in the Swamp. Trees that are already there stay, and new ones keep their distance.
+
+### Forest brush
+
+![Cherry, redwood and birch painted next to each other](images/features/forest-brush.png)
+
+Set **Fill** to **Brush** to paint the forest instead of clicking corners.
+
+1. Pick a **Forest** and a **Brush Radius**.
+2. Hold the right mouse button and paint. A coloured line shows what is painted.
+3. Let go, and the forest grows as a preview.
+4. Pick another **Forest** to paint that kind next to the first one. Strokes join without trees inside each other.
+5. **Enter** places everything. **Delete** takes back the last stroke.
+
+- **Erase**: strokes take painting away. Trees already placed stay.
+- **Place When Released**: every stroke is placed as soon as it is grown, without Enter.
+- **Change All To This Forest**: everything painted and not placed yet becomes the chosen kind.
 
 ## Village / Town
 

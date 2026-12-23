@@ -19,7 +19,25 @@ A área pode ter até 384 blocos de comprimento. Áreas grandes ou densas levam 
 - **Soft Edge**: a mata vai ficando rala perto do contorno.
 - **Paint The Floor**: manchas de podzol, musgo, areia ou nylium no chão.
 
-As plantas só ficam em terra. Em pedra pura saem as árvores, mas não a grama.
+- **Only On Earth**: ruas, pisos, pedra, areia e blocos de neve ficam como estão, e nenhuma árvore nasce neles.
+
+As plantas só ficam em terra. Em pedra pura saem as árvores, mas não a grama. Nada nasce embaixo d'água, a não ser em água rasa no Swamp. As árvores que já existem ficam, e as novas mantêm distância delas.
+
+### Brush de floresta
+
+![Cerejeiras, sequoias e bétulas pintadas lado a lado](images/features/forest-brush.png)
+
+Coloque **Fill** em **Brush** para pintar a floresta em vez de clicar nos cantos.
+
+1. Escolha a floresta em **Forest** e o tamanho em **Brush Radius**.
+2. Segure o botão direito e pinte. Uma linha colorida mostra o que está pintado.
+3. Solte, e a floresta cresce como preview.
+4. Troque **Forest** para pintar outro tipo ao lado do primeiro. As passadas se juntam sem árvore dentro de árvore.
+5. **Enter** coloca tudo. **Delete** desfaz a última passada.
+
+- **Erase**: a passada apaga a pintura. As árvores já colocadas ficam.
+- **Place When Released**: cada passada é colocada assim que cresce, sem Enter.
+- **Change All To This Forest**: tudo que foi pintado e ainda não foi colocado vira o tipo escolhido.
 
 ## Vila ou cidade (Village / Town)
 

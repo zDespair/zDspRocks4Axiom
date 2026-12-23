@@ -45,6 +45,8 @@ The keys only work while the preview exists and you're not typing in a text fiel
 | Enter | Place the whole area. |
 | Delete | Remove the last corner. |
 
+In Forest with **Fill** on Brush: hold the right mouse button to paint, Enter places, and Delete takes back the last stroke.
+
 ## Trees: Brush mode
 
 Set **Mode** to Brush to plant several trees with each click.

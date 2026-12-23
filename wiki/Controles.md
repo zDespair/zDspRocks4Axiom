@@ -45,6 +45,8 @@ As teclas só funcionam com o preview na tela e sem nenhum campo de texto ativo.
 | Enter | Coloca a área toda. |
 | Delete | Remove o último canto. |
 
+No Forest com **Fill** em Brush: segure o botão direito para pintar, Enter coloca e Delete desfaz a última passada.
+
 ## Trees: modo Brush
 
 Coloque **Mode** em Brush para plantar várias árvores a cada clique.
