@@ -6,12 +6,10 @@ Click the outline of a new land, draw regions with their own biome inside it, an
 
 ![How to put several biomes into one land](images/features/land-steps.png)
 
-1. Right-click the outline of the whole land: two points for a rectangle, three or more for any shape. **Biome Of The Whole Land** fills all of it.
-2. Choose a biome under **Add Another Biome**, then right-click where it goes, inside the land. Repeat for up to 12 regions. The list at the top shows which one your next clicks belong to; click a line to go back to it.
+1. Right-click the outline of the whole land: two points for a rectangle, three or more for any shape. The land itself is always a plain without trees or rocks, only grass and a few flowers.
+2. Choose a biome under **Add A Biome**, then right-click where it goes, inside the land. Repeat for up to 12 regions. The list at the top shows which one your next clicks belong to; click a line to go back to it.
 3. For a hill or a valley of your own, turn on **Clicks Add Height Points**, click inside the land and pull the point up or down.
 4. **Enter** places everything, as one undo step. **Delete** removes the last point.
-
-Without drawing: press **Split Into Biomes By Itself** after the outline. It makes five biomes that fit together; number and theme are under **Biomes By Themselves**.
 
 Every point can be moved with the arrows or under **Points**. Where two regions lie over each other, the later one wins.
 
@@ -24,18 +22,18 @@ Plains, Forest Hills, Pine Highlands, Birch Hills, Dark Forest, Jungle Hills, Au
 
 ## The land that is there
 
-- **Follow Old Land**: 1 = the new hills stand on the old ones. 0 = the old land is smoothed first.
+- **Follow Old Land**: 0 (the default) = the old hills are levelled, so the land becomes a plain. 1 = the new land stands on the old hills.
 - **Edge Width**: blocks from the outline until the land has its full height.
 - **Keep Buildings**: planks, bricks, cobblestone, slabs and other built blocks stay, and the land goes flat towards them. Things made only of earth, stone, sand or terracotta count as land.
 - **Clear Old Trees And Plants**: off = they stay, and higher land buries them.
 
 ## Borders and shape
 
-- **Blend Width** and **Irregular Borders**: how one biome changes into the next.
+- Biomes do not mix: each one keeps its ground and its trees inside its own outline. **Mix The Ground At Borders** turns patches of both grounds on.
+- **Blend Width**: how wide the slope between two biomes is. **Irregular Borders**: 0 = exactly as drawn.
 - **Curved Outlines**: off = straight lines from point to point.
 - **Height** for the whole land, **Height Of This Region** for one region.
 - **Erosion**: rain cuts valleys into the slopes.
-- **Biomes By Themselves**: splits the first region into up to 12 places of a theme. Regions you draw stay as they are.
 
 ## Plateaus, depressions, plains and landmarks where you want them
 

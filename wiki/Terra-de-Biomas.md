@@ -6,12 +6,10 @@ Clique o contorno de um terreno novo, desenhe regiões com bioma próprio dentro
 
 ![Como colocar vários biomas em um terreno](images/features/land-steps-pt.png)
 
-1. Clique com o botão direito o contorno do terreno todo: dois pontos para um retângulo, três ou mais para qualquer forma. **Biome Of The Whole Land** preenche tudo.
-2. Escolha um bioma em **Add Another Biome** e clique com o botão direito onde ele vai, dentro do terreno. Dá para ter até 12 regiões. A lista no topo mostra a quem pertencem os próximos cliques; clique em uma linha para voltar a ela.
+1. Clique com o botão direito o contorno do terreno todo: dois pontos para um retângulo, três ou mais para qualquer forma. O terreno em si é sempre uma planície sem árvores nem pedras, só grama e poucas flores.
+2. Escolha um bioma em **Add A Biome** e clique com o botão direito onde ele vai, dentro do terreno. Dá para ter até 12 regiões. A lista no topo mostra a quem pertencem os próximos cliques; clique em uma linha para voltar a ela.
 3. Para um morro ou vale seu, ligue **Clicks Add Height Points**, clique dentro do terreno e puxe o ponto para cima ou para baixo.
 4. **Enter** coloca tudo, como um só passo de desfazer. **Delete** tira o último ponto.
-
-Sem desenhar: depois do contorno, aperte **Split Into Biomes By Itself**. Ele faz cinco biomas que combinam; a quantidade e o tema ficam em **Biomes By Themselves**.
 
 Todo ponto pode ser movido com as setas ou em **Points**. Onde duas regiões se cobrem, vale a mais nova.
 
@@ -24,18 +22,18 @@ Planície, colinas de floresta, terras altas de pinheiro, colinas de bétula, fl
 
 ## O terreno que já existe
 
-- **Follow Old Land**: 1 = os morros novos ficam em cima dos antigos. 0 = o chão antigo é alisado antes.
+- **Follow Old Land**: 0 (o padrão) = os morros antigos são nivelados, e o terreno vira planície. 1 = o terreno novo fica em cima dos morros antigos.
 - **Edge Width**: blocos do contorno até o terreno ter a altura completa.
 - **Keep Buildings**: tábuas, tijolos, pedregulho, lajes e outros blocos de construção ficam, e o terreno se aplaina perto deles. O que for feito só de terra, pedra, areia ou terracota conta como terreno.
 - **Clear Old Trees And Plants**: desligado = as plantas ficam, e o terreno mais alto as soterra.
 
 ## Bordas e forma
 
-- **Blend Width** e **Irregular Borders**: como um bioma vira o outro.
+- Os biomas não se misturam: cada um fica com o seu chão e as suas árvores dentro do próprio contorno. **Mix The Ground At Borders** liga manchas dos dois chãos na borda.
+- **Blend Width**: largura da subida entre dois biomas. **Irregular Borders**: 0 = exatamente como desenhado.
 - **Curved Outlines**: desligado = linhas retas de ponto a ponto.
 - **Height** vale para o terreno todo, **Height Of This Region** para uma região.
 - **Erosion**: a chuva abre vales nas encostas.
-- **Biomes By Themselves**: divide a primeira região em até 12 lugares de um tema. As regiões desenhadas ficam como estão.
 
 ## Planaltos, depressões, planícies e marcos onde você quiser
 
