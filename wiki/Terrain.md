@@ -24,7 +24,7 @@ Options for any relief, in **Squares, Glitch & Walking** and **Decay**:
 
 ## Great Lands
 
-75 whole landscapes: 50 after real places, 25 that never were. They are the first in the preset menu. Drawn for Size 256 (96 to 512 works). Lands by the sea stand so that the water is level with the ground you click; the sky lands have a **Float Height**.
+107 whole landscapes: 50 after real places, 25 that never were and 32 plains. They are the first in the preset menu. Drawn for Size 256 (96 to 512 works). Lands by the sea stand so that the water is level with the ground you click; the sky lands have a **Float Height**.
 
 - **Land** changes only the shape and keeps your blocks, trees and plants, so shapes and looks can be mixed. The preset menu changes everything.
 - **Facets**, **Facet Size** and **Facet Height**: how the cliffs are hewn, from smooth to tall flutes. **Overhangs** and **Ledges** push rock out of the wall.
@@ -70,38 +70,56 @@ Options for any relief, in **Squares, Glitch & Walking** and **Decay**:
 | ![Ice Thorns](images/terrain/land72.png)<br>**72. Ice Thorns**<br>Blue spears through the snow | ![Moon Craters](images/terrain/land73.png)<br>**73. Moon Craters**<br>Dust, rims and long walls | ![Upturned Mountain](images/terrain/land74.png)<br>**74. Upturned Mountain**<br>A peak hanging point-down over its own crater |
 | ![Cloud Sea Peaks](images/terrain/land75.png)<br>**75. Cloud Sea Peaks**<br>Needles of rock above white cloud |  |  |
 
+### Plains
+
+32 flat and rolling lands to build on. Hills stay low and there is always level ground.
+
+|  |  |  |
+|:-:|:-:|:-:|
+| ![Open Prairie](images/terrain/land76.png)<br>**76. Open Prairie**<br>Long soft swells, a lone oak here and there | ![Flower Meadows](images/terrain/land77.png)<br>**77. Flower Meadows**<br>Every colour in drifts | ![Golden Steppe](images/terrain/land78.png)<br>**78. Golden Steppe**<br>Dry grass, low rock ribs |
+| ![Acacia Savanna](images/terrain/land79.png)<br>**79. Acacia Savanna**<br>Wide crowns and termite hills | ![Patchwork Fields](images/terrain/land80.png)<br>**80. Patchwork Fields**<br>Farm land between hedges | ![Lavender Rows](images/terrain/land81.png)<br>**81. Lavender Rows**<br>Purple lines over soft hills |
+| ![Heather Moor](images/terrain/land82.png)<br>**82. Heather Moor**<br>Peat pools and purple heath | ![Tundra](images/terrain/land83.png)<br>**83. Tundra**<br>Frost polygons, thin snow, small pools | ![Snow Fields](images/terrain/land84.png)<br>**84. Snow Fields**<br>Drifts laid by the wind |
+| ![River Meadows](images/terrain/land85.png)<br>**85. River Meadows**<br>A slow river, the lakes it left, trees along it | ![Braided River Flats](images/terrain/land86.png)<br>**86. Braided River Flats**<br>Grey gravel, blue threads of water | ![Reed Marsh](images/terrain/land87.png)<br>**87. Reed Marsh**<br>More water than land |
+| ![Kettle Lakes](images/terrain/land88.png)<br>**88. Kettle Lakes**<br>Round pools in green ground | ![Chalk Downs](images/terrain/land89.png)<br>**89. Chalk Downs**<br>Round green hills with white scars | ![Drumlin Field](images/terrain/land90.png)<br>**90. Drumlin Field**<br>Hills like a shoal of fish, all one way |
+| ![Boulder Plain](images/terrain/land91.png)<br>**91. Boulder Plain**<br>Rocks the ice left behind | ![Sinkhole Plain](images/terrain/land92.png)<br>**92. Sinkhole Plain**<br>Green ground with sudden round holes | ![Alpine Meadow](images/terrain/land93.png)<br>**93. Alpine Meadow**<br>Humps of grass, rock ribs and a brook |
+| ![Lagoon Shore](images/terrain/land94.png)<br>**94. Lagoon Shore**<br>Grass, dunes, a bar of sand and the sea | ![Red Outback](images/terrain/land95.png)<br>**95. Red Outback**<br>Long red ridges, pale trees | ![Cracked Playa](images/terrain/land96.png)<br>**96. Cracked Playa**<br>Mud that dried in plates |
+| ![Salt Pans](images/terrain/land97.png)<br>**97. Salt Pans**<br>Basins of many colours side by side | ![Black Moss Plain](images/terrain/land98.png)<br>**98. Black Moss Plain**<br>Old lava under thick moss | ![Ember Flats](images/terrain/land99.png)<br>**99. Ember Flats**<br>Ash with glowing cracks |
+| ![Step Lowlands](images/terrain/land100.png)<br>**100. Step Lowlands**<br>Broad low steps of turf | ![Table Prairie](images/terrain/land101.png)<br>**101. Table Prairie**<br>Small flat hills over an open plain | ![Autumn Plain](images/terrain/land102.png)<br>**102. Autumn Plain**<br>Birch and maple in red and gold |
+| ![Blossom Plain](images/terrain/land103.png)<br>**103. Blossom Plain**<br>Cherry trees over petals and a still pool | ![Glow Plain](images/terrain/land104.png)<br>**104. Glow Plain**<br>Blue ground, violet grass, crystals | ![Toadstool Plain](images/terrain/land105.png)<br>**105. Toadstool Plain**<br>Mycelium and mushrooms of all sizes |
+| ![Crimson Plain](images/terrain/land106.png)<br>**106. Crimson Plain**<br>Red fungus fields | ![Warped Plain](images/terrain/land107.png)<br>**107. Warped Plain**<br>Teal fungus fields |  |
+
 ## Canyons & Mesas
 
 |  |  |  |  |
 |:-:|:-:|:-:|:-:|
-| ![Rust Mesa](images/terrain/1.png)<br>**76. Rust Mesa** | ![Stepped Plateaus](images/terrain/2.png)<br>**77. Stepped Plateaus** | ![Terraced Canyon](images/terrain/3.png)<br>**78. Terraced Canyon** | ![Red Rock Canyon](images/terrain/4.png)<br>**79. Red Rock Canyon** |
-| ![Blossom Terraces](images/terrain/5.png)<br>**80. Blossom Terraces** | ![Desert Buttes](images/terrain/6.png)<br>**81. Desert Buttes** |  |  |
+| ![Rust Mesa](images/terrain/1.png)<br>**108. Rust Mesa** | ![Stepped Plateaus](images/terrain/2.png)<br>**109. Stepped Plateaus** | ![Terraced Canyon](images/terrain/3.png)<br>**110. Terraced Canyon** | ![Red Rock Canyon](images/terrain/4.png)<br>**111. Red Rock Canyon** |
+| ![Blossom Terraces](images/terrain/5.png)<br>**112. Blossom Terraces** | ![Desert Buttes](images/terrain/6.png)<br>**113. Desert Buttes** |  |  |
 
 ## Fantasy Lands
 
 |  |  |  |  |
 |:-:|:-:|:-:|:-:|
-| ![Sky Islands](images/terrain/7.png)<br>**82. Sky Islands** | ![Magic Blue Biome](images/terrain/8.png)<br>**83. Magic Blue Biome** | ![Magic Red Biome](images/terrain/9.png)<br>**84. Magic Red Biome** | ![Magic Purple Biome](images/terrain/10.png)<br>**85. Magic Purple Biome** |
-| ![Vivid Plaza (Decay 1)](images/terrain/11.png)<br>**86. Vivid Plaza (Decay 1)** | ![Blue Biome (Decay 3)](images/terrain/12.png)<br>**87. Blue Biome (Decay 3)** | ![Red Biome (Decay 4)](images/terrain/13.png)<br>**88. Red Biome (Decay 4)** | ![Purple Biome (Decay 5)](images/terrain/14.png)<br>**89. Purple Biome (Decay 5)** |
-| ![Blocky Arena](images/terrain/15.png)<br>**90. Blocky Arena** | ![Blocky Arena: Glitched](images/terrain/16.png)<br>**91. Blocky Arena: Glitched** | ![Blocky Arena: Sandstone](images/terrain/17.png)<br>**92. Blocky Arena: Sandstone** | ![Square Hills](images/terrain/18.png)<br>**93. Square Hills** |
-| ![Square Canyon](images/terrain/19.png)<br>**94. Square Canyon** | ![Corrupted Plains](images/terrain/20.png)<br>**95. Corrupted Plains** | ![Corrupted Chunks](images/terrain/21.png)<br>**96. Corrupted Chunks** | ![Corrupted Chunks: Heavy](images/terrain/22.png)<br>**97. Corrupted Chunks: Heavy** |
+| ![Sky Islands](images/terrain/7.png)<br>**114. Sky Islands** | ![Magic Blue Biome](images/terrain/8.png)<br>**115. Magic Blue Biome** | ![Magic Red Biome](images/terrain/9.png)<br>**116. Magic Red Biome** | ![Magic Purple Biome](images/terrain/10.png)<br>**117. Magic Purple Biome** |
+| ![Vivid Plaza (Decay 1)](images/terrain/11.png)<br>**118. Vivid Plaza (Decay 1)** | ![Blue Biome (Decay 3)](images/terrain/12.png)<br>**119. Blue Biome (Decay 3)** | ![Red Biome (Decay 4)](images/terrain/13.png)<br>**120. Red Biome (Decay 4)** | ![Purple Biome (Decay 5)](images/terrain/14.png)<br>**121. Purple Biome (Decay 5)** |
+| ![Blocky Arena](images/terrain/15.png)<br>**122. Blocky Arena** | ![Blocky Arena: Glitched](images/terrain/16.png)<br>**123. Blocky Arena: Glitched** | ![Blocky Arena: Sandstone](images/terrain/17.png)<br>**124. Blocky Arena: Sandstone** | ![Square Hills](images/terrain/18.png)<br>**125. Square Hills** |
+| ![Square Canyon](images/terrain/19.png)<br>**126. Square Canyon** | ![Corrupted Plains](images/terrain/20.png)<br>**127. Corrupted Plains** | ![Corrupted Chunks](images/terrain/21.png)<br>**128. Corrupted Chunks** | ![Corrupted Chunks: Heavy](images/terrain/22.png)<br>**129. Corrupted Chunks: Heavy** |
 
 ## Hills & Plains
 
 |  |  |  |  |
 |:-:|:-:|:-:|:-:|
-| ![Golden Highlands](images/terrain/23.png)<br>**98. Golden Highlands** | ![Green Hills](images/terrain/24.png)<br>**99. Green Hills** | ![Autumn Hills](images/terrain/25.png)<br>**100. Autumn Hills** | ![Farmland](images/terrain/26.png)<br>**101. Farmland** |
-| ![Wildflower Meadow](images/terrain/27.png)<br>**102. Wildflower Meadow** | ![Desert Dunes](images/terrain/28.png)<br>**103. Desert Dunes** | ![Red Sand Dunes](images/terrain/29.png)<br>**104. Red Sand Dunes** | ![Rice Terraces](images/terrain/30.png)<br>**105. Rice Terraces** |
+| ![Golden Highlands](images/terrain/23.png)<br>**130. Golden Highlands** | ![Green Hills](images/terrain/24.png)<br>**131. Green Hills** | ![Autumn Hills](images/terrain/25.png)<br>**132. Autumn Hills** | ![Farmland](images/terrain/26.png)<br>**133. Farmland** |
+| ![Wildflower Meadow](images/terrain/27.png)<br>**134. Wildflower Meadow** | ![Desert Dunes](images/terrain/28.png)<br>**135. Desert Dunes** | ![Red Sand Dunes](images/terrain/29.png)<br>**136. Red Sand Dunes** | ![Rice Terraces](images/terrain/30.png)<br>**137. Rice Terraces** |
 
 ## Mountains
 
 |  |  |  |  |
 |:-:|:-:|:-:|:-:|
-| ![Alpine Valley](images/terrain/31.png)<br>**106. Alpine Valley** | ![Slate Peaks](images/terrain/32.png)<br>**107. Slate Peaks** | ![Snowy Alps](images/terrain/33.png)<br>**108. Snowy Alps** | ![Volcano](images/terrain/34.png)<br>**109. Volcano** |
-| ![Dead Volcano (Snowy)](images/terrain/35.png)<br>**110. Dead Volcano (Snowy)** |  |  |  |
+| ![Alpine Valley](images/terrain/31.png)<br>**138. Alpine Valley** | ![Slate Peaks](images/terrain/32.png)<br>**139. Slate Peaks** | ![Snowy Alps](images/terrain/33.png)<br>**140. Snowy Alps** | ![Volcano](images/terrain/34.png)<br>**141. Volcano** |
+| ![Dead Volcano (Snowy)](images/terrain/35.png)<br>**142. Dead Volcano (Snowy)** |  |  |  |
 
 ## Caves & Layers
 
 |  |  |  |  |
 |:-:|:-:|:-:|:-:|
-| ![Layered Caverns](images/terrain/36.png)<br>**111. Layered Caverns** | ![Crystal Grotto](images/terrain/37.png)<br>**112. Crystal Grotto** | ![Shelf Mesa](images/terrain/38.png)<br>**113. Shelf Mesa** | ![Frozen Ledges](images/terrain/39.png)<br>**114. Frozen Ledges** |
+| ![Layered Caverns](images/terrain/36.png)<br>**143. Layered Caverns** | ![Crystal Grotto](images/terrain/37.png)<br>**144. Crystal Grotto** | ![Shelf Mesa](images/terrain/38.png)<br>**145. Shelf Mesa** | ![Frozen Ledges](images/terrain/39.png)<br>**146. Frozen Ledges** |

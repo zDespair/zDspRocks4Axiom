@@ -20,6 +20,16 @@ Planície, colinas de floresta, terras altas de pinheiro, colinas de bétula, fl
 - Montanhas e vulcões sobem em direção ao meio da região. Uma região maior dá uma montanha mais larga.
 - O lago nunca fica mais alto que o ponto mais baixo da margem.
 
+### Great Lands como regiões
+
+![Great Lands dentro de um só contorno](images/features/land-great.png)
+
+As 107 [Great Lands](Terrenos) também podem ser regiões: **Add Plains**, **Add Real Places** e **Add Fantasy Lands**, todas com miniaturas.
+
+- A altura se ajusta sozinha: o terreno acompanha o chão na borda, fica tão alto quanto o mundo e o tamanho da região permitem, e os cânions são cavados.
+- **Height Of This Region** deixa mais baixo ou mais alto. Terrenos com água nivelam a própria margem.
+- Uma região maior mostra mais: 150 blocos ou mais para montanhas e cânions.
+
 ## O terreno que já existe
 
 - **Follow Old Land**: 0 (o padrão) = os morros antigos são nivelados, e o terreno vira planície. 1 = o terreno novo fica em cima dos morros antigos.

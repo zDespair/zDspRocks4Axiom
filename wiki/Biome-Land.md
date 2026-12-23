@@ -20,6 +20,16 @@ Plains, Forest Hills, Pine Highlands, Birch Hills, Dark Forest, Jungle Hills, Au
 - Mountains and volcanoes rise towards the middle of their region, so a bigger region gives a wider mountain.
 - A lake never stands higher than the lowest place of its shore.
 
+### Great Lands as regions
+
+![Great Lands inside one outline](images/features/land-great.png)
+
+All 107 [Great Lands](Terrain) can be a region too: **Add Plains**, **Add Real Places** and **Add Fantasy Lands**, each with pictures.
+
+- The height fits by itself: the land follows the ground at its border, is made as tall as the world and the size of the region allow, and canyons are dug in.
+- **Height Of This Region** makes it lower or taller. Lands with water level their shore.
+- A bigger region shows more: 150 blocks or more for mountains and canyons.
+
 ## The land that is there
 
 - **Follow Old Land**: 0 (the default) = the old hills are levelled, so the land becomes a plain. 1 = the new land stands on the old hills.

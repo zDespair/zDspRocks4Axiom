@@ -25,7 +25,7 @@ Os prédios, o hospital e o hotel têm interior de verdade: escada até o terra�
 
 O menu **Type** tem 18 tipos de estruturas e 10 de utilitários, cada um com sua miniatura. Presets que eram só outra cor ou outra planta de um que já está na lista ficam de fora; **All Presets** traz todos de volta. Os títulos abaixo ainda seguem os grupos mais detalhados.
 
-**Tipos:** [Storybook Houses](#storybook-houses) · [Grand Town Houses](#grand-town-houses) · [Stacked Cities](#stacked-cities) · [Great Castles](#great-castles) · [Great Steampunk](#great-steampunk) · [Cyberpunk Buildings](#cyberpunk-buildings) · [Walls, Arches & Pillars](#walls-arches--pillars) · [Layout & Flying](#layout--flying) · [Detailed Houses](#detailed-houses) · [Timber Houses](#timber-houses) · [Village Houses](#village-houses) · [Modern Houses](#modern-houses) · [European House](#european-house) · [Japanese Houses](#japanese-houses) · [Swiss Chalets](#swiss-chalets) · [Mediterranean Houses](#mediterranean-houses) · [Pueblo Houses](#pueblo-houses) · [Viking Longhouses](#viking-longhouses) · [Log Cabins](#log-cabins) · [Fairy House](#fairy-house) · [Mushroom House](#mushroom-house) · [Haunted House](#haunted-house) · [Pirate House](#pirate-house) · [Ship House](#ship-house) · [Magic Shrine](#magic-shrine) · [City Buildings](#city-buildings) · [Public Buildings](#public-buildings) · [Steampunk Buildings](#steampunk-buildings) · [Airship Platform](#airship-platform) · [Apartments & Towers](#apartments--towers) · [Town Houses (Row)](#town-houses-row) · [Corner Buildings](#corner-buildings) · [Favela](#favela) · [Tower](#tower) · [Grand Tower](#grand-tower) · [Lighthouse](#lighthouse) · [Palace](#palace) · [Church](#church) · [Cathedral](#cathedral) · [Arabic Palace](#arabic-palace) · [Egyptian Temple](#egyptian-temple) · [Mayan Pyramid](#mayan-pyramid) · [Chinese Temple](#chinese-temple) · [Lamp Posts & Power Lines](#lamp-posts--power-lines)
+**Tipos:** [Storybook Houses](#storybook-houses) · [Grand Town Houses](#grand-town-houses) · [Stacked Cities](#stacked-cities) · [Great Castles](#great-castles) · [Great Monuments](#great-monuments) · [Great Steampunk](#great-steampunk) · [Cyberpunk Buildings](#cyberpunk-buildings) · [Walls, Arches & Pillars](#walls-arches--pillars) · [Layout & Flying](#layout--flying) · [Detailed Houses](#detailed-houses) · [Timber Houses](#timber-houses) · [Village Houses](#village-houses) · [Modern Houses](#modern-houses) · [European House](#european-house) · [Japanese Houses](#japanese-houses) · [Swiss Chalets](#swiss-chalets) · [Mediterranean Houses](#mediterranean-houses) · [Pueblo Houses](#pueblo-houses) · [Viking Longhouses](#viking-longhouses) · [Log Cabins](#log-cabins) · [Fairy House](#fairy-house) · [Mushroom House](#mushroom-house) · [Haunted House](#haunted-house) · [Pirate House](#pirate-house) · [Ship House](#ship-house) · [Magic Shrine](#magic-shrine) · [City Buildings](#city-buildings) · [Public Buildings](#public-buildings) · [Steampunk Buildings](#steampunk-buildings) · [Airship Platform](#airship-platform) · [Apartments & Towers](#apartments--towers) · [Town Houses (Row)](#town-houses-row) · [Corner Buildings](#corner-buildings) · [Favela](#favela) · [Tower](#tower) · [Grand Tower](#grand-tower) · [Lighthouse](#lighthouse) · [Church](#church) · [Cathedral](#cathedral) · [Lamp Posts & Power Lines](#lamp-posts--power-lines)
 
 ### Cada clique, outra casa
 
@@ -80,6 +80,10 @@ Castelos e catedrais bem grandes, até 400 blocos de largura e 380 de altura.
 - A lista da parede vai do chão ao topo, e os pesos dizem quanto da altura cada bloco ocupa. **Weathering** mistura um no outro.
 - As torres têm pisos de madeira por dentro, mas sem cômodos nem escadas.
 - **Free Plan** sorteia tudo de novo a cada semente: alas, torres, a torre maior, muro com portão, torres isoladas com ponte. **Style**: torres quadradas, redondas, misturadas ou chateau.
+- **Great Gate**: todo castelo tem um portão alto por onde dá para passar, com portas, escada ou rampa e torres ao lado. **Gate Style** e **Gate Size** mudam o portão; dá para desligar.
+
+![Portões altos em doze castelos](images/features/castle-gates.png)
+
 - **Broken Sky Castle**: pedaços separados no ar, com pontas penduradas embaixo, ligados por pontes finas e escadas cobertas.
 
 ### Variety e Random Plan
@@ -91,6 +95,16 @@ Valem para Great Castles, Great Steampunk e Cyberpunk Buildings (só **Variety**
 - **Variety**: quanto cada semente muda largura, profundidade, altura, posição e altura das partes, troca esquerda e direita e acrescenta torres e alas. 0 = sempre o mesmo plano e tamanho.
 - **Random Plan**: cada semente escolhe um dos planos do tipo, com os blocos que você escolheu.
 
+
+## Great Monuments
+
+![Os 33 monumentos](images/features/monuments.png)
+
+Marcos do mundo e de fantasia, 33 presets em 13 planos.
+
+- **Planos**: Japanese Castle, Pagoda Temple, Marble Mausoleum, Imperial Mosque, Baroque Palace, Jungle Pyramid, Egyptian Temple, Classical Temple, Colosseum, Onion Dome Cathedral, Art Deco Skyscraper, Elven Tower e Ancient Lighthouse.
+- **Random Monument** sorteia outro plano a cada semente. **Variety** muda tamanhos e partes.
+- Eles ocupam o lugar dos palácios, templos e pirâmides antigos no menu.
 
 ## Great Steampunk
 
@@ -352,12 +366,6 @@ Uma seção que todo tipo de construção tem, perto do fim das opções.
 |:-:|:-:|:-:|:-:|
 | ![Striped Lighthouse](images/buildings/242.png)<br>**1. Striped Lighthouse** | ![Stone Lighthouse](images/buildings/243.png)<br>**2. Stone Lighthouse** |  |  |
 
-## Palace
-
-|  |  |  |  |
-|:-:|:-:|:-:|:-:|
-| ![Baroque Palace (Dome)](images/buildings/244.png)<br>**1. Baroque Palace (Dome)** | ![Classical Palace (Pediment)](images/buildings/245.png)<br>**2. Classical Palace (Pediment)** |  |  |
-
 ## Church
 
 |  |  |  |  |
@@ -369,30 +377,6 @@ Uma seção que todo tipo de construção tem, perto do fim das opções.
 |  |  |  |  |
 |:-:|:-:|:-:|:-:|
 | ![Gothic Cathedral](images/buildings/248.png)<br>**1. Gothic Cathedral** | ![Grand Gothic Cathedral](images/buildings/249.png)<br>**2. Grand Gothic Cathedral** | ![Domed Cathedral](images/buildings/250.png)<br>**3. Domed Cathedral** | ![Ruined Abbey](images/buildings/251.png)<br>**4. Ruined Abbey** |
-
-## Arabic Palace
-
-|  |  |  |  |
-|:-:|:-:|:-:|:-:|
-| ![Arabic Palace](images/buildings/252.png)<br>**1. Arabic Palace** | ![Arabic Ruins](images/buildings/253.png)<br>**2. Arabic Ruins** |  |  |
-
-## Egyptian Temple
-
-|  |  |  |  |
-|:-:|:-:|:-:|:-:|
-| ![Egyptian Temple & Pyramid](images/buildings/254.png)<br>**1. Egyptian Temple & Pyramid** | ![Egyptian Ruins](images/buildings/255.png)<br>**2. Egyptian Ruins** |  |  |
-
-## Mayan Pyramid
-
-|  |  |  |  |
-|:-:|:-:|:-:|:-:|
-| ![Mayan Pyramid](images/buildings/256.png)<br>**1. Mayan Pyramid** | ![Mayan Ruins](images/buildings/257.png)<br>**2. Mayan Ruins** |  |  |
-
-## Chinese Temple
-
-|  |  |  |  |
-|:-:|:-:|:-:|:-:|
-| ![Chinese Temple & Pagoda](images/buildings/258.png)<br>**1. Chinese Temple & Pagoda** | ![Chinese Ruins](images/buildings/259.png)<br>**2. Chinese Ruins** |  |  |
 
 ## Lamp Posts & Power Lines
 
