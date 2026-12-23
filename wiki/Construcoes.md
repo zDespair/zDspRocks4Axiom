@@ -21,11 +21,11 @@ Os prédios, o hospital e o hotel têm interior de verdade: escada até o terra�
 
 **Lamp Posts & Power Lines**: a opção Form escolhe um de 16 tipos (postes de rua, lanternas, varal de luzes, postes de energia, torres de alta tensão). **Posts** coloca vários em fila, **Spacing** é a distância entre eles, e os postes de energia ganham fios com **Cables**. O braço simples aponta para o norte, sobre a rua.
 
-**Tipos:** [Storybook Houses](#storybook-houses) · [Grand Town Houses](#grand-town-houses) · [Stacked Cities](#stacked-cities) · [Great Castles](#great-castles) · [Walls, Arches & Pillars](#walls-arches--pillars) · [Layout & Flying](#layout--flying) · [Detailed Houses](#detailed-houses) · [Timber Houses](#timber-houses) · [Village Houses](#village-houses) · [Modern Houses](#modern-houses) · [European House](#european-house) · [Japanese Houses](#japanese-houses) · [Swiss Chalets](#swiss-chalets) · [Mediterranean Houses](#mediterranean-houses) · [Pueblo Houses](#pueblo-houses) · [Viking Longhouses](#viking-longhouses) · [Log Cabins](#log-cabins) · [Fairy House](#fairy-house) · [Mushroom House](#mushroom-house) · [Haunted House](#haunted-house) · [Pirate House](#pirate-house) · [Ship House](#ship-house) · [Magic Shrine](#magic-shrine) · [City Buildings](#city-buildings) · [Public Buildings](#public-buildings) · [Steampunk Buildings](#steampunk-buildings) · [Airship Platform](#airship-platform) · [Apartments & Towers](#apartments--towers) · [Town Houses (Row)](#town-houses-row) · [Corner Buildings](#corner-buildings) · [Favela](#favela) · [Tower](#tower) · [Grand Tower](#grand-tower) · [Lighthouse](#lighthouse) · [Palace](#palace) · [Church](#church) · [Cathedral](#cathedral) · [Arabic Palace](#arabic-palace) · [Egyptian Temple](#egyptian-temple) · [Mayan Pyramid](#mayan-pyramid) · [Chinese Temple](#chinese-temple) · [Lamp Posts & Power Lines](#lamp-posts--power-lines)
+**Tipos:** [Storybook Houses](#storybook-houses) · [Grand Town Houses](#grand-town-houses) · [Stacked Cities](#stacked-cities) · [Great Castles](#great-castles) · [Great Steampunk](#great-steampunk) · [Walls, Arches & Pillars](#walls-arches--pillars) · [Layout & Flying](#layout--flying) · [Detailed Houses](#detailed-houses) · [Timber Houses](#timber-houses) · [Village Houses](#village-houses) · [Modern Houses](#modern-houses) · [European House](#european-house) · [Japanese Houses](#japanese-houses) · [Swiss Chalets](#swiss-chalets) · [Mediterranean Houses](#mediterranean-houses) · [Pueblo Houses](#pueblo-houses) · [Viking Longhouses](#viking-longhouses) · [Log Cabins](#log-cabins) · [Fairy House](#fairy-house) · [Mushroom House](#mushroom-house) · [Haunted House](#haunted-house) · [Pirate House](#pirate-house) · [Ship House](#ship-house) · [Magic Shrine](#magic-shrine) · [City Buildings](#city-buildings) · [Public Buildings](#public-buildings) · [Steampunk Buildings](#steampunk-buildings) · [Airship Platform](#airship-platform) · [Apartments & Towers](#apartments--towers) · [Town Houses (Row)](#town-houses-row) · [Corner Buildings](#corner-buildings) · [Favela](#favela) · [Tower](#tower) · [Grand Tower](#grand-tower) · [Lighthouse](#lighthouse) · [Palace](#palace) · [Church](#church) · [Cathedral](#cathedral) · [Arabic Palace](#arabic-palace) · [Egyptian Temple](#egyptian-temple) · [Mayan Pyramid](#mayan-pyramid) · [Chinese Temple](#chinese-temple) · [Lamp Posts & Power Lines](#lamp-posts--power-lines)
 
 ## Storybook Houses
 
-![As 18 casas de conto](images/features/storybook.png)
+![As 19 casas de conto](images/features/storybook.png)
 
 Vários corpos encaixados, cada um com um telhado curvo próprio. Os andares de cima avançam sobre mãos-francesas, e as vigas ficam um bloco à frente do reboco.
 
@@ -65,6 +65,16 @@ Castelos e catedrais bem grandes, até 300 blocos de largura e de altura.
 - **Tower Tops**: ameias, pontas ou misturado. **Pointed**: 0 dá arcos redondos, 1 góticos.
 - A lista da parede vai do chão ao topo, e os pesos dizem quanto da altura cada bloco ocupa. **Weathering** mistura um no outro.
 - As torres têm pisos de madeira por dentro, mas sem cômodos nem escadas.
+
+## Great Steampunk
+
+![As construções steampunk grandes](images/features/steamworks.png)
+
+- **Rust Port**: pilhas de caixas irregulares sob telhados de telha. Com mais de 75 blocos de largura vira duas pilhas, com engrenagens, pontes e um bonde entre elas.
+- **Sky Palace**: fileiras de janelas acesas, torrinhas com relógio, uma torre-lanterna e, com mais de 60 blocos de largura, uma torre redonda com cúpula.
+- **Gear Forge House**, **Scrap House**, **Copper City Block**, **Steam Inn** e **Clock Tower On A Rock**.
+- **Gear Wheel** e **Belt Drive** são peças avulsas. **Gear Size** vai até 41.
+- Os presets voadores usam **Layout & Flying**, que funciona em todos os outros também.
 
 ## Walls, Arches & Pillars
 
