@@ -48,3 +48,14 @@ Choose **Roller Coaster** as the Type and click the way round, in order. The fir
 - **Closed Circuit**: joins the last point to the first one, with three points or more.
 
 Options in short: Type, Route (Straight / Follow Ground / Natural Route), width, depth, meander, waterfalls, rocks, vegetation, bank paint, markings, sidewalks, lamps, worn roads, desire paths (Shortcuts amount, width, their own two blocks) and every block. Each section has a **Reset** button.
+
+## Castle walls, palisades and colonnades along the points
+
+![Walls that follow the points](images/features/path-walls.png)
+
+In the type **Wall**, the **Kind** list also holds the walls of the building tools: castle walls, colonnades, palisades, garden walls, fences and pillared fronts. They turn with the line at any angle and step with the ground.
+
+- **Towers On Points** sets a round or square tower on every point, with its width, height and an optional pointed roof. The walk goes through them.
+- **Gates Per Stretch** opens arched ways through the wall.
+- **Swap Front And Back** turns the outside of the wall to the other side of the line.
+- **As Set In The Building Tool** uses the wall now set under Walls, Arches & Pillars, with all its block lists.

@@ -48,3 +48,14 @@ Escolha **Roller Coaster** no Type e clique o trajeto em ordem. O primeiro ponto
 - **Closed Circuit**: liga o último ponto ao primeiro, com três pontos ou mais.
 
 Opções em resumo: Type, Route (Straight / Follow Ground / Natural Route), largura, profundidade, curvas, cachoeiras, pedras, vegetação, pintura das margens, faixas, calçadas, postes, estradas gastas, atalhos (quantidade, largura e dois blocos próprios) e todos os blocos. Cada seção tem um botão **Reset**.
+
+## Muros de castelo, paliçadas e colunatas pelos pontos
+
+![Muros que seguem os pontos](images/features/path-walls.png)
+
+No tipo **Wall**, a lista **Kind** também tem os muros da ferramenta de construções: muros de castelo, colunatas, paliçadas, muros de jardim, cercas e fachadas com pilares. Eles viram com a linha em qualquer ângulo e acompanham o terreno em degraus.
+
+- **Towers On Points** põe uma torre redonda ou quadrada em cada ponto, com largura, altura e telhado pontudo opcional. O passadiço atravessa as torres.
+- **Gates Per Stretch** abre passagens em arco no muro.
+- **Swap Front And Back** vira a frente do muro para o outro lado da linha.
+- **As Set In The Building Tool** usa o muro que está configurado em Walls, Arches & Pillars, com todas as listas de blocos.
