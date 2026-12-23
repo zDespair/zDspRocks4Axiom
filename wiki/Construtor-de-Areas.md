@@ -41,17 +41,32 @@ Coloque **Fill** em **Brush** para pintar a floresta em vez de clicar nos cantos
 
 ## Vila ou cidade (Village / Town)
 
-![Os 14 estilos de vila](images/features/villages.png)
+![Os estilos de vila](images/features/villages.png)
 
 As ruas cortam a área em quarteirões. Os prédios grandes ficam perto do centro, e as casas se alinham às ruas, com a frente para elas. Cada casa tem fundação e um caminho saindo da porta.
 
-- **Style**: casas, prédios grandes, ruas, árvores e postes. Também ajusta os tamanhos.
+- **Style**: cada estilo constrói de um jeito só: casas, prédios grandes, ruas, árvores e postes combinam entre si. O menu é separado por estilo de construção (tabela abaixo), e Naples, Amsterdam, Paris e as outras cidades ficam logo abaixo de European Town. Também ajusta os tamanhos usuais.
+- **Which Houses**: desmarque as casas que você não quer nessa vila. Cada casa tem sua miniatura.
 - **Block Size** e **Street Width**: o tamanho dos quarteirões e a largura das ruas. Duas fileiras de casas pedem quarteirões de uns 40.
 - **Houses**, **Gap** e **Front Yard**: o quanto fica tudo junto ou espalhado.
 - **Max Slope**: um lote mais inclinado que isso fica vazio. Aumente em morros.
 - **Palette** e **Ruin Level**: mudam todas as construções de uma vez, por exemplo para uma vila abandonada.
 - **Surround With**: muro, sebe, cerca ou muralha no contorno, aberto onde passa uma rua.
-- **Fields** (plantações) só aparecem em vilas. **Parked Cars** (carros) só em European Town, Modern Suburb e City.
+- **Fields** (plantações) só aparecem em vilas. **Parked Cars** (carros) só em cidades que têm carros.
+
+| Estilo de construção | Vilas |
+|---|---|
+| Medieval & Country | Medieval Timber Village, Country Village, Storybook Village, Stone & Brick Village |
+| European Towns | European Town, European Town: Closed Blocks, Grand Old Town |
+| Cold Lands | Viking Village, Alpine Chalet Village, Log Cabin Camp, Northern Wood Village |
+| Warm Lands | Mediterranean Town, Desert Pueblo, Tropical Village |
+| Asia | Japanese Village, Old Asian Shop Town |
+| Fantasy | Mushroom Village, Fairy Village, Spooky Village, Pirate Town |
+| Steampunk | Steampunk Workshops, Great Steampunk Town |
+| Stacked & Neon | Favela, Cyberpunk District, Patchwork Quarter |
+| Modern & City | Modern Suburb, Classic Apartment City, Glass Tower City, Colourful Block City, Art Deco City |
+
+Favela, cyberpunk, patchwork e great steampunk têm construções muito grandes: clique uma área de 200 x 200 ou mais.
 
 Se couberem poucas casas, clique uma área maior ou diminua o **Block Size**. Uma vila fica boa a partir de uns 100 x 100 blocos, e uma cidade a partir de uns 150 x 150.
 
@@ -156,7 +171,7 @@ Uns 150 x 150 blocos comportam a maioria dos brinquedos grandes. Para fazer a su
 
 Clique ao longo da rua, em dois pontos ou mais. Ela faz curvas suaves por eles, e as casas ficam dos lados, de frente para a rua.
 
-- **Style**: os mesmos 14 estilos das vilas.
+- **Style**: os mesmos estilos das vilas.
 - **Houses On**: dos dois lados ou só de um.
 - As outras opções são as das vilas: largura da rua, espaço, jardim da frente, prédios grandes, inclinação, paleta e ruína.
 

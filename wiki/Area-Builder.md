@@ -41,17 +41,32 @@ Set **Fill** to **Brush** to paint the forest instead of clicking corners.
 
 ## Village / Town
 
-![The 14 village styles](images/features/villages.png)
+![The village styles](images/features/villages.png)
 
 The area is cut into blocks by streets. Big buildings go near the middle, and houses line the streets with their fronts to them. Each house has a foundation and a path from its door.
 
-- **Style**: houses, big buildings, streets, trees and lamps. It also sets the usual sizes.
+- **Style**: every style builds in one single way: its houses, big buildings, streets, trees and lamps belong together. The menu is sorted by building style (table below), and Naples, Amsterdam, Paris and the other cities are right under European Town. It also sets the usual sizes.
+- **Which Houses**: untick the houses you do not want in this village. Every house has its picture.
 - **Block Size** and **Street Width**: how the area is cut. Two rows of houses need blocks of about 40.
 - **Houses**, **Gap** and **Front Yard**: how close together it all stands.
 - **Max Slope**: a plot steeper than this stays empty. Raise it on hills.
 - **Palette** and **Ruin Level**: change every building at once, for example into an abandoned village.
 - **Surround With**: a wall, hedge, fence or city wall on the outline, open where a street goes through.
-- **Fields** appear only in villages. **Parked Cars** appear only in European Town, Modern Suburb and City.
+- **Fields** appear only in villages. **Parked Cars** appear only in towns and cities that have cars.
+
+| Building style | Villages |
+|---|---|
+| Medieval & Country | Medieval Timber Village, Country Village, Storybook Village, Stone & Brick Village |
+| European Towns | European Town, European Town: Closed Blocks, Grand Old Town |
+| Cold Lands | Viking Village, Alpine Chalet Village, Log Cabin Camp, Northern Wood Village |
+| Warm Lands | Mediterranean Town, Desert Pueblo, Tropical Village |
+| Asia | Japanese Village, Old Asian Shop Town |
+| Fantasy | Mushroom Village, Fairy Village, Spooky Village, Pirate Town |
+| Steampunk | Steampunk Workshops, Great Steampunk Town |
+| Stacked & Neon | Favela, Cyberpunk District, Patchwork Quarter |
+| Modern & City | Modern Suburb, Classic Apartment City, Glass Tower City, Colourful Block City, Art Deco City |
+
+The favela, cyberpunk, patchwork and great steampunk places have very large buildings: click an area of 200 x 200 or more.
 
 If only a few houses fit, click a bigger area or lower **Block Size**. A village needs about 100 x 100 blocks to look right, and a city about 150 x 150.
 
@@ -156,7 +171,7 @@ About 150 x 150 blocks fit most of the big rides. For a roller coaster of your o
 
 Click along the street, two points or more. It bends smoothly through them, and houses stand on its sides with their fronts to it.
 
-- **Style**: the same 14 styles as the villages.
+- **Style**: the same styles as the villages.
 - **Houses On**: both sides, or only one.
 - The other options are those of the villages: street width, gap, front yard, big buildings, slope, palette and ruins.
 
