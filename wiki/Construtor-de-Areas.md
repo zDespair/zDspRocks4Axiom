@@ -1,6 +1,6 @@
 # Construtor de Áreas (Area Builder)
 
-Clique nos cantos de uma área e ela é preenchida com uma floresta, vila, porto, dungeon ou parque de diversões inteiro. Você escolhe qual em **Type**.
+Clique nos cantos de uma área e ela é preenchida com uma floresta, vila, porto, dungeon ou parque de diversões inteiro. Ele também faz ruas com casas, detalhes do chão e ilhas, mobilia cômodos e troca os blocos de construções prontas. Você escolhe qual em **Type**.
 
 1. Clique com o botão direito em dois cantos opostos para um retângulo, ou em três ou mais para qualquer contorno.
 2. Espere o preview. **Reroll** dá outra versão com as mesmas opções.
@@ -94,3 +94,57 @@ Caminhos com brinquedos, barracas, árvores e cerca. Os brinquedos grandes ficam
 - As opções de rua, espaço, paleta e muro funcionam como na vila.
 
 Uns 150 x 150 blocos comportam a maioria dos brinquedos grandes. Para fazer a sua própria montanha-russa, use o tipo **Roller Coaster** em [Rios e Caminhos](Rios-e-Caminhos).
+
+## Rua com casas (Street With Houses)
+
+![Uma rua japonesa e uma rua de cidade](images/features/street.png)
+
+Clique ao longo da rua, em dois pontos ou mais. Ela faz curvas suaves por eles, e as casas ficam dos lados, de frente para a rua.
+
+- **Style**: os mesmos 14 estilos das vilas.
+- **Houses On**: dos dois lados ou só de um.
+- As outras opções são as das vilas: largura da rua, espaço, jardim da frente, prédios grandes, inclinação, paleta e ruína.
+
+As casas só giram de 90 em 90 graus, então numa rua diagonal elas ficam em degraus.
+
+## Detalhes do chão (Ground Details)
+
+![Entulho, flores, plantação, acampamento e fundo do mar](images/features/details.png)
+
+Enfeita o chão com **Rocks** (pedras), **Rubble** (entulho), **Flower Meadow** (flores), **Crop Fields** (plantação), **Graveyard** (cemitério), **Campsite** (acampamento) ou **Sea Floor** (fundo do mar). Use os cantos, ou coloque **Fill** em **Brush** e pinte, como no brush de floresta.
+
+- **Amount** e **Size**: a quantidade e o tamanho.
+- **Paint The Floor**: manchas de cascalho, podzol, areia e parecidos.
+- **Only On Earth**: não mexe em ruas, pisos, pedra e areia.
+
+O **Sea Floor** precisa de água por cima. Os outros precisam de terra seca.
+
+## Ilha (Island)
+
+![Uma ilha tropical e uma pirata](images/features/island.png)
+
+Um clique no mar faz a ilha inteira: praia, morro, floresta, vila e um porto na costa sul. São 8 tipos.
+
+- **Size**: do centro até a praia, de 40 a 180. A vila e o porto precisam de 55 ou mais.
+- **Hill Height** e **Coast**: a altura do morro e o quanto a costa tem baías.
+- **Village**, **Harbor** e **Forest**: desligue o que não quiser.
+- **Hide Inner Blocks**: vale só para o preview. O interior da ilha é sempre colocado.
+
+## Mobiliar um cômodo (Furnish Room)
+
+![Cozinha, sala, taverna, loja e escritório](images/features/rooms.png)
+
+Clique no chão de um cômodo fechado que já existe. São 11 tipos, de quarto a depósito.
+
+- Os móveis ficam nas paredes, baixos embaixo das janelas. As portas ficam livres, e dá para andar até todo canto.
+- Portas e passagens de um bloco de largura contam como o fim do cômodo. Ele pode ter até 900 blocos de chão e precisa de teto.
+- Nada que já está no cômodo é trocado.
+
+## Trocar a paleta (Change Palette)
+
+![Uma casa nos blocos dela e em três paletas](images/features/repaint.png)
+
+Clique em dois cantos em volta de uma construção pronta para dar a ela uma das 13 paletas. Madeira, pedra, concreto, terracota e lã mudam. Formas, vidro, luzes, metal e plantas ficam.
+
+- **Height Above** e **Depth Below**: quanto a caixa passa acima e abaixo dos cantos.
+- **Keep Ground** e **Keep Trees**: o chão natural e as árvores ficam como estão. Se uma parte da construção for confundida com eles, desligue a opção.

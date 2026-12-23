@@ -1,6 +1,6 @@
 # Area Builder
 
-Click the corners of an area and it is filled with a whole forest, village, harbor, dungeon or theme park. Choose which one with **Type**.
+Click the corners of an area and it is filled with a whole forest, village, harbor, dungeon or theme park. It also makes streets with houses, ground details and islands, furnishes rooms and changes the blocks of finished builds. Choose which one with **Type**.
 
 1. Right-click two opposite corners for a rectangle, or three and more corners for any outline.
 2. Wait for the preview. **Reroll** gives another version with the same options.
@@ -94,3 +94,57 @@ Paths with rides, stalls, trees and a fence. The big rides stand near the middle
 - The street, gap, palette and wall options work as in a village.
 
 About 150 x 150 blocks fit most of the big rides. For a roller coaster of your own, use the **Roller Coaster** type in [River & Path](River-and-Path).
+
+## Street With Houses
+
+![A Japanese street and a city street](images/features/street.png)
+
+Click along the street, two points or more. It bends smoothly through them, and houses stand on its sides with their fronts to it.
+
+- **Style**: the same 14 styles as the villages.
+- **Houses On**: both sides, or only one.
+- The other options are those of the villages: street width, gap, front yard, big buildings, slope, palette and ruins.
+
+Houses only turn in quarter turns, so on a diagonal street they stand in steps.
+
+## Ground Details
+
+![Rubble, flowers, fields, a camp and the sea floor](images/features/details.png)
+
+Dresses the ground with **Rocks**, **Rubble**, **Flower Meadow**, **Crop Fields**, **Graveyard**, **Campsite** or **Sea Floor**. Use corners, or set **Fill** to **Brush** and paint, as in the forest brush.
+
+- **Amount** and **Size**: how much, and how big.
+- **Paint The Floor**: patches of gravel, podzol, sand and the like.
+- **Only On Earth**: leaves roads, floors, stone and sand alone.
+
+**Sea Floor** needs water over it. The others need dry land.
+
+## Island
+
+![A tropical and a pirate island](images/features/island.png)
+
+One click over the sea makes a whole island: beach, hill, forest, a village and a harbor on the south coast. There are 8 kinds.
+
+- **Size**: from the middle to the shore, 40 to 180. The village and the harbor need 55 or more.
+- **Hill Height** and **Coast**: how high the hill is, and how deep the bays are.
+- **Village**, **Harbor** and **Forest**: turn each one off if you do not want it.
+- **Hide Inner Blocks**: only for the preview. The inside of the island is always placed.
+
+## Furnish Room
+
+![Kitchen, living room, tavern, shop and study](images/features/rooms.png)
+
+Click the floor inside a closed room that is already built. There are 11 kinds of rooms, from bedroom to store room.
+
+- Furniture goes along the walls and stays low under windows. Doors stay free, and every place can be walked to.
+- Doors and openings one block wide count as the end of the room. A room can have up to 900 floor blocks and needs a ceiling.
+- Nothing that is already in the room is replaced.
+
+## Change Palette
+
+![One house in its own blocks and in three palettes](images/features/repaint.png)
+
+Click two corners round a finished build to give it one of the 13 palettes. Wood, stone, concrete, terracotta and wool change. Shapes, glass, lights, metal and plants stay.
+
+- **Height Above** and **Depth Below**: how far the box reaches over and under the corners.
+- **Keep Ground** and **Keep Trees**: natural ground and trees stay as they are. If a part of the build is taken for one of them, turn that option off.
