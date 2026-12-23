@@ -79,7 +79,7 @@ Both stay on when you pick another preset.
 - **Blocks of this build** under the presets: the main blocks of what is shown now. Rest the mouse on a square for its name.
 - **Generate Palettes** makes eight new ones to click on; press again for eight others. It is in Structures, Utilities, the area tools, Terrain (rock, ground and soil together, or one list), Trees, Rock Formation and canyons.
 - **Every Copy Another Palette** (Layout & Flying) and **Every House Another** (villages and streets) give each build colours of its own.
-- 30 ready palettes.
+- 29 ready palettes.
 
 ## Structures
 
