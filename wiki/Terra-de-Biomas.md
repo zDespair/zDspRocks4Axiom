@@ -37,6 +37,23 @@ Planície, colinas de floresta, terras altas de pinheiro, colinas de bétula, fl
 - **Erosion**: a chuva abre vales nas encostas.
 - **Biomes By Themselves**: divide a primeira região em até 12 lugares de um tema. As regiões desenhadas ficam como estão.
 
+## Efeitos da ferramenta Terrain
+
+![Marcos, glitch e chunks faltando, decay, cânion com estratos, platôs com pilares, pedras e neve](images/features/land-effects.png)
+
+As seções abaixo da lista de biomas mudam o terreno todo. Para mudar só um bioma, clique nele na lista e marque **Own Effects For ...**: as mesmas seções passam a valer só para aquela região.
+
+- **Relief** (junto do bioma): outra forma para o mesmo bioma, como uma savana com cânions ou uma floresta em platôs.
+- **Own Ground / Soil / Rock Block**: seus blocos no lugar dos blocos do bioma.
+- **Shape Details**: rugosidade, cristas mais finas e terraços.
+- **Squares, Glitch & Walking**: caixas, pedaços quebrados, chunks faltando e lajes em cada degrau. **Hole Depth** 0 apaga tudo até o fim do mundo.
+- **Landmarks**: lajes gigantes, arcos, chifres, torres de rocha e pilares, até 12 de cada.
+- **Rocks, Caves & Snow**: as cavernas também cortam o terreno antigo; a prévia mostra só as entradas.
+- **Surface**: desgaste, rocha nas encostas, estratos, manchas de solo, borda de rocha e rochas suaves.
+- **Meadow (Plants)**: 19 conjuntos de plantas. **Decay**: níveis 1 a 5.
+
+Os efeitos somem perto do contorno e não chegam em lagos, lava e construções. Ilhas flutuantes, cavernas em camadas, a arena e as sombras pintadas ficam só na ferramenta Terrain.
+
 ## Terrenos grandes
 
 ![Um terreno de 1024 x 1024 blocos](images/features/land-big.png)

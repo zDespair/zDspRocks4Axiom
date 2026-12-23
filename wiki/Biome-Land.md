@@ -37,6 +37,23 @@ Plains, Forest Hills, Pine Highlands, Birch Hills, Dark Forest, Jungle Hills, Au
 - **Erosion**: rain cuts valleys into the slopes.
 - **Biomes By Themselves**: splits the first region into up to 12 places of a theme. Regions you draw stay as they are.
 
+## Effects from the Terrain tool
+
+![Landmarks, glitch and missing chunks, decay, a canyon with strata, plateaus with pillars, rocks and snow](images/features/land-effects.png)
+
+The sections below the biome list change the whole land. To change only one biome, click it in the list and tick **Own Effects For ...**: the same sections then belong to that region.
+
+- **Relief** (beside the biome): another shape for the same biome, such as a savanna with canyons or a forest on plateaus.
+- **Own Ground / Soil / Rock Block**: your blocks instead of those of the biome.
+- **Shape Details**: roughness, ridge sharpness and terraces.
+- **Squares, Glitch & Walking**: boxes, broken tiles, missing chunks, and slabs on every step. **Hole Depth** 0 deletes everything down to the end of the world.
+- **Landmarks**: slabs, arches, horns, rock towers and pillars, up to 12 of each.
+- **Rocks, Caves & Snow**: caves are also cut into the old land; the preview shows only their mouths.
+- **Surface**: weathering, rock on slopes, strata, soil patches, rock rims, smooth rocks.
+- **Meadow (Plants)**: 19 plant sets. **Decay**: levels 1 to 5.
+
+Effects fade out at the outline and keep away from lakes, lava and buildings. Floating Islands, Layered Caves, the arena and baked shadows are only in the Terrain tool.
+
 ## Big lands
 
 ![A land of 1024 x 1024 blocks](images/features/land-big.png)
