@@ -1,12 +1,16 @@
 # Utilities
 
-Ships, airships, submarines, spaceships, road vehicles, bridges, billboards and mazes. Bridges have **Cable Thickness** for cable-stayed and suspension types.
+Ships, airships, submarines, spaceships, road vehicles, park rides, harbor and village parts, bridges, billboards and mazes. Bridges have **Cable Thickness** for cable-stayed and suspension types.
 
 Pick the **Type** first (the titles below), then the preset: the numbers are the ones you see in that menu. Pictures use one fixed seed; every click in game gives a slightly different result.
 
 **Road Vehicle** has 18 cars, trucks and buses. **Side by Side** parks several in a row, in different colours.
 
-**Types:** [Ship](#ship) · [Airship](#airship) · [Steampunk Airship](#steampunk-airship) · [Submarine](#submarine) · [Spaceship](#spaceship) · [Road Vehicle](#road-vehicle) · [Bridge](#bridge) · [Billboard / Sign](#billboard--sign) · [Maze](#maze)
+**Theme Park Rides** has the 14 rides and stalls of the park, one at a time. **Colour** picks the main colour, and **Size** changes the Ferris wheel, circus tent, carousel and drop tower.
+
+**Harbor & Village Parts** has the cranes, container ship, warehouse, rowing boat, well, fountain and field used by the Area Builder. The seed changes the size and colours of the ship, containers, crane and field.
+
+**Types:** [Ship](#ship) · [Airship](#airship) · [Steampunk Airship](#steampunk-airship) · [Submarine](#submarine) · [Spaceship](#spaceship) · [Road Vehicle](#road-vehicle) · [Theme Park Rides](#theme-park-rides) · [Harbor & Village Parts](#harbor--village-parts) · [Bridge](#bridge) · [Billboard / Sign](#billboard--sign) · [Maze](#maze)
 
 ## Ship
 
@@ -57,42 +61,59 @@ Pick the **Type** first (the titles below), then the preset: the numbers are the
 | ![Fire Truck](images/utilities/61.png)<br>**13. Fire Truck** | ![Box Truck](images/utilities/62.png)<br>**14. Box Truck** | ![Tanker Truck](images/utilities/63.png)<br>**15. Tanker Truck** | ![Dump Truck](images/utilities/64.png)<br>**16. Dump Truck** |
 | ![Tram](images/utilities/65.png)<br>**17. Tram** | ![Tractor](images/utilities/66.png)<br>**18. Tractor** | ![Parked Cars (Row)](images/utilities/67.png)<br>**19. Parked Cars (Row)** |  |
 
+## Theme Park Rides
+
+|  |  |  |  |
+|:-:|:-:|:-:|:-:|
+| ![Ferris Wheel](images/utilities/68.png)<br>**1. Ferris Wheel** | ![Roller Coaster](images/utilities/69.png)<br>**2. Roller Coaster** | ![Circus Tent](images/utilities/70.png)<br>**3. Circus Tent** | ![Carousel](images/utilities/71.png)<br>**4. Carousel** |
+| ![Drop Tower](images/utilities/72.png)<br>**5. Drop Tower** | ![Swing Ride](images/utilities/73.png)<br>**6. Swing Ride** | ![Pirate Swing](images/utilities/74.png)<br>**7. Pirate Swing** | ![Bumper Cars](images/utilities/75.png)<br>**8. Bumper Cars** |
+| ![Tea Cups](images/utilities/76.png)<br>**9. Tea Cups** | ![Balloon Stall](images/utilities/77.png)<br>**10. Balloon Stall** | ![Popcorn Stall](images/utilities/78.png)<br>**11. Popcorn Stall** | ![Ice Cream Stall](images/utilities/79.png)<br>**12. Ice Cream Stall** |
+| ![Game Stall](images/utilities/80.png)<br>**13. Game Stall** | ![Ticket Booth](images/utilities/81.png)<br>**14. Ticket Booth** |  |  |
+
+## Harbor & Village Parts
+
+|  |  |  |  |
+|:-:|:-:|:-:|:-:|
+| ![Gantry Crane](images/utilities/82.png)<br>**1. Gantry Crane** | ![Container Ship](images/utilities/83.png)<br>**2. Container Ship** | ![Container Stack](images/utilities/84.png)<br>**3. Container Stack** | ![Port Warehouse](images/utilities/85.png)<br>**4. Port Warehouse** |
+| ![Harbor Crane](images/utilities/86.png)<br>**5. Harbor Crane** | ![Steampunk Crane](images/utilities/87.png)<br>**6. Steampunk Crane** | ![Rowing Boat](images/utilities/88.png)<br>**7. Rowing Boat** | ![Fish Rack](images/utilities/89.png)<br>**8. Fish Rack** |
+| ![Village Well](images/utilities/90.png)<br>**9. Village Well** | ![Fountain](images/utilities/91.png)<br>**10. Fountain** | ![Crop Field](images/utilities/92.png)<br>**11. Crop Field** |  |
+
 ## Bridge
 
 |  |  |  |  |
 |:-:|:-:|:-:|:-:|
-| ![Skybridge: Wooden Walkway](images/utilities/68.png)<br>**1. Skybridge: Wooden Walkway** | ![Skybridge: Rope Plank Bridge](images/utilities/69.png)<br>**2. Skybridge: Rope Plank Bridge** | ![Skybridge: Covered Wooden Passage](images/utilities/70.png)<br>**3. Skybridge: Covered Wooden Passage** | ![Skybridge: Glass Corridor](images/utilities/71.png)<br>**4. Skybridge: Glass Corridor** |
-| ![Skybridge: Glass Vault](images/utilities/72.png)<br>**5. Skybridge: Glass Vault** | ![Skybridge: Brick Corridor](images/utilities/73.png)<br>**6. Skybridge: Brick Corridor** | ![Skybridge: Stone Corridor](images/utilities/74.png)<br>**7. Skybridge: Stone Corridor** | ![Skybridge: Steel Catwalk](images/utilities/75.png)<br>**8. Skybridge: Steel Catwalk** |
-| ![Skybridge: Modern Canopy Walk](images/utilities/76.png)<br>**9. Skybridge: Modern Canopy Walk** | ![Double-Deck Truss Bridge](images/utilities/77.png)<br>**10. Double-Deck Truss Bridge** | ![Double-Deck Suspension (Road + Rail)](images/utilities/78.png)<br>**11. Double-Deck Suspension (Road + Rail)** | ![Double-Deck City Viaduct](images/utilities/79.png)<br>**12. Double-Deck City Viaduct** |
-| ![Double-Deck Stone Bridge](images/utilities/80.png)<br>**13. Double-Deck Stone Bridge** | ![Village Wooden Bridge](images/utilities/81.png)<br>**14. Village Wooden Bridge** | ![Village Stone Footbridge](images/utilities/82.png)<br>**15. Village Stone Footbridge** | ![Covered Bridge](images/utilities/83.png)<br>**16. Covered Bridge** |
-| ![Rope Bridge](images/utilities/84.png)<br>**17. Rope Bridge** | ![Medieval Stone Bridge](images/utilities/85.png)<br>**18. Medieval Stone Bridge** | ![Medieval Gatehouse Bridge](images/utilities/86.png)<br>**19. Medieval Gatehouse Bridge** | ![Roman Aqueduct](images/utilities/87.png)<br>**20. Roman Aqueduct** |
-| ![Harbor Pier Bridge](images/utilities/88.png)<br>**21. Harbor Pier Bridge** | ![Seaside Causeway](images/utilities/89.png)<br>**22. Seaside Causeway** | ![Concrete Overpass](images/utilities/90.png)<br>**23. Concrete Overpass** | ![Highway Viaduct](images/utilities/91.png)<br>**24. Highway Viaduct** |
-| ![Steel Truss Railway](images/utilities/92.png)<br>**25. Steel Truss Railway** | ![Red Cantilever Bridge](images/utilities/93.png)<br>**26. Red Cantilever Bridge** | ![City Steel Arch Bridge](images/utilities/94.png)<br>**27. City Steel Arch Bridge** | ![City Through-Arch Bridge](images/utilities/95.png)<br>**28. City Through-Arch Bridge** |
-| ![Golden Gate Suspension](images/utilities/96.png)<br>**29. Golden Gate Suspension** | ![Metropolis Suspension](images/utilities/97.png)<br>**30. Metropolis Suspension** | ![Modern Cable-Stayed (2 Pylons)](images/utilities/98.png)<br>**31. Modern Cable-Stayed (2 Pylons)** | ![City Cable-Stayed (A Frame)](images/utilities/99.png)<br>**32. City Cable-Stayed (A Frame)** |
-| ![Futuristic Single Mast](images/utilities/100.png)<br>**33. Futuristic Single Mast** | ![Futuristic Glass Arch](images/utilities/101.png)<br>**34. Futuristic Glass Arch** | ![Neon Truss Bridge](images/utilities/102.png)<br>**35. Neon Truss Bridge** |  |
+| ![Skybridge: Wooden Walkway](images/utilities/93.png)<br>**1. Skybridge: Wooden Walkway** | ![Skybridge: Rope Plank Bridge](images/utilities/94.png)<br>**2. Skybridge: Rope Plank Bridge** | ![Skybridge: Covered Wooden Passage](images/utilities/95.png)<br>**3. Skybridge: Covered Wooden Passage** | ![Skybridge: Glass Corridor](images/utilities/96.png)<br>**4. Skybridge: Glass Corridor** |
+| ![Skybridge: Glass Vault](images/utilities/97.png)<br>**5. Skybridge: Glass Vault** | ![Skybridge: Brick Corridor](images/utilities/98.png)<br>**6. Skybridge: Brick Corridor** | ![Skybridge: Stone Corridor](images/utilities/99.png)<br>**7. Skybridge: Stone Corridor** | ![Skybridge: Steel Catwalk](images/utilities/100.png)<br>**8. Skybridge: Steel Catwalk** |
+| ![Skybridge: Modern Canopy Walk](images/utilities/101.png)<br>**9. Skybridge: Modern Canopy Walk** | ![Double-Deck Truss Bridge](images/utilities/102.png)<br>**10. Double-Deck Truss Bridge** | ![Double-Deck Suspension (Road + Rail)](images/utilities/103.png)<br>**11. Double-Deck Suspension (Road + Rail)** | ![Double-Deck City Viaduct](images/utilities/104.png)<br>**12. Double-Deck City Viaduct** |
+| ![Double-Deck Stone Bridge](images/utilities/105.png)<br>**13. Double-Deck Stone Bridge** | ![Village Wooden Bridge](images/utilities/106.png)<br>**14. Village Wooden Bridge** | ![Village Stone Footbridge](images/utilities/107.png)<br>**15. Village Stone Footbridge** | ![Covered Bridge](images/utilities/108.png)<br>**16. Covered Bridge** |
+| ![Rope Bridge](images/utilities/109.png)<br>**17. Rope Bridge** | ![Medieval Stone Bridge](images/utilities/110.png)<br>**18. Medieval Stone Bridge** | ![Medieval Gatehouse Bridge](images/utilities/111.png)<br>**19. Medieval Gatehouse Bridge** | ![Roman Aqueduct](images/utilities/112.png)<br>**20. Roman Aqueduct** |
+| ![Harbor Pier Bridge](images/utilities/113.png)<br>**21. Harbor Pier Bridge** | ![Seaside Causeway](images/utilities/114.png)<br>**22. Seaside Causeway** | ![Concrete Overpass](images/utilities/115.png)<br>**23. Concrete Overpass** | ![Highway Viaduct](images/utilities/116.png)<br>**24. Highway Viaduct** |
+| ![Steel Truss Railway](images/utilities/117.png)<br>**25. Steel Truss Railway** | ![Red Cantilever Bridge](images/utilities/118.png)<br>**26. Red Cantilever Bridge** | ![City Steel Arch Bridge](images/utilities/119.png)<br>**27. City Steel Arch Bridge** | ![City Through-Arch Bridge](images/utilities/120.png)<br>**28. City Through-Arch Bridge** |
+| ![Golden Gate Suspension](images/utilities/121.png)<br>**29. Golden Gate Suspension** | ![Metropolis Suspension](images/utilities/122.png)<br>**30. Metropolis Suspension** | ![Modern Cable-Stayed (2 Pylons)](images/utilities/123.png)<br>**31. Modern Cable-Stayed (2 Pylons)** | ![City Cable-Stayed (A Frame)](images/utilities/124.png)<br>**32. City Cable-Stayed (A Frame)** |
+| ![Futuristic Single Mast](images/utilities/125.png)<br>**33. Futuristic Single Mast** | ![Futuristic Glass Arch](images/utilities/126.png)<br>**34. Futuristic Glass Arch** | ![Neon Truss Bridge](images/utilities/127.png)<br>**35. Neon Truss Bridge** |  |
 
 ## Billboard / Sign
 
 |  |  |  |  |
 |:-:|:-:|:-:|:-:|
-| ![Highway Billboard](images/utilities/103.png)<br>**1. Highway Billboard** | ![Highway Billboard (Text)](images/utilities/104.png)<br>**2. Highway Billboard (Text)** | ![Twin Pole Mega Billboard](images/utilities/105.png)<br>**3. Twin Pole Mega Billboard** | ![Neon Pole Sign](images/utilities/106.png)<br>**4. Neon Pole Sign** |
-| ![Wall Billboard](images/utilities/107.png)<br>**5. Wall Billboard** | ![Wall Ad Panel (Icon)](images/utilities/108.png)<br>**6. Wall Ad Panel (Icon)** | ![Rooftop Letters](images/utilities/109.png)<br>**7. Rooftop Letters** | ![Rooftop Neon Letters](images/utilities/110.png)<br>**8. Rooftop Neon Letters** |
-| ![Rainbow Letters](images/utilities/111.png)<br>**9. Rainbow Letters** | ![Vertical Neon Banner (Flower)](images/utilities/112.png)<br>**10. Vertical Neon Banner (Flower)** | ![Vertical Neon Banner (Text)](images/utilities/113.png)<br>**11. Vertical Neon Banner (Text)** | ![Neon Light Box](images/utilities/114.png)<br>**12. Neon Light Box** |
-| ![Neon Light Box (Heart)](images/utilities/115.png)<br>**13. Neon Light Box (Heart)** | ![Gradient Screen](images/utilities/116.png)<br>**14. Gradient Screen** | ![Froglight Neon Sign](images/utilities/117.png)<br>**15. Froglight Neon Sign** | ![Neon Tube Sign](images/utilities/118.png)<br>**16. Neon Tube Sign** |
-| ![Glass over Glow Sign](images/utilities/119.png)<br>**17. Glass over Glow Sign** | ![LED Screen](images/utilities/120.png)<br>**18. LED Screen** | ![Shop Sign with LED Strips](images/utilities/121.png)<br>**19. Shop Sign with LED Strips** | ![Cyber LED Billboard](images/utilities/122.png)<br>**20. Cyber LED Billboard** |
-| ![Rainbow LED Columns](images/utilities/123.png)<br>**21. Rainbow LED Columns** | ![Glass Gradient Screen](images/utilities/124.png)<br>**22. Glass Gradient Screen** | ![Glass Tube LED Rows](images/utilities/125.png)<br>**23. Glass Tube LED Rows** | ![Glass Block LED Columns](images/utilities/126.png)<br>**24. Glass Block LED Columns** |
-| ![Glass Tube Shop Sign](images/utilities/127.png)<br>**25. Glass Tube Shop Sign** | ![Channel Letter Sign](images/utilities/128.png)<br>**26. Channel Letter Sign** | ![Wooden Shop Sign](images/utilities/129.png)<br>**27. Wooden Shop Sign** | ![Rooftop Letters (Capped)](images/utilities/130.png)<br>**28. Rooftop Letters (Capped)** |
-| ![Rooftop Channel Letters](images/utilities/131.png)<br>**29. Rooftop Channel Letters** | ![Retro Diner Sign](images/utilities/132.png)<br>**30. Retro Diner Sign** |  |  |
+| ![Highway Billboard](images/utilities/128.png)<br>**1. Highway Billboard** | ![Highway Billboard (Text)](images/utilities/129.png)<br>**2. Highway Billboard (Text)** | ![Twin Pole Mega Billboard](images/utilities/130.png)<br>**3. Twin Pole Mega Billboard** | ![Neon Pole Sign](images/utilities/131.png)<br>**4. Neon Pole Sign** |
+| ![Wall Billboard](images/utilities/132.png)<br>**5. Wall Billboard** | ![Wall Ad Panel (Icon)](images/utilities/133.png)<br>**6. Wall Ad Panel (Icon)** | ![Rooftop Letters](images/utilities/134.png)<br>**7. Rooftop Letters** | ![Rooftop Neon Letters](images/utilities/135.png)<br>**8. Rooftop Neon Letters** |
+| ![Rainbow Letters](images/utilities/136.png)<br>**9. Rainbow Letters** | ![Vertical Neon Banner (Flower)](images/utilities/137.png)<br>**10. Vertical Neon Banner (Flower)** | ![Vertical Neon Banner (Text)](images/utilities/138.png)<br>**11. Vertical Neon Banner (Text)** | ![Neon Light Box](images/utilities/139.png)<br>**12. Neon Light Box** |
+| ![Neon Light Box (Heart)](images/utilities/140.png)<br>**13. Neon Light Box (Heart)** | ![Gradient Screen](images/utilities/141.png)<br>**14. Gradient Screen** | ![Froglight Neon Sign](images/utilities/142.png)<br>**15. Froglight Neon Sign** | ![Neon Tube Sign](images/utilities/143.png)<br>**16. Neon Tube Sign** |
+| ![Glass over Glow Sign](images/utilities/144.png)<br>**17. Glass over Glow Sign** | ![LED Screen](images/utilities/145.png)<br>**18. LED Screen** | ![Shop Sign with LED Strips](images/utilities/146.png)<br>**19. Shop Sign with LED Strips** | ![Cyber LED Billboard](images/utilities/147.png)<br>**20. Cyber LED Billboard** |
+| ![Rainbow LED Columns](images/utilities/148.png)<br>**21. Rainbow LED Columns** | ![Glass Gradient Screen](images/utilities/149.png)<br>**22. Glass Gradient Screen** | ![Glass Tube LED Rows](images/utilities/150.png)<br>**23. Glass Tube LED Rows** | ![Glass Block LED Columns](images/utilities/151.png)<br>**24. Glass Block LED Columns** |
+| ![Glass Tube Shop Sign](images/utilities/152.png)<br>**25. Glass Tube Shop Sign** | ![Channel Letter Sign](images/utilities/153.png)<br>**26. Channel Letter Sign** | ![Wooden Shop Sign](images/utilities/154.png)<br>**27. Wooden Shop Sign** | ![Rooftop Letters (Capped)](images/utilities/155.png)<br>**28. Rooftop Letters (Capped)** |
+| ![Rooftop Channel Letters](images/utilities/156.png)<br>**29. Rooftop Channel Letters** | ![Retro Diner Sign](images/utilities/157.png)<br>**30. Retro Diner Sign** |  |  |
 
 ## Maze
 
 |  |  |  |  |
 |:-:|:-:|:-:|:-:|
-| ![Hedge](images/utilities/133.png)<br>**1. Hedge** | ![Flowering Hedge](images/utilities/134.png)<br>**2. Flowering Hedge** | ![Spruce Hedge](images/utilities/135.png)<br>**3. Spruce Hedge** | ![Stone Bricks](images/utilities/136.png)<br>**4. Stone Bricks** |
-| ![Mossy Ruins](images/utilities/137.png)<br>**5. Mossy Ruins** | ![Sandstone](images/utilities/138.png)<br>**6. Sandstone** | ![Red Sandstone](images/utilities/139.png)<br>**7. Red Sandstone** | ![Quartz](images/utilities/140.png)<br>**8. Quartz** |
-| ![Deepslate](images/utilities/141.png)<br>**9. Deepslate** | ![Blackstone](images/utilities/142.png)<br>**10. Blackstone** | ![Nether](images/utilities/143.png)<br>**11. Nether** | ![Prismarine](images/utilities/144.png)<br>**12. Prismarine** |
-| ![Ice](images/utilities/145.png)<br>**13. Ice** | ![Mud Brick](images/utilities/146.png)<br>**14. Mud Brick** | ![Copper](images/utilities/147.png)<br>**15. Copper** | ![Glass](images/utilities/148.png)<br>**16. Glass** |
-| ![Clean Stone Brick](images/utilities/149.png)<br>**17. Clean Stone Brick** | ![Clean Cobblestone](images/utilities/150.png)<br>**18. Clean Cobblestone** | ![Clean Andesite](images/utilities/151.png)<br>**19. Clean Andesite** | ![Clean Deepslate](images/utilities/152.png)<br>**20. Clean Deepslate** |
-| ![Clean Blackstone](images/utilities/153.png)<br>**21. Clean Blackstone** | ![Clean Sandstone](images/utilities/154.png)<br>**22. Clean Sandstone** | ![Clean Red Sandstone](images/utilities/155.png)<br>**23. Clean Red Sandstone** | ![Clean Quartz](images/utilities/156.png)<br>**24. Clean Quartz** |
-| ![Clean Brick](images/utilities/157.png)<br>**25. Clean Brick** | ![Clean Mud Brick](images/utilities/158.png)<br>**26. Clean Mud Brick** | ![Clean Nether Brick](images/utilities/159.png)<br>**27. Clean Nether Brick** | ![Clean Dark Oak](images/utilities/160.png)<br>**28. Clean Dark Oak** |
-| ![Clean Oak](images/utilities/161.png)<br>**29. Clean Oak** | ![Clean Copper](images/utilities/162.png)<br>**30. Clean Copper** | ![Clean Prismarine](images/utilities/163.png)<br>**31. Clean Prismarine** | ![Clean Purpur](images/utilities/164.png)<br>**32. Clean Purpur** |
+| ![Hedge](images/utilities/158.png)<br>**1. Hedge** | ![Flowering Hedge](images/utilities/159.png)<br>**2. Flowering Hedge** | ![Spruce Hedge](images/utilities/160.png)<br>**3. Spruce Hedge** | ![Stone Bricks](images/utilities/161.png)<br>**4. Stone Bricks** |
+| ![Mossy Ruins](images/utilities/162.png)<br>**5. Mossy Ruins** | ![Sandstone](images/utilities/163.png)<br>**6. Sandstone** | ![Red Sandstone](images/utilities/164.png)<br>**7. Red Sandstone** | ![Quartz](images/utilities/165.png)<br>**8. Quartz** |
+| ![Deepslate](images/utilities/166.png)<br>**9. Deepslate** | ![Blackstone](images/utilities/167.png)<br>**10. Blackstone** | ![Nether](images/utilities/168.png)<br>**11. Nether** | ![Prismarine](images/utilities/169.png)<br>**12. Prismarine** |
+| ![Ice](images/utilities/170.png)<br>**13. Ice** | ![Mud Brick](images/utilities/171.png)<br>**14. Mud Brick** | ![Copper](images/utilities/172.png)<br>**15. Copper** | ![Glass](images/utilities/173.png)<br>**16. Glass** |
+| ![Clean Stone Brick](images/utilities/174.png)<br>**17. Clean Stone Brick** | ![Clean Cobblestone](images/utilities/175.png)<br>**18. Clean Cobblestone** | ![Clean Andesite](images/utilities/176.png)<br>**19. Clean Andesite** | ![Clean Deepslate](images/utilities/177.png)<br>**20. Clean Deepslate** |
+| ![Clean Blackstone](images/utilities/178.png)<br>**21. Clean Blackstone** | ![Clean Sandstone](images/utilities/179.png)<br>**22. Clean Sandstone** | ![Clean Red Sandstone](images/utilities/180.png)<br>**23. Clean Red Sandstone** | ![Clean Quartz](images/utilities/181.png)<br>**24. Clean Quartz** |
+| ![Clean Brick](images/utilities/182.png)<br>**25. Clean Brick** | ![Clean Mud Brick](images/utilities/183.png)<br>**26. Clean Mud Brick** | ![Clean Nether Brick](images/utilities/184.png)<br>**27. Clean Nether Brick** | ![Clean Dark Oak](images/utilities/185.png)<br>**28. Clean Dark Oak** |
+| ![Clean Oak](images/utilities/186.png)<br>**29. Clean Oak** | ![Clean Copper](images/utilities/187.png)<br>**30. Clean Copper** | ![Clean Prismarine](images/utilities/188.png)<br>**31. Clean Prismarine** | ![Clean Purpur](images/utilities/189.png)<br>**32. Clean Purpur** |

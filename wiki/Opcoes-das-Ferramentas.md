@@ -94,6 +94,8 @@ Os dois continuam ligados quando você escolhe outro preset.
 | Airship | Balloon, Ship |
 | Submarine | Hull, Tower & Deck, Fins & Propeller, Inside & Water |
 | Road Vehicle | Vehicle, e Side by Side para estacionar vários em fila |
+| Theme Park Rides | Ride, Size, Colour |
+| Harbor & Village Parts | Piece |
 | Bridge | Bridge, Structure, Deck & Details, Underside & Details |
 | Billboard / Sign | Sign, Content & Neon, LED Rows |
 | Maze | Maze Size, Layout, Details |

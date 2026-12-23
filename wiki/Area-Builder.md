@@ -66,6 +66,8 @@ It needs at least 25 blocks in both directions.
 
 ## Theme Park
 
+Each ride is also available on its own: **Theme Park Rides** in [Utilities](Building-Utilities).
+
 ![A theme park of 170 x 170 blocks](images/features/park.png)
 
 Paths with rides, stalls, trees and a fence. The big rides stand near the middle: Ferris wheel, roller coaster, circus tent, drop tower, swing ride, pirate swing and haunted house.

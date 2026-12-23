@@ -66,6 +66,8 @@ Precisa de pelo menos 25 blocos nas duas direções.
 
 ## Parque de diversões (Theme Park)
 
+Cada brinquedo também existe separado: **Theme Park Rides** em [Utilitários](Utilitarios).
+
 ![Um parque de 170 x 170 blocos](images/features/park.png)
 
 Caminhos com brinquedos, barracas, árvores e cerca. Os brinquedos grandes ficam perto do centro: roda-gigante, montanha-russa, circo, torre de queda, chapéu mexicano, barco pirata e casa assombrada.
