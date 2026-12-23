@@ -55,6 +55,25 @@ As ruas cortam a área em quarteirões. Os prédios grandes ficam perto do centr
 
 Se couberem poucas casas, clique uma área maior ou diminua o **Block Size**. Uma vila fica boa a partir de uns 100 x 100 blocos, e uma cidade a partir de uns 150 x 150.
 
+### Árvores que já existem e casas mobiliadas
+
+![Uma vila construída dentro de um bosque](images/features/village-trees.png)
+
+- **Old Trees**: o que acontece com as árvores e plantas do lugar. **Cut What Is In The Way** tira árvores inteiras, nunca pela metade, e deixa as outras. **Keep Most, Build Round Them** procura terrenos quase sem árvores, então saem menos casas. **Clear The Whole Area** limpa tudo e **Leave Them As They Are** não mexe em nada. Nas duas primeiras, as ruas vão para o lado com menos árvores, e a Street With Houses faz curva em volta delas.
+- Troncos sem folhas contam como construção e ficam.
+- **Furnished Houses**: todo cômodo fechado ganha móveis que combinam, sala e cozinha embaixo, quartos em cima. Andares sem escada são ligados por uma escada de mão.
+- As duas opções também existem em **Street With Houses** e **City Blocks**.
+
+## Quarteirões (City Blocks, European Rows)
+
+![Quarteirões fechados de casas europeias](images/features/city-blocks.png)
+
+As ruas dividem a área em quarteirões, e cada um é cercado de casas europeias coladas, com prédios de esquina e jardins no meio.
+
+- **Houses**: um estilo por quarteirão, um por casa, ou um dos seis estilos para tudo.
+- **Min / Max Floors**, **House Depth**, **Corner Buildings**, **Shops**, **Closed** (menos que 1 deixa vãos).
+- Cada casa fica na altura do próprio chão, então as fileiras sobem morros para os dois lados. **Max Slope** diz quando um lote é íngreme demais.
+
 ## Porto (Harbor)
 
 ![Quatro portos](images/features/harbors.png)

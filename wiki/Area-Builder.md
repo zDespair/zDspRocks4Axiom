@@ -55,6 +55,25 @@ The area is cut into blocks by streets. Big buildings go near the middle, and ho
 
 If only a few houses fit, click a bigger area or lower **Block Size**. A village needs about 100 x 100 blocks to look right, and a city about 150 x 150.
 
+### Old trees and furnished houses
+
+![A village built into a wood](images/features/village-trees.png)
+
+- **Old Trees**: what happens to the trees and plants that already grow there. **Cut What Is In The Way** takes whole trees, never half of one, and leaves the others. **Keep Most, Build Round Them** looks for plots with hardly any trees, so there are fewer houses. **Clear The Whole Area** and **Leave Them As They Are** do what they say. In the first two, streets move to the side where fewer trees stand, and a Street With Houses bends round them.
+- Logs without leaves count as something built and stay.
+- **Furnished Houses**: every closed room gets furniture that fits it, living room and kitchen below, bedrooms above. Floors without stairs are joined with a ladder.
+- Both are also in **Street With Houses** and **City Blocks**.
+
+## City Blocks (European Rows)
+
+![Closed blocks of European row houses](images/features/city-blocks.png)
+
+Streets cut the area into blocks, and each one is lined with European row houses, wall to wall, with corner buildings and gardens inside.
+
+- **Houses**: another style for every block, for every house, or one of six styles for all.
+- **Min / Max Floors**, **House Depth**, **Corner Buildings**, **Shops**, **Closed** (less than 1 leaves gaps).
+- Every house stands at the height of its own ground, so the rows climb hills in either direction. **Max Slope** says when a plot is too steep.
+
 ## Harbor
 
 ![Four harbors](images/features/harbors.png)
