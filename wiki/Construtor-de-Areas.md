@@ -72,15 +72,17 @@ Se couberem poucas casas, clique uma área maior ou diminua o **Block Size**. Um
 
 ## Rios e lagos (Rivers & Lakes)
 
-![Rios e lagos em quatro tipos de terreno](images/features/rivers.png)
+![Rios e lagos em quatro tipos de terreno, vistos de cima](images/features/rivers.png)
 
 Clique a área e a água acha o próprio caminho: o mod calcula por onde a chuva desce a partir de cada coluna. Onde mais água se junta nasce um rio, as baixadas enchem até o ponto mais baixo da borda, e todo rio termina em água que já existe ou no contorno.
 
 - **Water**: Rivers And Lakes, One Big River, Mountain Streams, Lakes Only ou Pond Land. Ajusta os números abaixo.
 - **Rivers** e **Side Streams**: quantos rios, e quantos afluentes entram neles. **Width** e **Depth** valem para o fim do maior rio.
-- **Winding**: curvas no terreno plano. Em encosta, quem decide é o relevo.
+- **Main River Flows Through**: o maior rio entra pelo lado oposto da área, em vez de nascer dentro dela.
+- **Winding**: as curvas crescem sozinhas, como em um rio de verdade: praia do lado de dentro, barranco e água funda do lado de fora. Voltas cujas pontas se encontram são cortadas e podem ficar para trás como água parada. As encostas seguram o rio no vale.
+- Rios largos ganham ilhas. Os degraus da água são corredeiras irregulares com pedras.
 - **Fill Hollows**: baixadas naturais viram lago. **More Lakes** cava lagos novos em lugares planos por onde passa muita água.
-- **Bank Width**, **Shore**, **Plants** e **Stones**: como o chão desce até a água, e o que fica e cresce ali.
+- **Bank Width**, **Shore**, **Plants**, **Trees On The Banks** e **Stones**: como o chão desce até a água, e o que fica e cresce ali.
 - **Old Trees**: as árvores dentro da água e nos barrancos cortados saem inteiras. Com **Leave Them As They Are** podem sobrar troncos pendurados.
 - A água nunca sobe, e em lugar íngreme ela cai em cachoeira. Construções de tábua, tijolo e parecidos ficam intactas: o rio passa em volta.
 
