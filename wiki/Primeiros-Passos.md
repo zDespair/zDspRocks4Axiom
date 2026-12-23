@@ -8,6 +8,7 @@ Todas as ferramentas funcionam do mesmo jeito. Aprendeu uma, sabe usar as outras
 | Terrain | Paisagens inteiras, arenas, terreno com glitch | [Terrenos](Terrenos) |
 | River & Path | Rios, estradas, ruas, trilhos, linhas de energia e muros entre os pontos que você clica | [Rios e Caminhos](Rios-e-Caminhos) |
 | Area Builder | Uma floresta, vila, cidade, porto, dungeon ou parque de diversões na área que você clica | [Construtor de Áreas](Construtor-de-Areas) |
+| Cloth Builder | Toldos, velas, cortinas, bandeiras, tendas e tapetes entre os pontos que você clica | [Construtor de Tecidos](Construtor-de-Tecidos) |
 | Trees | Árvores, arbustos, cogumelos | [Árvores](Arvores) |
 | Buildings: Structures | Casas, torres, templos, cidade, steampunk, postes | [Estruturas](Construcoes) |
 | Buildings: Utilities | Navios, dirigíveis, naves, carros, pontes, placas, labirintos | [Utilitários](Utilitarios) |

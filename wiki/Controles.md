@@ -47,6 +47,14 @@ As teclas só funcionam com o preview na tela e sem nenhum campo de texto ativo.
 
 No Forest com **Fill** em Brush: segure o botão direito para pintar, Enter coloca e Delete desfaz a última passada.
 
+## Cloth Builder
+
+| Tecla / ação | O que faz |
+|---|---|
+| Botão direito | Adiciona um ponto onde o tecido fica preso. |
+| Enter | Coloca o tecido. |
+| Delete | Remove o último ponto. |
+
 ## Trees: modo Brush
 
 Coloque **Mode** em Brush para plantar várias árvores a cada clique.

@@ -47,6 +47,14 @@ The keys only work while the preview exists and you're not typing in a text fiel
 
 In Forest with **Fill** on Brush: hold the right mouse button to paint, Enter places, and Delete takes back the last stroke.
 
+## Cloth Builder
+
+| Key / action | What it does |
+|---|---|
+| Right-click | Add a point the cloth is tied to. |
+| Enter | Place the cloth. |
+| Delete | Remove the last point. |
+
 ## Trees: Brush mode
 
 Set **Mode** to Brush to plant several trees with each click.

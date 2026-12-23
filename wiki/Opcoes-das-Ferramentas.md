@@ -46,7 +46,7 @@ Toda ferramenta também tem **Favorites & My Presets**:
 | River | Água corrente, cachoeiras, pedras, plantas e margens. |
 | Details | Faixas, calçadas, postes, estrada gasta e atalhos na grama. |
 
-Veja [Construtor de Áreas](Construtor-de-Areas) para as opções dessa ferramenta.
+Veja [Construtor de Áreas](Construtor-de-Areas) e [Construtor de Tecidos](Construtor-de-Tecidos) para as opções dessas ferramentas.
 
 ## Trees: árvores, arbustos e cogumelos
 
