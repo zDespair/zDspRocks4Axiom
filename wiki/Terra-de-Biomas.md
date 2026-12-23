@@ -4,10 +4,14 @@ Clique o contorno de um terreno novo, desenhe regiões com bioma próprio dentro
 
 ![Quatro terrenos feitos em chão irregular](images/features/land.png)
 
-1. Clique o contorno com o botão direito: dois pontos para um retângulo, três ou mais para qualquer forma. Escolha o **Biome** dele.
-2. Aperte **New Region**, escolha um bioma e clique o contorno da região dentro do terreno. Dá para ter até 12 regiões.
+![Como colocar vários biomas em um terreno](images/features/land-steps-pt.png)
+
+1. Clique com o botão direito o contorno do terreno todo: dois pontos para um retângulo, três ou mais para qualquer forma. **Biome Of The Whole Land** preenche tudo.
+2. Escolha um bioma em **Add Another Biome** e clique com o botão direito onde ele vai, dentro do terreno. Dá para ter até 12 regiões. A lista no topo mostra a quem pertencem os próximos cliques; clique em uma linha para voltar a ela.
 3. Para um morro ou vale seu, ligue **Clicks Add Height Points**, clique dentro do terreno e puxe o ponto para cima ou para baixo.
 4. **Enter** coloca tudo, como um só passo de desfazer. **Delete** tira o último ponto.
+
+Sem desenhar: depois do contorno, aperte **Split Into Biomes By Itself**. Ele faz cinco biomas que combinam; a quantidade e o tema ficam em **Biomes By Themselves**.
 
 Todo ponto pode ser movido com as setas ou em **Points**. Onde duas regiões se cobrem, vale a mais nova.
 

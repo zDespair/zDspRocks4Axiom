@@ -74,7 +74,10 @@ Precisa de pelo menos 36 blocos nas duas direções. Uns 100 x 100 ficam bons, e
 
 Salas e corredores embaixo da área. Dá para chegar a todas as salas, e uma escada em caracol sobe até um pequeno telhado de pedra na superfície.
 
-- **See Inside**: o preview mostra a dungeon acima do chão e sem teto. Ela continua sendo colocada embaixo da terra, com teto.
+![Uma dungeon no chão e uma no ar](images/features/dungeon-places.png)
+
+- **Place**: **Under The Ground** (embaixo da terra), **On The Ground** (uma construção com ameias, janelas com grades e portão) ou **In The Air** (a mesma sobre rocha flutuante, com uma torre de escada até o chão). **Height** define a altura do voo.
+- **See Inside**: a prévia fica sem teto, e a dungeon subterrânea aparece acima do chão. Ela é sempre colocada inteira e na altura real.
 - **Depth**: terra entre o ponto mais baixo da área e o primeiro teto. **Levels**: até 5 andares, um sobre o outro.
 - **Rooms**, **Room Size** e **Extra Ways**: o quanto fica cheia e ramificada.
 - **Cave Rooms**: quantas salas são cavernas irregulares.

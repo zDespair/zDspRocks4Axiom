@@ -4,10 +4,14 @@ Click the outline of a new land, draw regions with their own biome inside it, an
 
 ![Four lands made on uneven ground](images/features/land.png)
 
-1. Right-click the outline: two points for a rectangle, three or more for any shape. Choose its **Biome**.
-2. Press **New Region**, choose a biome and click the outline of the region inside the land. Repeat for up to 12 regions.
+![How to put several biomes into one land](images/features/land-steps.png)
+
+1. Right-click the outline of the whole land: two points for a rectangle, three or more for any shape. **Biome Of The Whole Land** fills all of it.
+2. Choose a biome under **Add Another Biome**, then right-click where it goes, inside the land. Repeat for up to 12 regions. The list at the top shows which one your next clicks belong to; click a line to go back to it.
 3. For a hill or a valley of your own, turn on **Clicks Add Height Points**, click inside the land and pull the point up or down.
 4. **Enter** places everything, as one undo step. **Delete** removes the last point.
+
+Without drawing: press **Split Into Biomes By Itself** after the outline. It makes five biomes that fit together; number and theme are under **Biomes By Themselves**.
 
 Every point can be moved with the arrows or under **Points**. Where two regions lie over each other, the later one wins.
 

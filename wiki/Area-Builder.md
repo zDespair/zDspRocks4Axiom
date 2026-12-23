@@ -74,7 +74,10 @@ It needs at least 36 blocks in both directions. About 100 x 100 looks right, and
 
 Rooms and corridors under the area. Every room can be reached, and a spiral stair leads up to a small stone roof on the surface.
 
-- **See Inside**: the preview shows the dungeon above the ground and without ceilings. It is still placed underground, with ceilings.
+![A dungeon on the ground and one in the air](images/features/dungeon-places.png)
+
+- **Place**: **Under The Ground**, **On The Ground** (a building with battlements, barred windows and a gate) or **In The Air** (the same on floating rock, with a stair tower down to the ground). **Height** sets how high it floats.
+- **See Inside**: the preview is drawn without ceilings, and a dungeon under the ground is shown above it. It is always placed whole and at its real height.
 - **Depth**: earth between the lowest ground of the area and the first ceiling. **Levels**: up to 5 floors on top of each other.
 - **Rooms**, **Room Size** and **Extra Ways**: how full and how branched it is.
 - **Cave Rooms**: how many rooms are rough caves.
