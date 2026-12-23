@@ -76,7 +76,10 @@ Ficam na mesma lista, **Add An Area**.
 
 - **Town** (cidade): clique o contorno e escolha um estilo ou uma cidade europeia. **Level The Ground Under Towns** aplaina um pouco os morros ali. As outras opções estão no Construtor de Áreas.
 - **River** (rio): clique ao longo do caminho, dois pontos ou mais. Ele corre da ponta mais alta para a mais baixa e faz curvas entre os seus pontos. **Bridges By Themselves** coloca pontes onde ele corre reto, mais ou menos uma a cada 130 blocos.
+- **Rivers By Themselves** e **Lakes By Themselves** (acima da lista de regiões): rios que acham o próprio caminho pelo terreno pronto, dos morros até as partes baixas e o contorno, com pontes se você quiser. Eles não aparecem no plano.
 - **Bridge** (ponte): clique as duas pontas. Ela fica alinhada à grade. Seis estilos.
+
+![Dois terrenos com rios que acharam o próprio caminho](images/features/land-rivers.png)
 
 ## Efeitos da ferramenta Terrain
 

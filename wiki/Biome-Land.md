@@ -76,7 +76,10 @@ They are in the same list, **Add An Area**.
 
 - **Town**: click its outline and choose a style or a European city. **Level The Ground Under Towns** flattens the hills there a little. More options are in the Area Builder.
 - **River**: click along its way, two points or more. It runs from the higher end to the lower one and winds between your points. **Bridges By Themselves** puts a bridge where it runs straight, about one for every 130 blocks.
+- **Rivers By Themselves** and **Lakes By Themselves** (above the list of regions): rivers that find their own way over the finished land, from the hills to the lowest places and the outline, with bridges if you like. They do not show in the plan.
 - **Bridge**: click both ends. It lies along the grid. Six styles.
+
+![Two lands with rivers that found their own way](images/features/land-rivers.png)
 
 ## Effects from the Terrain tool
 

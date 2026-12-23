@@ -21,7 +21,28 @@ Apartment towers, twin towers, hospital and hotel have a real inside: a stairwel
 
 **Lamp Posts & Power Lines**: the Form option picks one of 16 kinds (street lamps, lanterns, string lights, power poles, high voltage towers). **Posts** puts them in a row, **Spacing** sets the gap, and power poles get **Cables** between them. Single arms reach north, over the road.
 
-**Types:** [Detailed Houses](#detailed-houses) · [Timber Houses](#timber-houses) · [Village Houses](#village-houses) · [Modern Houses](#modern-houses) · [European House](#european-house) · [Japanese Houses](#japanese-houses) · [Swiss Chalets](#swiss-chalets) · [Mediterranean Houses](#mediterranean-houses) · [Pueblo Houses](#pueblo-houses) · [Viking Longhouses](#viking-longhouses) · [Log Cabins](#log-cabins) · [Fairy House](#fairy-house) · [Mushroom House](#mushroom-house) · [Haunted House](#haunted-house) · [Pirate House](#pirate-house) · [Ship House](#ship-house) · [Magic Shrine](#magic-shrine) · [City Buildings](#city-buildings) · [Public Buildings](#public-buildings) · [Steampunk Buildings](#steampunk-buildings) · [Airship Platform](#airship-platform) · [Apartments & Towers](#apartments--towers) · [Town Houses (Row)](#town-houses-row) · [Corner Buildings](#corner-buildings) · [Favela](#favela) · [Tower](#tower) · [Grand Tower](#grand-tower) · [Lighthouse](#lighthouse) · [Palace](#palace) · [Church](#church) · [Cathedral](#cathedral) · [Arabic Palace](#arabic-palace) · [Egyptian Temple](#egyptian-temple) · [Mayan Pyramid](#mayan-pyramid) · [Chinese Temple](#chinese-temple) · [Lamp Posts & Power Lines](#lamp-posts--power-lines)
+**Types:** [Storybook Houses](#storybook-houses) · [Grand Town Houses](#grand-town-houses) · [Detailed Houses](#detailed-houses) · [Timber Houses](#timber-houses) · [Village Houses](#village-houses) · [Modern Houses](#modern-houses) · [European House](#european-house) · [Japanese Houses](#japanese-houses) · [Swiss Chalets](#swiss-chalets) · [Mediterranean Houses](#mediterranean-houses) · [Pueblo Houses](#pueblo-houses) · [Viking Longhouses](#viking-longhouses) · [Log Cabins](#log-cabins) · [Fairy House](#fairy-house) · [Mushroom House](#mushroom-house) · [Haunted House](#haunted-house) · [Pirate House](#pirate-house) · [Ship House](#ship-house) · [Magic Shrine](#magic-shrine) · [City Buildings](#city-buildings) · [Public Buildings](#public-buildings) · [Steampunk Buildings](#steampunk-buildings) · [Airship Platform](#airship-platform) · [Apartments & Towers](#apartments--towers) · [Town Houses (Row)](#town-houses-row) · [Corner Buildings](#corner-buildings) · [Favela](#favela) · [Tower](#tower) · [Grand Tower](#grand-tower) · [Lighthouse](#lighthouse) · [Palace](#palace) · [Church](#church) · [Cathedral](#cathedral) · [Arabic Palace](#arabic-palace) · [Egyptian Temple](#egyptian-temple) · [Mayan Pyramid](#mayan-pyramid) · [Chinese Temple](#chinese-temple) · [Lamp Posts & Power Lines](#lamp-posts--power-lines)
+
+## Storybook Houses
+
+![The 18 storybook houses](images/features/storybook.png)
+
+Several bodies set into each other, each under a curved roof of its own. Upper floors reach out on brackets, and the timbers stand one block before the plaster.
+
+- **Bodies**: seven plans, size, floors, foundation or stilts, and a round, square or lookout tower.
+- **Roof**: gable, hip, upturned eaves or flat; steepness, curve, dormers, curled ridge ends and crest. The block list runs from the eaves to the ridge, and **Colour Patches** tears its borders.
+- **Walls & Windows**: timber frame, braces, stone ground floor, shutters, flower boxes, small roofs over the windows, a round gable window.
+- **Entrance & Surroundings**: gabled porch, veranda, wrap-around veranda or awning; plants and barrels.
+
+## Grand Town Houses
+
+![The 10 grand town houses](images/features/grand.png)
+
+Tall European houses: striped pilasters, windows in panels, cornices on brackets, mansard roofs with dormers, turrets with copper domes, ornate gables and a clock tower.
+
+- **Size** goes by bays: windows side by side on the front and on the sides.
+- **Decorated Sides** is for houses on a corner or standing alone. Off, they fit wall to wall.
+- **Corner**: cut with balconies, or one or two round turrets. **Top**: mansard, mansard with ornate gables, stepped gable or balustrade.
 
 ## Detailed Houses
 

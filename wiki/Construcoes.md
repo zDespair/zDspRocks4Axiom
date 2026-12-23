@@ -21,7 +21,28 @@ Os prédios, o hospital e o hotel têm interior de verdade: escada até o terra�
 
 **Lamp Posts & Power Lines**: a opção Form escolhe um de 16 tipos (postes de rua, lanternas, varal de luzes, postes de energia, torres de alta tensão). **Posts** coloca vários em fila, **Spacing** é a distância entre eles, e os postes de energia ganham fios com **Cables**. O braço simples aponta para o norte, sobre a rua.
 
-**Tipos:** [Detailed Houses](#detailed-houses) · [Timber Houses](#timber-houses) · [Village Houses](#village-houses) · [Modern Houses](#modern-houses) · [European House](#european-house) · [Japanese Houses](#japanese-houses) · [Swiss Chalets](#swiss-chalets) · [Mediterranean Houses](#mediterranean-houses) · [Pueblo Houses](#pueblo-houses) · [Viking Longhouses](#viking-longhouses) · [Log Cabins](#log-cabins) · [Fairy House](#fairy-house) · [Mushroom House](#mushroom-house) · [Haunted House](#haunted-house) · [Pirate House](#pirate-house) · [Ship House](#ship-house) · [Magic Shrine](#magic-shrine) · [City Buildings](#city-buildings) · [Public Buildings](#public-buildings) · [Steampunk Buildings](#steampunk-buildings) · [Airship Platform](#airship-platform) · [Apartments & Towers](#apartments--towers) · [Town Houses (Row)](#town-houses-row) · [Corner Buildings](#corner-buildings) · [Favela](#favela) · [Tower](#tower) · [Grand Tower](#grand-tower) · [Lighthouse](#lighthouse) · [Palace](#palace) · [Church](#church) · [Cathedral](#cathedral) · [Arabic Palace](#arabic-palace) · [Egyptian Temple](#egyptian-temple) · [Mayan Pyramid](#mayan-pyramid) · [Chinese Temple](#chinese-temple) · [Lamp Posts & Power Lines](#lamp-posts--power-lines)
+**Tipos:** [Storybook Houses](#storybook-houses) · [Grand Town Houses](#grand-town-houses) · [Detailed Houses](#detailed-houses) · [Timber Houses](#timber-houses) · [Village Houses](#village-houses) · [Modern Houses](#modern-houses) · [European House](#european-house) · [Japanese Houses](#japanese-houses) · [Swiss Chalets](#swiss-chalets) · [Mediterranean Houses](#mediterranean-houses) · [Pueblo Houses](#pueblo-houses) · [Viking Longhouses](#viking-longhouses) · [Log Cabins](#log-cabins) · [Fairy House](#fairy-house) · [Mushroom House](#mushroom-house) · [Haunted House](#haunted-house) · [Pirate House](#pirate-house) · [Ship House](#ship-house) · [Magic Shrine](#magic-shrine) · [City Buildings](#city-buildings) · [Public Buildings](#public-buildings) · [Steampunk Buildings](#steampunk-buildings) · [Airship Platform](#airship-platform) · [Apartments & Towers](#apartments--towers) · [Town Houses (Row)](#town-houses-row) · [Corner Buildings](#corner-buildings) · [Favela](#favela) · [Tower](#tower) · [Grand Tower](#grand-tower) · [Lighthouse](#lighthouse) · [Palace](#palace) · [Church](#church) · [Cathedral](#cathedral) · [Arabic Palace](#arabic-palace) · [Egyptian Temple](#egyptian-temple) · [Mayan Pyramid](#mayan-pyramid) · [Chinese Temple](#chinese-temple) · [Lamp Posts & Power Lines](#lamp-posts--power-lines)
+
+## Storybook Houses
+
+![As 18 casas de conto](images/features/storybook.png)
+
+Vários corpos encaixados, cada um com um telhado curvo próprio. Os andares de cima avançam sobre mãos-francesas, e as vigas ficam um bloco à frente do reboco.
+
+- **Bodies**: sete plantas, tamanho, andares, base de pedra ou estacas, e torre redonda, quadrada ou mirante.
+- **Roof**: duas águas, quatro águas, beiral virado para cima ou plano; inclinação, curva, lucarnas, pontas enroladas e crista. A lista de blocos vai do beiral até a cumeeira, e **Colour Patches** deixa as bordas entre as cores irregulares.
+- **Walls & Windows**: enxaimel, escoras, térreo de pedra, venezianas, floreiras, telhadinho nas janelas e janela redonda na empena.
+- **Entrance & Surroundings**: alpendre, varanda, varanda em volta da casa ou toldo; plantas e barris.
+
+## Grand Town Houses
+
+![Os 10 casarões](images/features/grand.png)
+
+Casas europeias altas: pilastras em faixas, janelas em painéis, cornijas com suportes, mansarda com lucarnas, torreões com cúpula de cobre, empenas trabalhadas e torre do relógio.
+
+- **Size** é contado em vãos: janelas lado a lado na frente e nas laterais.
+- **Decorated Sides** serve para casa de esquina ou isolada. Desligado, elas se encaixam parede com parede.
+- **Corner**: cortada com sacadas, ou um ou dois torreões. **Top**: mansarda, mansarda com empenas, empena em degraus ou balaustrada.
 
 ## Detailed Houses
 
