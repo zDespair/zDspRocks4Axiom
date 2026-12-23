@@ -6,7 +6,7 @@ Pick the **Type** first (the titles below), then the preset: the numbers are the
 
 Useful options: **Build Variation** (sizes change a little with every click), **Wall Paint → Smooth Gradient** (colour falls slowly from the top of each wall), **Windows on the Front Only**, **Staggered Fronts**, **Hillside**, **Passages** (walk under a house) and **Raised Ground Floor** (plinth with front steps).
 
-**European rows and corners**: **Hillside** goes from -4 to 4 and climbs to one side or the other; corner buildings have one slider for each street. Each style has its own front: shutters and small balconies in Naples, brick with a gable on the canals, one bay window that runs up the house in the Victorian street, long balconies on the second and top floors in Paris, a white ground floor with porches in London. A corner sign is only written when the whole word fits; the corner house grows a little for it.
+**European rows and corners**: **Hillside** goes from -4 to 4 and climbs to one side or the other; corner buildings have one slider for each street. Each style has its own front: shutters and small balconies in Naples, brick with a gable on the canals, one bay window that runs up the house in the Victorian street, long balconies on the second and top floors in Paris, a stone ground floor with porches in London. **Trim Color** decides the stairs and slabs: the tone of each house's own wall, or one list for all houses. A corner sign is only written when the whole word fits; the corner house grows a little for it.
 
 ![Row houses](images/features/row-houses.png)
 

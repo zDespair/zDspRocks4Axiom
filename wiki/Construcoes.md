@@ -6,7 +6,7 @@ Escolha primeiro o **Type** (os títulos abaixo) e depois o preset: os números 
 
 Opções úteis: **Build Variation** (o tamanho muda um pouco a cada clique), **Wall Paint → Smooth Gradient** (a cor escurece aos poucos do topo da parede para baixo), **Windows on the Front Only** (janelas só na frente), **Staggered Fronts** (fachadas desalinhadas), **Hillside** (ladeira), **Passages** (passagem por baixo da casa) e **Raised Ground Floor** (térreo elevado com degraus).
 
-**Fileiras e esquinas europeias**: **Hillside** vai de -4 a 4 e sobe para um lado ou para o outro; nas esquinas há um controle para cada rua. Cada estilo tem a sua própria fachada: venezianas e sacadas pequenas em Nápoles, tijolo com frontão nos canais, uma bay window que sobe pela casa na rua vitoriana, sacadas longas no segundo e no último andar em Paris, térreo branco com pórticos em Londres. O letreiro da esquina só é escrito quando a palavra inteira cabe; a casa da esquina cresce um pouco para isso.
+**Fileiras e esquinas europeias**: **Hillside** vai de -4 a 4 e sobe para um lado ou para o outro; nas esquinas há um controle para cada rua. Cada estilo tem a sua própria fachada: venezianas e sacadas pequenas em Nápoles, tijolo com frontão nos canais, uma bay window que sobe pela casa na rua vitoriana, sacadas longas no segundo e no último andar em Paris, térreo de pedra com pórticos em Londres. **Trim Color** decide as escadas e lajes: o tom da parede de cada casa, ou uma lista única para todas. O letreiro da esquina só é escrito quando a palavra inteira cabe; a casa da esquina cresce um pouco para isso.
 
 ![Casas em fileira](images/features/row-houses.png)
 
