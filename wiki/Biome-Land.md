@@ -33,4 +33,15 @@ Plains, Forest Hills, Pine Highlands, Birch Hills, Dark Forest, Jungle Hills, Au
 - **Erosion**: rain cuts valleys into the slopes.
 - **Biomes By Themselves**: splits the first region into up to 12 places of a theme. Regions you draw stay as they are.
 
-The land can be up to 384 blocks long. A very high and big one is refused with a message.
+## Big lands
+
+![A land of 1024 x 1024 blocks](images/features/land-big.png)
+
+A land can be up to 1024 x 1024 blocks.
+
+- **Reading**: only loaded chunks can be read. The window says how much is done; fly over the rest. What was read stays when you move points. After you change the world under it, press **Read The Land Again**.
+- **Placing**: Enter places the loaded part. Fly to the rest and press Enter again until the window says that everything is placed. Every part is an undo step of its own. Change no options in between.
+- **Preview**: over about 550 x 550 blocks the trees are left out of it, but they are placed. You can change this under Seed.
+- **Relief Width** makes hills and mountains wider. Use it together with **Height**.
+- The highest mountains are pressed down softly under the top of the world.
+- A land of this size takes about 10 seconds to make and up to 1 GB of memory. Give the game 6 GB or more.

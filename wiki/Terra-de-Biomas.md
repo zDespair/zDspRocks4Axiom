@@ -33,4 +33,15 @@ Planície, colinas de floresta, terras altas de pinheiro, colinas de bétula, fl
 - **Erosion**: a chuva abre vales nas encostas.
 - **Biomes By Themselves**: divide a primeira região em até 12 lugares de um tema. As regiões desenhadas ficam como estão.
 
-O terreno pode ter até 384 blocos de comprimento. Um muito alto e grande é recusado com um aviso.
+## Terrenos grandes
+
+![Um terreno de 1024 x 1024 blocos](images/features/land-big.png)
+
+Um terreno pode ter até 1024 x 1024 blocos.
+
+- **Leitura**: só dá para ler chunks carregados. A janela mostra quanto já foi; voe sobre o resto. O que foi lido fica guardado quando você move pontos. Se mudar o mundo embaixo dele, aperte **Read The Land Again**.
+- **Colocar**: Enter coloca a parte carregada. Voe até o resto e aperte Enter de novo, até a janela dizer que tudo foi colocado. Cada parte é um passo de desfazer. Não mude opções no meio.
+- **Prévia**: acima de uns 550 x 550 blocos, as árvores ficam fora dela, mas são colocadas. Dá para mudar isso em Seed.
+- **Relief Width** deixa morros e montanhas mais largos. Use junto com **Height**.
+- As montanhas mais altas são achatadas de leve perto do topo do mundo.
+- Um terreno desse tamanho leva uns 10 segundos para gerar e usa até 1 GB de memória. Dê 6 GB ou mais ao jogo.
