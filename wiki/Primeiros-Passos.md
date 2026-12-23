@@ -7,6 +7,7 @@ Todas as ferramentas funcionam do mesmo jeito. Aprendeu uma, sabe usar as outras
 | Rock Formation | Rochas, penhascos, montanhas, arcos, ilhas flutuantes | [Galeria](Galeria-de-Presets) |
 | Terrain | Paisagens inteiras, arenas, terreno com glitch | [Terrenos](Terrenos) |
 | River & Path | Rios, estradas, ruas, trilhos, linhas de energia e muros entre os pontos que você clica | [Rios e Caminhos](Rios-e-Caminhos) |
+| Forest & Village | Uma floresta, vila ou cidade inteira na área que você clica | [Floresta e Vila](Floresta-e-Vila) |
 | Trees | Árvores, arbustos, cogumelos | [Árvores](Arvores) |
 | Buildings: Structures | Casas, torres, templos, cidade, steampunk, postes | [Estruturas](Construcoes) |
 | Buildings: Utilities | Navios, dirigíveis, naves, carros, pontes, placas, labirintos | [Utilitários](Utilitarios) |
@@ -21,7 +22,7 @@ Todas as ferramentas funcionam do mesmo jeito. Aprendeu uma, sabe usar as outras
 4. Mova com o gizmo ou as setas e gire com **R** (Shift + R volta). Clique de novo para outra versão. Mexa em qualquer opção e o preview acompanha.
 5. **Enter** coloca e **Delete** cancela. **Ctrl+Z** desfaz.
 
-A exceção é River & Path: cada clique adiciona um ponto, e Enter constrói a linha toda.
+As exceções são River & Path e Forest & Village: cada clique adiciona um ponto ou canto, e Enter constrói tudo.
 
 ## Útil em todas as ferramentas
 

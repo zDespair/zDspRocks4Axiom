@@ -7,6 +7,7 @@ All tools work the same way. Learn one and you know the others.
 | Rock Formation | Rocks, cliffs, mountains, arches, floating islands | [Presets](Presets) |
 | Terrain | Whole landscapes, arenas, glitched land | [Terrain](Terrain) |
 | River & Path | Rivers, roads, streets, railways, power lines and walls between points you click | [River & Path](River-and-Path) |
+| Forest & Village | A whole forest, village or city in the area you click | [Forest & Village](Forest-and-Village) |
 | Trees | Trees, bushes, mushrooms | [Trees](Trees) |
 | Buildings: Structures | Houses, towers, temples, city, steampunk, lamp posts | [Structures](Buildings) |
 | Buildings: Utilities | Ships, airships, spaceships, cars, bridges, signs, mazes | [Utilities](Building-Utilities) |
@@ -21,7 +22,7 @@ All tools work the same way. Learn one and you know the others.
 4. Move it with the gizmo or the arrow keys, turn it with **R** (Shift + R goes back). Right-click again for another version. Change any slider and the preview follows.
 5. Press **Enter** to place it, or **Delete** to cancel. **Ctrl+Z** undoes it.
 
-River & Path is the exception: each click adds a point, and Enter builds the whole line.
+River & Path and Forest & Village are the exceptions: each click adds a point or a corner, and Enter builds it all.
 
 ## Useful in every tool
 

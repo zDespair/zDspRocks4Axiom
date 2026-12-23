@@ -37,6 +37,14 @@ As teclas só funcionam com o preview na tela e sem nenhum campo de texto ativo.
 | Enter | Constrói a linha toda. |
 | Delete | Remove o último ponto. |
 
+## Forest & Village
+
+| Tecla / ação | O que faz |
+|---|---|
+| Botão direito | Adiciona um canto. Dois cantos fazem um retângulo. |
+| Enter | Coloca a área toda. |
+| Delete | Remove o último canto. |
+
 ## Trees: modo Brush
 
 Coloque **Mode** em Brush para plantar várias árvores a cada clique.

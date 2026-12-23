@@ -37,6 +37,14 @@ The keys only work while the preview exists and you're not typing in a text fiel
 | Enter | Build the whole line. |
 | Delete | Remove the last point. |
 
+## Forest & Village
+
+| Key / action | What it does |
+|---|---|
+| Right-click | Add a corner. Two corners make a rectangle. |
+| Enter | Place the whole area. |
+| Delete | Remove the last corner. |
+
 ## Trees: Brush mode
 
 Set **Mode** to Brush to plant several trees with each click.

@@ -24,6 +24,7 @@
 **Other tools**
 - [Terrain Presets](Terrain)
 - [River & Path](River-and-Path)
+- [Forest & Village](Forest-and-Village)
 - [Trees & Bushes](Trees)
 - [Buildings: Structures](Buildings)
 - [Buildings: Utilities](Building-Utilities)
@@ -31,6 +32,7 @@
 **Outras ferramentas**
 - [Presets de Terreno](Terrenos)
 - [Rios e Caminhos](Rios-e-Caminhos)
+- [Floresta e Vila](Floresta-e-Vila)
 - [Árvores e Cogumelos](Arvores)
 - [Construções: Estruturas](Construcoes)
 - [Construções: Utilitários](Utilitarios)
