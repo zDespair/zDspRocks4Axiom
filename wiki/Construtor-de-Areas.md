@@ -64,6 +64,28 @@ Se couberem poucas casas, clique uma área maior ou diminua o **Block Size**. Um
 - **Furnished Houses**: todo cômodo fechado ganha móveis que combinam, sala e cozinha embaixo, quartos em cima. Andares sem escada são ligados por uma escada de mão.
 - As duas opções também existem em **Street With Houses** e **City Blocks**.
 
+### Cidade europeia em quarteirões fechados (European Town: Closed Blocks)
+
+![Cidade europeia de quarteirões fechados em volta de uma praça](images/features/closed-town.png)
+
+É um estilo próprio na lista **Style**, logo abaixo da **European Town** normal. As casas ficam coladas em volta de cada quarteirão, com uma casa de esquina em toda esquina e jardins no meio. A praça ocupa um quarteirão inteiro, com fonte e árvores, para que todos os outros fiquem fechados; ela precisa de uma área com quatro quarteirões ou mais. As opções são as de **City Blocks**. Com **Closed** em 1, as casas acompanham até chão inclinado, e as árvores no caminho são cortadas.
+
+## Rios e lagos (Rivers & Lakes)
+
+![Rios e lagos em quatro tipos de terreno](images/features/rivers.png)
+
+Clique a área e a água acha o próprio caminho: o mod calcula por onde a chuva desce a partir de cada coluna. Onde mais água se junta nasce um rio, as baixadas enchem até o ponto mais baixo da borda, e todo rio termina em água que já existe ou no contorno.
+
+- **Water**: Rivers And Lakes, One Big River, Mountain Streams, Lakes Only ou Pond Land. Ajusta os números abaixo.
+- **Rivers** e **Side Streams**: quantos rios, e quantos afluentes entram neles. **Width** e **Depth** valem para o fim do maior rio.
+- **Winding**: curvas no terreno plano. Em encosta, quem decide é o relevo.
+- **Fill Hollows**: baixadas naturais viram lago. **More Lakes** cava lagos novos em lugares planos por onde passa muita água.
+- **Bank Width**, **Shore**, **Plants** e **Stones**: como o chão desce até a água, e o que fica e cresce ali.
+- **Old Trees**: as árvores dentro da água e nos barrancos cortados saem inteiras. Com **Leave Them As They Are** podem sobrar troncos pendurados.
+- A água nunca sobe, e em lugar íngreme ela cai em cachoeira. Construções de tábua, tijolo e parecidos ficam intactas: o rio passa em volta.
+
+![Um rio no meio da floresta](images/features/river-forest.png)
+
 ## Quarteirões (City Blocks, European Rows)
 
 ![Quarteirões fechados de casas europeias](images/features/city-blocks.png)

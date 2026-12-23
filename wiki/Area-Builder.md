@@ -64,6 +64,28 @@ If only a few houses fit, click a bigger area or lower **Block Size**. A village
 - **Furnished Houses**: every closed room gets furniture that fits it, living room and kitchen below, bedrooms above. Floors without stairs are joined with a ladder.
 - Both are also in **Street With Houses** and **City Blocks**.
 
+### European Town: Closed Blocks
+
+![A European town of closed blocks round a square](images/features/closed-town.png)
+
+A style of its own in the **Style** list, below the normal **European Town**. Row houses stand wall to wall round every block, with a corner house on every corner and gardens inside. The square is a whole block with a fountain and trees, so all the others stay closed; it needs an area with four blocks or more. The options are those of **City Blocks**. With **Closed** at 1 the houses follow even steep ground, and trees in the way are cut.
+
+## Rivers & Lakes
+
+![Rivers and lakes on four kinds of ground](images/features/rivers.png)
+
+Click the area and the water finds its own way: it is calculated where rain runs down from every column. The places where most of it comes together become rivers, hollows fill up to the lowest point of their rim, and every river ends in water that is already there or at the outline.
+
+- **Water**: Rivers And Lakes, One Big River, Mountain Streams, Lakes Only or Pond Land. It sets the numbers below.
+- **Rivers** and **Side Streams**: how many, and how many smaller ones run into them. **Width** and **Depth** are those at the end of the biggest river.
+- **Winding**: bends on level land. On slopes the ground decides.
+- **Fill Hollows**: natural hollows become lakes. **More Lakes** digs new ones into level places where a lot of water comes past.
+- **Bank Width**, **Shore**, **Plants** and **Stones**: how the ground comes down to the water, and what lies and grows there.
+- **Old Trees**: trees in the water and on the cut banks go as whole trees. With **Leave Them As They Are** trunks can be left hanging.
+- The water never runs uphill, and on steep places it falls. Buildings made of planks, bricks and the like are left alone: the river goes round them.
+
+![A river through a wood](images/features/river-forest.png)
+
 ## City Blocks (European Rows)
 
 ![Closed blocks of European row houses](images/features/city-blocks.png)
