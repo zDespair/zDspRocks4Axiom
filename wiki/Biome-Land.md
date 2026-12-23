@@ -37,6 +37,18 @@ Plains, Forest Hills, Pine Highlands, Birch Hills, Dark Forest, Jungle Hills, Au
 - **Erosion**: rain cuts valleys into the slopes.
 - **Biomes By Themselves**: splits the first region into up to 12 places of a theme. Regions you draw stay as they are.
 
+## Plateaus, depressions, plains and landmarks where you want them
+
+![A plateau, a depression and a plain; an arch on one point, pillars and spires inside outlines](images/features/land-areas.png)
+
+Choose one under **Add An Area** and right-click its outline inside the land: two points make a rectangle, three or more any irregular shape. An area may lie over several biomes; up to 24 fit into one land.
+
+- **Plateau** and **Depression**: **Height** or **Depth** in blocks, **Slope Width** (1 = a cliff) and **Flatness**.
+- **Plain**: levels the land to its average height.
+- **Landmarks**: slab, arch, horn, rock tower, pillar, boulders, spires, slanted rocks, crystals or a mix. One point puts one landmark right there; an outline spreads **How Many** inside it.
+
+A deep depression beside water of the old land fills with that water. For a lake use the Lake biome.
+
 ## Effects from the Terrain tool
 
 ![Landmarks, glitch and missing chunks, decay, a canyon with strata, plateaus with pillars, rocks and snow](images/features/land-effects.png)

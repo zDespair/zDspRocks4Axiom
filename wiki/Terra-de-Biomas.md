@@ -37,6 +37,18 @@ Planície, colinas de floresta, terras altas de pinheiro, colinas de bétula, fl
 - **Erosion**: a chuva abre vales nas encostas.
 - **Biomes By Themselves**: divide a primeira região em até 12 lugares de um tema. As regiões desenhadas ficam como estão.
 
+## Planaltos, depressões, planícies e marcos onde você quiser
+
+![Um planalto, uma depressão e uma planície; um arco em um ponto, pilares e agulhas dentro de contornos](images/features/land-areas.png)
+
+Escolha em **Add An Area** e clique o contorno com o botão direito, dentro do terreno: dois pontos fazem um retângulo, três ou mais qualquer forma irregular. Uma área pode passar por cima de vários biomas; cabem até 24.
+
+- **Plateau** (planalto) e **Depression** (depressão): **Height** ou **Depth** em blocos, **Slope Width** (1 = paredão) e **Flatness** (o quanto é plano).
+- **Plain** (planície): nivela o terreno na altura média dele.
+- **Landmarks** (marcos): laje, arco, chifre, torre, pilar, pedras, agulhas, rochas inclinadas, cristais ou mistura. Um ponto coloca um marco ali; um contorno espalha **How Many** lá dentro.
+
+Uma depressão funda ao lado de água do terreno antigo enche com essa água. Para um lago, use o bioma Lake.
+
 ## Efeitos da ferramenta Terrain
 
 ![Marcos, glitch e chunks faltando, decay, cânion com estratos, platôs com pilares, pedras e neve](images/features/land-effects.png)
