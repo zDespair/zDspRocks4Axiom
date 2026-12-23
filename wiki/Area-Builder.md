@@ -153,6 +153,19 @@ The first three use block states of the debug stick, such as doors as chair back
 - Doors and openings one block wide count as the end of the room. A room can have up to 900 floor blocks and needs a ceiling.
 - Nothing that is already in the room is replaced.
 
+### One piece of furniture
+
+![All 44 pieces](images/features/furniture.png)
+
+Set **Place** to a piece instead of Whole Room, and right-click the floor where it goes. This also works outside a closed room.
+
+- **Back To**: the back goes to the nearest wall, or to the side you choose. The piece slides to a wall up to 3 blocks away.
+- For a chandelier, click the floor under it. It needs a ceiling.
+- Drag the arrows to move the piece before placing it.
+- The Double Bed and Canopy Bed are made of blocks, so you can not sleep in them.
+
+**Christmas Tree** adds a decorated tree with presents to a whole room, where there is space for it.
+
 ## Change Palette
 
 ![One house in its own blocks and in three palettes](images/features/repaint.png)

@@ -153,6 +153,19 @@ Os três primeiros usam estados de bloco do debug stick, como portas de encosto 
 - Portas e passagens de um bloco de largura contam como o fim do cômodo. Ele pode ter até 900 blocos de chão e precisa de teto.
 - Nada que já está no cômodo é trocado.
 
+### Um móvel só
+
+![As 44 peças](images/features/furniture.png)
+
+Em **Place**, escolha uma peça em vez de Whole Room e clique com o botão direito no chão onde ela vai. Isso também funciona fora de um cômodo fechado.
+
+- **Back To**: as costas ficam para a parede mais perto ou para o lado que você escolher. A peça encosta em uma parede a até 3 blocos.
+- Para um lustre, clique no chão embaixo dele. Ele precisa de teto.
+- Arraste as setas para mover a peça antes de colocar.
+- Double Bed e Canopy Bed são feitas de blocos, então não dá para dormir nelas.
+
+**Christmas Tree** coloca uma árvore decorada com presentes no cômodo, onde houver espaço.
+
 ## Trocar a paleta (Change Palette)
 
 ![Uma casa nos blocos dela e em três paletas](images/features/repaint.png)
