@@ -55,6 +55,14 @@ The area is cut into blocks by streets. Big buildings go near the middle, and ho
 
 If only a few houses fit, click a bigger area or lower **Block Size**. A village needs about 100 x 100 blocks to look right, and a city about 150 x 150.
 
+### Street plans, poles and flags
+
+![Rings round a square, winding lanes, one main street, and canals](images/features/street-plans.png)
+
+- **Street Plan**: Blocks (Grid), Rings Round The Square, Winding Lanes, One Main Street or Along The Hillside. **As The Place** picks the one that suits the style: medieval and old European towns grow in rings, mountain and seaside towns follow the slope, Viking and pirate places stand on one street, cities have a grid.
+- **Poles**: Electric Poles With Lines, or Poles With Flags in two colours of your choice. **As The Place** puts lines into the city, the suburb and the log cabin camp, and flags into old towns.
+- **City** (European Town only): Naples, Amsterdam, Bruges, Victorian England, Paris or London. It sets the houses, the streets and, in Amsterdam and Bruges, the canals.
+
 ### Old trees and furnished houses
 
 ![A village built into a wood](images/features/village-trees.png)
@@ -83,6 +91,7 @@ Click the area and the water finds its own way: it is calculated where rain runs
 - Wide rivers get islands. Steps in the water are ragged rapids with stones.
 - **Fill Hollows**: natural hollows become lakes. **More Lakes** digs new ones into level places where a lot of water comes past.
 - **Bank Width**, **Shore**, **Plants**, **Trees On The Banks** and **Stones**: how the ground comes down to the water, and what lies and grows there.
+- **Bridges**: they find their places by themselves, where the big river runs straight.
 - **Old Trees**: trees in the water and on the cut banks go as whole trees. With **Leave Them As They Are** trunks can be left hanging.
 - The water never runs uphill, and on steep places it falls. Buildings made of planks, bricks and the like are left alone: the river goes round them.
 

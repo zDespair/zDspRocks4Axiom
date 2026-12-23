@@ -55,6 +55,14 @@ As ruas cortam a área em quarteirões. Os prédios grandes ficam perto do centr
 
 Se couberem poucas casas, clique uma área maior ou diminua o **Block Size**. Uma vila fica boa a partir de uns 100 x 100 blocos, e uma cidade a partir de uns 150 x 150.
 
+### Traçado das ruas, postes e bandeiras
+
+![Anéis em volta da praça, ruelas, uma rua principal e canais](images/features/street-plans.png)
+
+- **Street Plan**: Blocks (Grid) em grade, Rings Round The Square em anéis, Winding Lanes com ruelas, One Main Street com uma rua só ou Along The Hillside pela encosta. **As The Place** escolhe o que combina: cidades medievais e europeias antigas crescem em anéis, as de montanha e de praia seguem a encosta, as vikings e piratas ficam em uma rua, e cidades grandes usam grade.
+- **Poles**: Electric Poles With Lines (postes com fios) ou Poles With Flags (bandeiras), em duas cores à sua escolha. **As The Place** põe fios na cidade, no subúrbio e no acampamento de cabanas, e bandeiras nas cidades antigas.
+- **City** (só em European Town): Naples, Amsterdam, Bruges, Victorian England, Paris ou London. Ajusta as casas, as ruas e, em Amsterdam e Bruges, os canais.
+
 ### Árvores que já existem e casas mobiliadas
 
 ![Uma vila construída dentro de um bosque](images/features/village-trees.png)
@@ -83,6 +91,7 @@ Clique a área e a água acha o próprio caminho: o mod calcula por onde a chuva
 - Rios largos ganham ilhas. Os degraus da água são corredeiras irregulares com pedras.
 - **Fill Hollows**: baixadas naturais viram lago. **More Lakes** cava lagos novos em lugares planos por onde passa muita água.
 - **Bank Width**, **Shore**, **Plants**, **Trees On The Banks** e **Stones**: como o chão desce até a água, e o que fica e cresce ali.
+- **Bridges**: as pontes acham o próprio lugar, onde o rio maior corre reto.
 - **Old Trees**: as árvores dentro da água e nos barrancos cortados saem inteiras. Com **Leave Them As They Are** podem sobrar troncos pendurados.
 - A água nunca sobe, e em lugar íngreme ela cai em cachoeira. Construções de tábua, tijolo e parecidos ficam intactas: o rio passa em volta.
 

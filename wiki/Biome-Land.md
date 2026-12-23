@@ -35,6 +35,16 @@ Plains, Forest Hills, Pine Highlands, Birch Hills, Dark Forest, Jungle Hills, Au
 - **Height** for the whole land, **Height Of This Region** for one region.
 - **Erosion**: rain cuts valleys into the slopes.
 
+## Plan first
+
+![The plan with its names, and the land made from it](images/features/land-plan.png)
+
+**Plan Only (Names, No Land)** makes nothing. Every biome, plateau, depression, landmark, town, river, bridge and height point shows as a coloured outline with its name in the middle, turned to where you look. It is quick on very big lands too.
+
+- **Name On The Plan** gives a region a name of your own.
+- **Place The Plan As Blocks** puts outlines and names into the world; your outlines stay in the tool.
+- Turn **Plan Only** off and the same outlines become the real land.
+
 ## Plateaus, depressions, plains and landmarks where you want them
 
 ![A plateau, a depression and a plain; an arch on one point, pillars and spires inside outlines](images/features/land-areas.png)
@@ -42,10 +52,31 @@ Plains, Forest Hills, Pine Highlands, Birch Hills, Dark Forest, Jungle Hills, Au
 Choose one under **Add An Area** and right-click its outline inside the land: two points make a rectangle, three or more any irregular shape. An area may lie over several biomes; up to 24 fit into one land.
 
 - **Plateau** and **Depression**: **Height** or **Depth** in blocks, **Slope Width** (1 = a cliff) and **Flatness**.
+- **Sub-Plateaus Around** and **Sub-Depressions Around**: tables round the main one, each at another height, stepping down to the land (or up to it). The number is how many blocks they reach out. **Levels Inside** does the same inside the outline.
+- **Worn Edge**: gullies and ledges in the edge, crags of the Rock Formation tool in the slope and fallen blocks at its foot.
 - **Plain**: levels the land to its average height.
-- **Landmarks**: slab, arch, horn, rock tower, pillar, boulders, spires, slanted rocks, crystals or a mix. One point puts one landmark right there; an outline spreads **How Many** inside it.
+- **Landmarks**: 15 great ones, shown below, and the smaller pieces of the Terrain tool. One point puts one landmark right there; an outline spreads **How Many** inside it.
+
+![A plateau with sub-plateaus and a depression with sub-depressions](images/features/land-sub.png)
 
 A deep depression beside water of the old land fills with that water. For a lake use the Lake biome.
+
+### The great landmarks
+
+![The 15 great landmarks](images/features/landmarks.png)
+
+The ground rises towards them, their rock follows the biome, soil and plants lie on every ledge and vines hang from the edges.
+
+- **Size** goes up to 4, and **Height Or Depth** stretches them up to 5 times: upwards, or downwards for the Great Sinkhole, the Canyon Rift and the Impact Crater. They always stay inside the world.
+- **Sea Stacks** also stand in water. **Hot Spring** and the holes dig into the land.
+
+## Towns, rivers and bridges on the new land
+
+They are in the same list, **Add An Area**.
+
+- **Town**: click its outline and choose a style or a European city. **Level The Ground Under Towns** flattens the hills there a little. More options are in the Area Builder.
+- **River**: click along its way, two points or more. It runs from the higher end to the lower one and winds between your points. **Bridges By Themselves** puts a bridge where it runs straight, about one for every 130 blocks.
+- **Bridge**: click both ends. It lies along the grid. Six styles.
 
 ## Effects from the Terrain tool
 

@@ -35,6 +35,16 @@ Planície, colinas de floresta, terras altas de pinheiro, colinas de bétula, fl
 - **Height** vale para o terreno todo, **Height Of This Region** para uma região.
 - **Erosion**: a chuva abre vales nas encostas.
 
+## Planejar primeiro
+
+![O plano com os nomes e o terreno feito a partir dele](images/features/land-plan.png)
+
+**Plan Only (Names, No Land)** não gera nada. Cada bioma, planalto, depressão, marco, cidade, rio, ponte e ponto de altura aparece como um contorno colorido com o nome no meio, virado para onde você olha. É rápido até em terrenos muito grandes.
+
+- **Name On The Plan** dá um nome seu para a região.
+- **Place The Plan As Blocks** coloca contornos e nomes no mundo; os contornos continuam na ferramenta.
+- Desligue **Plan Only** e os mesmos contornos viram o terreno de verdade.
+
 ## Planaltos, depressões, planícies e marcos onde você quiser
 
 ![Um planalto, uma depressão e uma planície; um arco em um ponto, pilares e agulhas dentro de contornos](images/features/land-areas.png)
@@ -42,10 +52,31 @@ Planície, colinas de floresta, terras altas de pinheiro, colinas de bétula, fl
 Escolha em **Add An Area** e clique o contorno com o botão direito, dentro do terreno: dois pontos fazem um retângulo, três ou mais qualquer forma irregular. Uma área pode passar por cima de vários biomas; cabem até 24.
 
 - **Plateau** (planalto) e **Depression** (depressão): **Height** ou **Depth** em blocos, **Slope Width** (1 = paredão) e **Flatness** (o quanto é plano).
+- **Sub-Plateaus Around** e **Sub-Depressions Around**: mesas em volta da principal, cada uma em uma altura, descendo (ou subindo) até o terreno. O número é até quantos blocos elas chegam. **Levels Inside** faz o mesmo dentro do contorno.
+- **Worn Edge**: ravinas e degraus na borda, rochas da ferramenta Rock Formation na encosta e blocos caídos no pé.
 - **Plain** (planície): nivela o terreno na altura média dele.
-- **Landmarks** (marcos): laje, arco, chifre, torre, pilar, pedras, agulhas, rochas inclinadas, cristais ou mistura. Um ponto coloca um marco ali; um contorno espalha **How Many** lá dentro.
+- **Landmarks** (marcos): 15 grandes, mostrados abaixo, e as peças menores da ferramenta Terrain. Um ponto coloca um marco ali; um contorno espalha **How Many** lá dentro.
+
+![Um planalto com subplanaltos e uma depressão com subdepressões](images/features/land-sub.png)
 
 Uma depressão funda ao lado de água do terreno antigo enche com essa água. Para um lago, use o bioma Lake.
+
+### Os marcos grandes
+
+![Os 15 marcos grandes](images/features/landmarks.png)
+
+O chão sobe em direção a eles, a rocha segue o bioma, terra e plantas ficam em cada degrau e cipós caem das bordas.
+
+- **Size** vai até 4, e **Height Or Depth** estica até 5 vezes: para cima, ou para baixo no Great Sinkhole, no Canyon Rift e no Impact Crater. Eles nunca passam do limite do mundo.
+- **Sea Stacks** também ficam na água. **Hot Spring** e os buracos cavam o terreno.
+
+## Cidades, rios e pontes no terreno novo
+
+Ficam na mesma lista, **Add An Area**.
+
+- **Town** (cidade): clique o contorno e escolha um estilo ou uma cidade europeia. **Level The Ground Under Towns** aplaina um pouco os morros ali. As outras opções estão no Construtor de Áreas.
+- **River** (rio): clique ao longo do caminho, dois pontos ou mais. Ele corre da ponta mais alta para a mais baixa e faz curvas entre os seus pontos. **Bridges By Themselves** coloca pontes onde ele corre reto, mais ou menos uma a cada 130 blocos.
+- **Bridge** (ponte): clique as duas pontas. Ela fica alinhada à grade. Seis estilos.
 
 ## Efeitos da ferramenta Terrain
 
