@@ -42,6 +42,11 @@ The **Type** menu has 17 kinds of structures and 10 of utilities, each with its 
 - A new preset comes with its own colours. **Keep Colors With New Presets** keeps the palette and the changed blocks instead.
 - Great Castles can be about 40 blocks wide and more.
 
+## Four Versions And Mixed Styles
+
+- **Show 4 Versions**: four seeds of the preset side by side. Click the mark over the one you want, or **Keep 1** to **Keep 4**.
+- **Mix Styles**: **Roof Of** puts the roofs of another style on any preset, towers and wings too. The World and Fantasy Styles also have **Blocks Of**, for the shape of one style with the blocks of another.
+
 ## Storybook Houses
 
 ![The 19 storybook houses](images/features/storybook.png)

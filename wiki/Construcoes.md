@@ -42,6 +42,11 @@ O menu **Type** tem 17 tipos de estruturas e 10 de utilitários, cada um com sua
 - Um preset novo vem com as cores dele. **Keep Colors With New Presets** mantém a paleta e os blocos trocados.
 - Os Great Castles podem ter a partir de uns 40 blocos de largura.
 
+## Quatro versões e mistura de estilos
+
+- **Show 4 Versions**: quatro seeds do preset lado a lado. Clique na marca em cima da que você quer, ou em **Keep 1** a **Keep 4**.
+- **Mix Styles**: **Roof Of** põe os telhados de outro estilo em qualquer preset, inclusive torres e alas. Os World e Fantasy Styles também têm **Blocks Of**, para a forma de um estilo com os blocos de outro.
+
 ## Storybook Houses
 
 ![As 19 casas de conto](images/features/storybook.png)

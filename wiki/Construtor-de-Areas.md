@@ -288,6 +288,43 @@ Muda a época do ano de um lugar que já existe, feito por você ou não. Clique
 - Outono: cor das **Leaves**, **Leaves On The Ground** (folhas no chão). Seca: **Water Sinks** (a água baixa). **Bare Trees** (árvores peladas) no inverno, outono e seca.
 - Só muda o que está sob o céu aberto ou sob folhas. Desfazer traz tudo de volta.
 
+## Caixa vira construção (Dress A Box)
+
+![Volumes simples e o que viraram](images/features/dress-a-box.png)
+
+Você decide a forma e a ferramenta faz a parte demorada. Monte um volume simples com qualquer bloco (paredes e topos, cheio ou oco, com alas, torres e telhado inclinado), clique em dois cantos em volta e escolha um estilo: ele ganha janelas, porta, cantos, faixas, telhados e andares.
+
+- **Style**: 61 estilos. A forma continua sendo a sua.
+- **Height Of A Floor**, **Distance Of Windows**, **Windows**: como ele é dividido.
+- **Door**: com ou sem porta, e de que lado.
+- **Rooms Inside**: oco, com andares, lâmpadas e escada.
+- **Roof** e **Steepness**: o telhado do estilo ou um de 11 outros. Telhados inclinados que você já fez mantêm a forma.
+- **Blocks**: paredes, acabamento, telhado e vidro à sua escolha.
+
+![Os 61 estilos](images/features/dress-styles.png)
+
+## Trocar o telhado (New Roof)
+
+![Telhados novos e uma construção esticada](images/features/new-roof-stretch.png)
+
+Tira os telhados de uma construção pronta e põe outros. Cada torre e cada ala é encontrada sozinha. Se sair telhado de mais ou de menos, mexa em **Cut Lower Or Higher**. **With The Old Roof Blocks** mantém a cor.
+
+![Os telhados](images/features/roofs.png)
+
+## Esticar uma construção (Stretch A Build)
+
+Deixa a construção mais comprida, larga ou alta sem deformar: repete trechos inteiros com janelas e andares inteiros. **Repeat Another Part** tenta outro trecho quando pegou o errado.
+
+## Jardins e praças (Garden / Square)
+
+![Os 13 jardins e praças](images/features/gardens.png)
+
+Clique em dois cantos, ou em qualquer contorno, a partir de 13 blocos. O desenho se ajusta à forma.
+
+- **Garden**: 13 desenhos, do jardim francês ao labirinto de cerca viva, com duas praças de cidade. A seed muda canteiros, caminhos e árvores.
+- **Width Of The Ways** (largura dos caminhos), **Trees** (árvores), **Lamps** (lâmpadas).
+- **Ground**: nivelado ou acompanhando o relevo.
+
 ## Iluminar um lugar pronto (Light Up A Place)
 
 ![Os 12 tipos de lâmpada](images/features/light-up.png)

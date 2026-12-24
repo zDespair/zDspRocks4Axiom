@@ -14,6 +14,11 @@ Click the outline of a new land, draw regions with their own biome inside it, an
 Every point can be moved with the arrows or under **Points**. Where two regions lie over each other, the later one wins.
 
 
+
+**Points, lines and names are drawn on the screen**, over the game: always in front, always the same size, also behind hills. The chosen point is yellow; when it is out of sight, an arrow at the edge shows where it is. Click the head of another point to choose it. They show while the tool window is open. **Plan Only** shows just the lines and names, without any blocks.
+
+![Points and names on the screen](images/features/screen-marks.png)
+
 ## Base Height
 
 - **Fixed Base Height** (section Land): the plain between the biomes lies at the Y you set, for example 100, whatever the old ground is. Canyons, lakes and depressions go down from there, mountains and plateaus go up. At the outline the land slopes to the old ground.

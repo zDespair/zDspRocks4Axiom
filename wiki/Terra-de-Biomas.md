@@ -14,6 +14,11 @@ Clique o contorno de um terreno novo, desenhe regiões com bioma próprio dentro
 Todo ponto pode ser movido com as setas ou em **Points**. Onde duas regiões se cobrem, vale a mais nova.
 
 
+
+**Pontos, linhas e nomes são desenhados na tela**, por cima do jogo: sempre na frente, sempre do mesmo tamanho, mesmo atrás de um morro. O ponto escolhido fica amarelo; se estiver fora da vista, uma seta na borda mostra onde ele está. Clique na cabeça de outro ponto para escolhê-lo. Eles aparecem enquanto a janela da ferramenta está aberta. **Plan Only** mostra só as linhas e os nomes, sem nenhum bloco.
+
+![Pontos e nomes na tela](images/features/screen-marks.png)
+
 ## Altura da base
 
 - **Fixed Base Height** (seção Land): a planície entre os biomas fica no Y que você escolher, por exemplo 100, seja qual for o chão antigo. Cânions, lagos e depressões descem a partir dali, montanhas e platôs sobem. No contorno o terreno desce até o chão antigo.

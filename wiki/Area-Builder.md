@@ -287,6 +287,43 @@ Changes the time of the year of a place that already stands there, yours or not.
 - Autumn: colour of the **Leaves**, **Leaves On The Ground**. Drought: **Water Sinks**. **Bare Trees** in winter, autumn and drought.
 - Only what lies under the open sky or under leaves changes. Undo brings everything back.
 
+## Dress A Box
+
+![Plain volumes and what became of them](images/features/dress-a-box.png)
+
+You decide the shape, the tool does the slow part. Build a plain volume with any blocks (walls and tops, solid or hollow, with wings, towers and sloped roofs), click two corners round it and choose a style: it gets windows, a door, corners, bands, roofs and rooms.
+
+- **Style**: 61 styles. The shape always stays yours.
+- **Height Of A Floor**, **Distance Of Windows**, **Windows**: how it is divided.
+- **Door**: with or without, and on which side.
+- **Rooms Inside**: hollow with floors, lamps and a ladder.
+- **Roof** and **Steepness**: the roof of the style or one of 11 others. Slopes you built yourself keep their shape.
+- **Blocks**: walls, trim, roof and glass of your own.
+
+![The 61 styles](images/features/dress-styles.png)
+
+## New Roof
+
+![New roofs, and a build that was stretched](images/features/new-roof-stretch.png)
+
+Takes the roofs off a build that stands there and puts on others. Every tower and wing is found by itself. When too much or too little of the old roof goes, move **Cut Lower Or Higher**. **With The Old Roof Blocks** keeps the colour.
+
+![The roofs](images/features/roofs.png)
+
+## Stretch A Build
+
+Makes a build longer, wider or taller without scaling it: whole bays with their windows and whole floors are repeated. **Repeat Another Part** tries other places when the wrong one was taken.
+
+## Garden / Square
+
+![The 13 gardens and squares](images/features/gardens.png)
+
+Click two corners, or any outline, of 13 blocks or more. The plan fits the shape.
+
+- **Garden**: 13 plans, from a French formal garden to a hedge labyrinth and two town squares. The seed changes beds, paths and trees.
+- **Width Of The Ways**, **Trees**, **Lamps**.
+- **Ground**: levelled or along the hills.
+
 ## Light Up A Place
 
 ![The 12 kinds of lamps](images/features/light-up.png)
