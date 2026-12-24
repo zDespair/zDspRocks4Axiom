@@ -183,6 +183,8 @@ Digs the hole and puts a shell of rock round it. **One click** is one cave. **Mo
 - **Inside**: dripstones, crystals, plants and life, glowing blocks, and things left there: an old mine, ruins, giant bones, treasure, a shrine or a camp.
 - **Blocks**: your own blocks for walls, floor, roof, dripstones, crystals and lights, up to four of each.
 - **Gates**: up to 12, evenly round the cave: 2 face each other, 3 make a triangle, 4 stand in the corners. Set their width (up to 81), height (up to 100), style (open arch, portcullis, raised portcullis, great doors), stones and turn. The way behind them ends after some blocks or climbs to the surface.
+- **Pull Forward** (Gates): every gate stands up to 150 blocks forward into the cave as a long vaulted gatehouse; **Way Behind** makes it longer to the back. It stops where it would meet the next gate.
+- **Paths To The Middle** (Gates): a paved way from every gate to a round place in the middle, over water too.
 - **Dragon's Gold** (under Things Left There, and in the Dragon's Lair presets): gold heaped in the corners or all over the floor, with gems, great treasures and claw marks. A nest with eggs and a sleeping dragon can be added.
 
 ![A dragon's lair, great doors, a raised portcullis and a cave with four gates](images/features/cave-gates.png)

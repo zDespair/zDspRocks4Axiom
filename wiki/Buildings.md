@@ -25,7 +25,7 @@ Apartment towers, twin towers, hospital and hotel have a real inside: a stairwel
 
 The **Type** menu has 17 kinds of structures and 10 of utilities, each with its picture. Presets that are only another colour or ground plan of one in the list are left out; **All Presets** brings them back. The headings below still go by the finer groups.
 
-**Types:** [Storybook Houses](#storybook-houses) · [Grand Town Houses](#grand-town-houses) · [Stacked Cities](#stacked-cities) · [Great Castles](#great-castles) · [Great Monuments](#great-monuments) · [Churches, Palaces & Lighthouses](#churches-palaces--lighthouses) · [Great Steampunk](#great-steampunk) · [Cyberpunk Buildings](#cyberpunk-buildings) · [Walls, Arches & Pillars](#walls-arches--pillars) · [Layout & Flying](#layout--flying) · [Detailed Houses](#detailed-houses) · [Timber Houses](#timber-houses) · [Village Houses](#village-houses) · [Modern Houses](#modern-houses) · [European House](#european-house) · [Japanese Houses](#japanese-houses) · [Swiss Chalets](#swiss-chalets) · [Mediterranean Houses](#mediterranean-houses) · [Pueblo Houses](#pueblo-houses) · [Viking Longhouses](#viking-longhouses) · [Log Cabins](#log-cabins) · [Fairy House](#fairy-house) · [Mushroom House](#mushroom-house) · [Haunted House](#haunted-house) · [Pirate House](#pirate-house) · [Ship House](#ship-house) · [Magic Shrine](#magic-shrine) · [City Buildings](#city-buildings) · [Public Buildings](#public-buildings) · [Steampunk Buildings](#steampunk-buildings) · [Airship Platform](#airship-platform) · [Apartments & Towers](#apartments--towers) · [Town Houses (Row)](#town-houses-row) · [Corner Buildings](#corner-buildings) · [Favela](#favela) · [Tower](#tower) · [Grand Tower](#grand-tower) · [Lighthouse](#lighthouse) · [Church](#church) · [Cathedral](#cathedral) · [Lamp Posts & Power Lines](#lamp-posts--power-lines)
+**Types:** [Storybook Houses](#storybook-houses) · [Grand Town Houses](#grand-town-houses) · [Stacked Cities](#stacked-cities) · [Great Castles](#great-castles) · [Great Monuments](#great-monuments) · [Modern Villas](#modern-villas) · [Houses Of The World](#houses-of-the-world) · [Churches, Palaces & Lighthouses](#churches-palaces--lighthouses) · [Great Steampunk](#great-steampunk) · [Cyberpunk Buildings](#cyberpunk-buildings) · [Walls, Arches & Pillars](#walls-arches--pillars) · [Layout & Flying](#layout--flying) · [Detailed Houses](#detailed-houses) · [Timber Houses](#timber-houses) · [Village Houses](#village-houses) · [Modern Houses](#modern-houses) · [European House](#european-house) · [Japanese Houses](#japanese-houses) · [Swiss Chalets](#swiss-chalets) · [Mediterranean Houses](#mediterranean-houses) · [Pueblo Houses](#pueblo-houses) · [Viking Longhouses](#viking-longhouses) · [Log Cabins](#log-cabins) · [Fairy House](#fairy-house) · [Mushroom House](#mushroom-house) · [Haunted House](#haunted-house) · [Pirate House](#pirate-house) · [Ship House](#ship-house) · [Magic Shrine](#magic-shrine) · [City Buildings](#city-buildings) · [Public Buildings](#public-buildings) · [Steampunk Buildings](#steampunk-buildings) · [Airship Platform](#airship-platform) · [Apartments & Towers](#apartments--towers) · [Town Houses (Row)](#town-houses-row) · [Corner Buildings](#corner-buildings) · [Favela](#favela) · [Tower](#tower) · [Grand Tower](#grand-tower) · [Lighthouse](#lighthouse) · [Church](#church) · [Cathedral](#cathedral) · [Lamp Posts & Power Lines](#lamp-posts--power-lines)
 
 ### Every click another house
 
@@ -116,6 +116,25 @@ For Great Castles, Great Steampunk and Cyberpunk Buildings (only **Variety** for
 - **Pointed Arches** goes from round to pointed, **Roof Steepness** from flat to steep. **Width**, **Depth** and **Height** up to 300.
 - **Furnished Inside**: benches, altar and lamps in churches, stairs or ladders in towers.
 - The seed changes the plan too: the tower of a village church stands beside it, in front or over the crossing.
+
+## Houses Of The World
+
+![All houses of the world](images/features/world-houses.png)
+
+21 presets on 10 plans: Mountain Chalet, Hill Villa With A Tower, White Island Houses, Clay Terrace Houses, Longship Hall, Log Lodge, Courtyard House, House On Stilts, Round Hut Village and Windmill. They take the place of the older regional houses in the menu.
+
+- **Width**, **Depth** and **Height** go up to 200 x 200 x 120; more height gives more storeys or more terraces.
+- The seed moves wings, towers, terraces, domes and chimneys. **Random House Of The World** draws another plan each time.
+- **Stairs And Lamps Inside**, **No Glass** and every block list as on the other great builds.
+
+## Modern Villas
+
+![All modern villas](images/features/modern-villas.png)
+
+13 presets on 6 plans, in the menu under **Modern Houses**: Glass Villa With A Pool, Shifted Boxes, Hillside Villa, Forest House, Curved Villa and A-Frame House.
+
+- White slabs stand out over glass walls; pools, terraces, drives, hedges and trees come with them.
+- **Green Roofs** over 0.3 plants the flat roofs. More **Height** gives more storeys.
 
 ## Great Monuments
 

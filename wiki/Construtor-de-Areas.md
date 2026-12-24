@@ -183,6 +183,8 @@ Abre o buraco e cria uma casca de pedra ao redor. **Um clique** é uma caverna. 
 - **Inside**: estalactites, cristais, plantas e vida, blocos que brilham e coisas deixadas lá: mina velha, ruínas, ossos gigantes, tesouro, santuário ou acampamento.
 - **Blocks**: seus próprios blocos para paredes, chão, teto, estalactites, cristais e luzes, até quatro de cada.
 - **Gates**: até 12 portões em volta da caverna, sempre simétricos: 2 ficam de frente um para o outro, 3 fazem um triângulo, 4 ficam nos cantos. Escolha largura (até 81), altura (até 100), estilo (arco aberto, grade, grade levantada, portas grandes), pedras e giro. A passagem atrás termina depois de alguns blocos ou sobe até a superfície.
+- **Pull Forward** (Gates): cada portão avança até 150 blocos para dentro da caverna, como um corredor de pedra com abóbada; **Way Behind** alonga para trás. Ele para antes de encostar no portão vizinho.
+- **Paths To The Middle** (Gates): um caminho calçado de cada portão até uma praça redonda no centro, também por cima da água.
 - **Dragon's Gold** (em Things Left There e nos presets Dragon's Lair): ouro amontoado nos cantos ou pelo chão todo, com gemas, tesouros grandes e marcas de garra. Dá para adicionar um ninho com ovos e um dragão dormindo.
 
 ![Covil de dragão, portas grandes, grade levantada e uma caverna com quatro portões](images/features/cave-gates.png)
