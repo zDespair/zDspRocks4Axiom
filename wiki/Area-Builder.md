@@ -283,6 +283,29 @@ Changes the time of the year of a place that already stands there, yours or not.
 - Autumn: colour of the **Leaves**, **Leaves On The Ground**. Drought: **Water Sinks**. **Bare Trees** in winter, autumn and drought.
 - Only what lies under the open sky or under leaves changes. Undo brings everything back.
 
+## Tree Village
+
+![The 9 tree villages](images/features/tree-village.png)
+
+Giant trees with round houses about their trunks, decks with rails, winding stairs from the ground and hanging bridges from tree to tree. Click two corners (or more): 34 x 34 blocks and up, 100 and more for many trees.
+
+- **Village**: 9 presets, from redwoods to giant mushrooms.
+- **Trees**: how many, **Tree Height**, **Trunk Width**, **Crown** (broad, pine or mushroom cap), **Leaves**, **Hanging Leaves**, and what happens to the trees that are there.
+- **Houses**: **Floors In A Tree** and **Little Lodges** beside the open decks.
+- **Blocks**: bark, leaves and roofs of your own.
+
+## Cliff Village
+
+![The 12 cliff villages](images/features/cliff-village.png)
+
+Slender houses that cling to a rock face, with walkways on struts, stairs, ladder towers and bridges. Click two corners (or more): 40 x 40 blocks and up, 90 and more look best.
+
+- **Village**: 12 presets: Mediterranean, colourful harbour, white island, red lanterns, timber, desert, dwarven, elven, smugglers, monastery, witches, jungle.
+- **Form**: **Cliff Face**, **Gorge** with bridges across, **Crag** with houses all round, **Rock Pillars**, or **The Ground As It Is**: it raises nothing and hangs the houses on the cliff that is already there.
+- **Looks To**, **Levels**, **Ledges** (sheer rock or broad terraces), **At The Foot** (land or water), **Waterfalls**.
+- **Houses**, **Floors At Most**, **Bridges**, **Green**.
+- **Blocks**: rock, top, walls and roofs of your own.
+
 ## Theme Park
 
 Each ride is also available on its own: **Theme Park Rides** in [Utilities](Building-Utilities).

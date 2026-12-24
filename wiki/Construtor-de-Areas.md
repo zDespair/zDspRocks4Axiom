@@ -283,6 +283,29 @@ Muda a época do ano de um lugar que já existe, feito por você ou não. Clique
 - Outono: cor das **Leaves**, **Leaves On The Ground** (folhas no chão). Seca: **Water Sinks** (a água baixa). **Bare Trees** (árvores peladas) no inverno, outono e seca.
 - Só muda o que está sob o céu aberto ou sob folhas. Desfazer traz tudo de volta.
 
+## Vila nas árvores (Tree Village)
+
+![As 9 vilas nas árvores](images/features/tree-village.png)
+
+Árvores gigantes com casas redondas em volta do tronco, decks com corrimão, escadas em caracol desde o chão e pontes suspensas de árvore em árvore. Clique em dois cantos (ou mais): a partir de 34 x 34 blocos, e 100 ou mais para ter muitas árvores.
+
+- **Village**: 9 presets, das sequoias aos cogumelos gigantes.
+- **Trees**: quantas árvores, **Tree Height** (altura), **Trunk Width** (largura do tronco), **Crown** (copa larga, pinheiro ou chapéu de cogumelo), **Leaves**, **Hanging Leaves** (folhas penduradas), e o que fazer com as árvores que já existem.
+- **Houses**: **Floors In A Tree** (andares por árvore) e **Little Lodges** (casinhas ao lado dos decks abertos).
+- **Blocks**: casca, folhas e telhados à sua escolha.
+
+## Vila de penhasco (Cliff Village)
+
+![As 12 vilas de penhasco](images/features/cliff-village.png)
+
+Casas estreitas agarradas na rocha, com passarelas sobre escoras, escadas, torres com escada de mão e pontes. Clique em dois cantos (ou mais): a partir de 40 x 40 blocos; com 90 ou mais fica melhor.
+
+- **Village**: 12 presets: mediterrânea, porto colorido, ilha branca, lanternas vermelhas, madeira, deserto, anões, elfos, contrabandistas, mosteiro, bruxas, selva.
+- **Form**: **Cliff Face** (paredão), **Gorge** (desfiladeiro com pontes), **Crag** (rochedo com casas em toda a volta), **Rock Pillars** (pilares de rocha), ou **The Ground As It Is**: não levanta nada e pendura as casas no penhasco que já existe.
+- **Looks To** (para onde olha), **Levels** (níveis), **Ledges** (rocha reta ou terraços largos), **At The Foot** (terra ou água embaixo), **Waterfalls** (cachoeiras).
+- **Houses**, **Floors At Most** (máximo de andares), **Bridges**, **Green** (verde).
+- **Blocks**: rocha, topo, paredes e telhados à sua escolha.
+
 ## Parque de diversões (Theme Park)
 
 Cada brinquedo também existe separado: **Theme Park Rides** em [Utilitários](Utilitarios).
