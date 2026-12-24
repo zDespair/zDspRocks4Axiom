@@ -74,6 +74,38 @@ Bairros inteiros empilhados numa construção só.
 - **Layered Cyber City**: caverna, parque atrás de vidro, praça com uma avenida cortada, anel viário e uma torre escura com janelas acesas, ventiladores e letreiros. **Signs** aceita suas próprias palavras, **Cavern Below** pode ser desligado.
 - **Colour Patches** mistura cada cor com dois blocos parecidos. Desligado, cada casa usa um bloco só.
 
+## World Styles: Asia
+
+![World Styles: Asia](images/features/world-asia.png)
+
+Khmer, sul e norte da Índia, tailandês, balinês, tibetano, casas de terra de Fujian, birmanês, nepalês, Rajastão, poços em degraus e yurts.
+
+## World Styles: Europe
+
+![World Styles: Europe](images/features/world-europe.png)
+
+Mourisco, bizantino, gótico veneziano, modernismo catalão, românico, renascentista, manuelino, trulli, brochs escoceses, Bauhaus e modernismo soviético.
+
+## World Styles: Americas, Africa & Near East
+
+![World Styles: Americas, Africa & Near East](images/features/world-south.png)
+
+Mesopotâmia, barro do Sahel, Brasil colonial, Velho Oeste, inca, asteca, Amazônia, Nova Orleans, etíope, maori, Petra e Iêmen.
+
+## Japan Today
+
+![Japan Today](images/features/japan-today.png)
+
+Padrão baixo, médio e alto, de apartamentos antigos de madeira a casa de concreto e residência tradicional nova.
+
+## Fantasy Styles
+
+![Fantasy Styles](images/features/fantasy-styles.png)
+
+Orcs, goblins, hobbits, anões, Atlântida, solarpunk, dieselpunk, doces, céu e inferno, colmeia, biomecânico, necrópole, vampiros, relógios, livros, alienígenas, pós-apocalipse, escadas impossíveis e costelas gigantes.
+
+**Size %** e **Height %** mudam a escala sem perder os detalhes. **Furnished Inside** põe móveis nas casas, e **Weathering** mistura os blocos em manchas. As casas menores também aparecem nas vilas do Construtor de Áreas.
+
 ## Great Castles
 
 ![Os castelos e catedrais](images/features/castles.png)

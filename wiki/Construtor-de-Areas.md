@@ -43,6 +43,8 @@ Coloque **Fill** em **Brush** para pintar a floresta em vez de clicar nos cantos
 
 ![Os estilos de vila](images/features/villages.png)
 
+![Mais 30 lugares do mundo todo](images/features/villages-world.png)
+
 As ruas cortam a área em quarteirões. Os prédios grandes ficam perto do centro, e as casas se alinham às ruas, com a frente para elas. Cada casa tem fundação e um caminho saindo da porta.
 
 - **Style**: cada estilo constrói de um jeito só: casas, prédios grandes, ruas, árvores e postes combinam entre si. O menu é separado por estilo de construção (tabela abaixo), e Naples, Amsterdam, Paris e as outras cidades ficam logo abaixo de European Town. Também ajusta os tamanhos usuais.
@@ -58,14 +60,14 @@ As ruas cortam a área em quarteirões. Os prédios grandes ficam perto do centr
 | Estilo de construção | Vilas |
 |---|---|
 | Medieval & Country | Medieval Timber Village, Country Village, Storybook Village, Stone & Brick Village |
-| European Towns | European Town, European Town: Closed Blocks, Grand Old Town |
-| Cold Lands | Viking Village, Alpine Chalet Village, Log Cabin Camp, Northern Wood Village |
-| Warm Lands | Mediterranean Town, Desert Pueblo, Tropical Village |
-| Asia | Japanese Village, Old Asian Shop Town, Red Pagoda Town, Shogun Village, Hanok Village |
-| Fantasy | Mushroom Village, Fairy Village, Spooky Village, Pirate Town |
+| European Towns | European Town, European Town: Closed Blocks, Grand Old Town, Trulli Hamlet, Renaissance Town |
+| Cold Lands | Viking Village, Alpine Chalet Village, Log Cabin Camp, Northern Wood Village, Steppe Camp |
+| Warm Lands | Mediterranean Town, Desert Pueblo, Tropical Village, Tower Town Of Yemen, Mud Town Of The Sahel, Moorish Town, Brazilian Colonial Town, Old West Town, New Orleans Quarter, Inca Village, Aztec Town, Amazon Village |
+| Asia | Japanese Village, Old Asian Shop Town, Red Pagoda Town, Shogun Village, Hanok Village, Thai Village, Balinese Village, Himalayan Village, Rajasthani Town, Japanese Suburb |
+| Fantasy | Mushroom Village, Fairy Village, Spooky Village, Pirate Town, Hobbit Shire, Goblin Slum, Orc Camp, Dwarven Halls Town, Candy Land, Atlantean Town, Solarpunk Village, Honeycomb Village, Vampire Town, Clockwork Town, Alien Colony, After The End |
 | Steampunk | Steampunk Workshops, Great Steampunk Town |
 | Stacked & Neon | Favela, Cyberpunk District, Patchwork Quarter |
-| Modern & City | Modern Suburb, Classic Apartment City, Glass Tower City, Colourful Block City, Art Deco City |
+| Modern & City | Modern Suburb, Classic Apartment City, Glass Tower City, Colourful Block City, Art Deco City, Bauhaus Settlement |
 
 Favela, cyberpunk, patchwork e great steampunk têm construções muito grandes: clique uma área de 200 x 200 ou mais.
 
@@ -76,7 +78,10 @@ Se couberem poucas casas, clique uma área maior ou diminua o **Block Size**. Um
 ![Anéis em volta da praça, ruelas, uma rua principal e canais](images/features/street-plans.png)
 
 - **Street Plan**: Blocks (Grid) em grade, Rings Round The Square em anéis, Winding Lanes com ruelas, One Main Street com uma rua só ou Along The Hillside pela encosta. **As The Place** escolhe o que combina: cidades medievais e europeias antigas crescem em anéis, as de montanha e de praia seguem a encosta, as vikings e piratas ficam em uma rua, e cidades grandes usam grade.
-- **Poles**: Electric Poles With Lines (postes com fios) ou Poles With Flags (bandeiras), em duas cores à sua escolha. **As The Place** põe fios na cidade, no subúrbio e no acampamento de cabanas, e bandeiras nas cidades antigas.
+- **Poles**: postes com fios elétricos (alguns fios vão até as casas), postes com bandeiras, **Little Flags Over The Streets** (bandeirinhas) ou **Lanterns Over The Streets** (lanternas): cordões que vão de poste a poste por cima da rua. Dá para escolher as duas cores das bandeiras. **As The Place** usa fios nos lugares modernos, bandeirinhas nas cidades antigas e lanternas nas asiáticas.
+
+![Cordões de lanternas e de bandeirinhas](images/features/street-strings.png)
+
 - **City** (só em European Town): Naples, Amsterdam, Bruges, Victorian England, Paris ou London. Ajusta as casas, as ruas e, em Amsterdam e Bruges, os canais.
 
 ### Árvores que já existem e casas mobiliadas
@@ -282,6 +287,28 @@ Muda a época do ano de um lugar que já existe, feito por você ou não. Clique
 - Inverno: **Snow Depth** (altura da neve), **Frozen Water** (água congelada), **Snow On Roofs** (neve em manchas nos telhados; a borda mantém a cor).
 - Outono: cor das **Leaves**, **Leaves On The Ground** (folhas no chão). Seca: **Water Sinks** (a água baixa). **Bare Trees** (árvores peladas) no inverno, outono e seca.
 - Só muda o que está sob o céu aberto ou sob folhas. Desfazer traz tudo de volta.
+
+## Iluminar um lugar pronto (Light Up A Place)
+
+![Os 12 tipos de lâmpada](images/features/light-up.png)
+
+Ilumina um lugar que já existe, seu ou não. Clique em dois cantos em volta: a ferramenta calcula a luz de cada chão e só põe lâmpada onde está escuro.
+
+- **Lamps**: 12 tipos. **Match The Place** olha os blocos e escolhe a lâmpada e a madeira dos postes.
+- **Where**: dentro, fora ou os dois.
+- **Darkest Floor**: nenhum chão fica mais escuro que isso. 1 evita monstros, 10 deixa tudo claro.
+- **Hidden Share**: quantas lâmpadas já nascem escondidas, debaixo de musgo, neve ou tapete da cor do piso, e dentro das folhas das árvores.
+- **Places For Lamps**: tetos, paredes, postes na beira das ruas, telhados, cavernas naturais.
+
+## Arrumar uma construção (Tidy Up A Build)
+
+Conserta uma construção pronta. Clique em dois cantos em volta e marque o que ela pode fazer.
+
+- **Join Fences, Walls & Panes**: grades, vidros, cercas e muros se ligam aos blocos ao lado. Ligações que já existem ficam.
+- **Floating Bits**: grupos pequenos de blocos soltos no ar somem. 0 desliga.
+- **Things Without A Hold**: plantas, tochas, lanternas, tapetes e trilhos sem apoio.
+- **Grass & Dirt**: grama debaixo de bloco vira terra, terra exposta ao lado de grama vira grama.
+- **Leaves Never Decay**: as folhas não caem mais.
 
 ## Vila nas árvores (Tree Village)
 

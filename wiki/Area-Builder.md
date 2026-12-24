@@ -43,6 +43,8 @@ Set **Fill** to **Brush** to paint the forest instead of clicking corners.
 
 ![The village styles](images/features/villages.png)
 
+![30 more places from all over the world](images/features/villages-world.png)
+
 The area is cut into blocks by streets. Big buildings go near the middle, and houses line the streets with their fronts to them. Each house has a foundation and a path from its door.
 
 - **Style**: every style builds in one single way: its houses, big buildings, streets, trees and lamps belong together. The menu is sorted by building style (table below), and Naples, Amsterdam, Paris and the other cities are right under European Town. It also sets the usual sizes.
@@ -58,14 +60,14 @@ The area is cut into blocks by streets. Big buildings go near the middle, and ho
 | Building style | Villages |
 |---|---|
 | Medieval & Country | Medieval Timber Village, Country Village, Storybook Village, Stone & Brick Village |
-| European Towns | European Town, European Town: Closed Blocks, Grand Old Town |
-| Cold Lands | Viking Village, Alpine Chalet Village, Log Cabin Camp, Northern Wood Village |
-| Warm Lands | Mediterranean Town, Desert Pueblo, Tropical Village |
-| Asia | Japanese Village, Old Asian Shop Town, Red Pagoda Town, Shogun Village, Hanok Village |
-| Fantasy | Mushroom Village, Fairy Village, Spooky Village, Pirate Town |
+| European Towns | European Town, European Town: Closed Blocks, Grand Old Town, Trulli Hamlet, Renaissance Town |
+| Cold Lands | Viking Village, Alpine Chalet Village, Log Cabin Camp, Northern Wood Village, Steppe Camp |
+| Warm Lands | Mediterranean Town, Desert Pueblo, Tropical Village, Tower Town Of Yemen, Mud Town Of The Sahel, Moorish Town, Brazilian Colonial Town, Old West Town, New Orleans Quarter, Inca Village, Aztec Town, Amazon Village |
+| Asia | Japanese Village, Old Asian Shop Town, Red Pagoda Town, Shogun Village, Hanok Village, Thai Village, Balinese Village, Himalayan Village, Rajasthani Town, Japanese Suburb |
+| Fantasy | Mushroom Village, Fairy Village, Spooky Village, Pirate Town, Hobbit Shire, Goblin Slum, Orc Camp, Dwarven Halls Town, Candy Land, Atlantean Town, Solarpunk Village, Honeycomb Village, Vampire Town, Clockwork Town, Alien Colony, After The End |
 | Steampunk | Steampunk Workshops, Great Steampunk Town |
 | Stacked & Neon | Favela, Cyberpunk District, Patchwork Quarter |
-| Modern & City | Modern Suburb, Classic Apartment City, Glass Tower City, Colourful Block City, Art Deco City |
+| Modern & City | Modern Suburb, Classic Apartment City, Glass Tower City, Colourful Block City, Art Deco City, Bauhaus Settlement |
 
 The favela, cyberpunk, patchwork and great steampunk places have very large buildings: click an area of 200 x 200 or more.
 
@@ -76,7 +78,9 @@ If only a few houses fit, click a bigger area or lower **Block Size**. A village
 ![Rings round a square, winding lanes, one main street, and canals](images/features/street-plans.png)
 
 - **Street Plan**: Blocks (Grid), Rings Round The Square, Winding Lanes, One Main Street or Along The Hillside. **As The Place** picks the one that suits the style: medieval and old European towns grow in rings, mountain and seaside towns follow the slope, Viking and pirate places stand on one street, cities have a grid.
-- **Poles**: Electric Poles With Lines, or Poles With Flags in two colours of your choice. **As The Place** puts lines into the city, the suburb and the log cabin camp, and flags into old towns.
+- **Poles**: Electric Poles With Lines (some lines also run to the houses), Poles With Flags, **Little Flags Over The Streets** or **Lanterns Over The Streets**: strings that go from pole to pole across the street. Two flag colours of your choice. **As The Place** picks lines for modern places, little flags for old towns and lanterns for Asian ones.
+![Strings of lanterns and of little flags](images/features/street-strings.png)
+
 - **City** (European Town only): Naples, Amsterdam, Bruges, Victorian England, Paris or London. It sets the houses, the streets and, in Amsterdam and Bruges, the canals.
 
 ### Old trees and furnished houses
@@ -282,6 +286,28 @@ Changes the time of the year of a place that already stands there, yours or not.
 - Winter: **Snow Depth**, **Frozen Water**, **Snow On Roofs** (in patches; the rim keeps its colour).
 - Autumn: colour of the **Leaves**, **Leaves On The Ground**. Drought: **Water Sinks**. **Bare Trees** in winter, autumn and drought.
 - Only what lies under the open sky or under leaves changes. Undo brings everything back.
+
+## Light Up A Place
+
+![The 12 kinds of lamps](images/features/light-up.png)
+
+Lights a place that already stands, yours or not. Click two corners round it: the tool works out how bright every floor is and puts lamps only where it is too dark.
+
+- **Lamps**: 12 kinds. **Match The Place** looks at the blocks and picks the lamp and the wood of the posts.
+- **Where**: inside, outside or both.
+- **Darkest Floor**: no floor stays darker than this. 1 keeps monsters away, 10 is bright everywhere.
+- **Hidden Share**: how many lamps are hidden from the start, under moss, snow or a carpet of the floor's colour, and in the leaves of trees.
+- **Places For Lamps**: ceilings, walls, posts along the roads, roofs, natural caves.
+
+## Tidy Up A Build
+
+Repairs a build that already stands. Click two corners round it and tick what it may do.
+
+- **Join Fences, Walls & Panes**: iron bars, panes, fences and walls reach for the blocks beside them. Arms that are there stay.
+- **Floating Bits**: small groups of blocks that touch nothing go. 0 turns it off.
+- **Things Without A Hold**: plants, torches, lanterns, carpets and rails over air.
+- **Grass & Dirt**: grass under blocks turns to dirt, bare dirt beside grass turns to grass.
+- **Leaves Never Decay**.
 
 ## Tree Village
 

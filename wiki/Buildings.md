@@ -74,6 +74,38 @@ Whole quarters piled up into one build.
 - **Layered Cyber City**: a cavern, a park behind glass, a plaza with a cut-off motorway, a ring road and a dark tower with lit windows, fans and signs. **Signs** takes your own words, **Cavern Below** can be turned off.
 - **Colour Patches** mixes each colour with two blocks close to it. Off, every house has one block.
 
+## World Styles: Asia
+
+![World Styles: Asia](images/features/world-asia.png)
+
+Khmer, South and North Indian, Thai, Balinese, Tibetan, Fujian earth houses, Burmese, Nepali, Rajasthani, stepwells and yurts.
+
+## World Styles: Europe
+
+![World Styles: Europe](images/features/world-europe.png)
+
+Moorish, Byzantine, Venetian Gothic, Catalan Modernism, Romanesque, Renaissance, Manueline, trulli, Scottish brochs, Bauhaus and Soviet Modernism.
+
+## World Styles: Americas, Africa & Near East
+
+![World Styles: Americas, Africa & Near East](images/features/world-south.png)
+
+Mesopotamian, Sahel mud, colonial Brazil, Old West, Inca, Aztec, Amazon, New Orleans, Ethiopian, Maori, Petra and Yemen.
+
+## Japan Today
+
+![Japan Today](images/features/japan-today.png)
+
+Simple, middle and high standard, from old wooden flats to a concrete house and a new traditional residence.
+
+## Fantasy Styles
+
+![Fantasy Styles](images/features/fantasy-styles.png)
+
+Orcs, goblins, hobbits, dwarves, Atlantis, solarpunk, dieselpunk, sweets, sky and underworld, hives, living flesh, necropolis, vampires, clockwork, books, aliens, after the end, impossible stairs and great ribs.
+
+**Size %** and **Height %** change the scale and keep the details. **Furnished Inside** furnishes the houses, and **Weathering** mixes the blocks in patches. The smaller houses also stand in the villages of the Area Builder.
+
 ## Great Castles
 
 ![The castles and cathedrals](images/features/castles.png)
