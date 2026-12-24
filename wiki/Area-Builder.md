@@ -172,6 +172,7 @@ Click the corners over a shore, with some land and some water inside. The quay f
 - **Land Side**: where the land is. Automatic picks the side with the least water.
 - **Ships**: how many places have a ship. **Containers** sets how high they are stacked in a Cargo Port.
 - **Breakwater**: a stone arm with a lighthouse on its end. It needs an area over 60 blocks wide.
+- **Reef**: corals and weed on the free floor of the bay, clear of piers and ships (only in the sea).
 
 It needs at least 36 blocks in both directions. About 100 x 100 looks right, and 130 for a Cargo Port.
 

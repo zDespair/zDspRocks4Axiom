@@ -172,6 +172,7 @@ Clique os cantos por cima de uma margem, com um pouco de terra e um pouco de ág
 - **Land Side**: de que lado fica a terra. Automatic escolhe o lado com menos água.
 - **Ships**: quantos lugares têm navio. **Containers** define a altura das pilhas no Cargo Port.
 - **Breakwater**: um quebra-mar de pedra com um farol na ponta. Precisa de uma área com mais de 60 blocos de largura.
+- **Reef**: corais e algas no fundo livre da baía, longe dos píeres e navios (só no mar).
 
 Precisa de pelo menos 36 blocos nas duas direções. Uns 100 x 100 ficam bons, e 130 para o Cargo Port.
 
