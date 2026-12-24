@@ -327,8 +327,9 @@ Uma seção que todo tipo de construção tem, perto do fim das opções.
 
 |  |  |  |  |
 |:-:|:-:|:-:|:-:|
-| ![Propeller Platform](images/buildings/150.png)<br>**1. Propeller Platform** | ![Balloon Platform](images/buildings/151.png)<br>**2. Balloon Platform** | ![Propeller Dock (Four Arms)](images/buildings/152.png)<br>**3. Propeller Dock (Four Arms)** | ![Square Balloon Platform](images/buildings/153.png)<br>**4. Square Balloon Platform** |
-| ![Zeppelin Platform](images/buildings/154.png)<br>**5. Zeppelin Platform** | ![Propeller Platform: Dark](images/buildings/155.png)<br>**6. Propeller Platform: Dark** | ![Balloon Platform: Cream](images/buildings/156.png)<br>**7. Balloon Platform: Cream** | ![Square Balloon Platform: Verdigris](images/buildings/157.png)<br>**8. Square Balloon Platform: Verdigris** |
+| ![Propeller Platform](images/utilities/vessel_81.png)<br>**1. Propeller Platform** | ![Balloon Platform](images/utilities/vessel_82.png)<br>**2. Balloon Platform** | ![Propeller Dock (Four Arms)](images/utilities/vessel_83.png)<br>**3. Propeller Dock (Four Arms)** | ![Square Balloon Platform](images/utilities/vessel_84.png)<br>**4. Square Balloon Platform** |
+| ![Zeppelin Platform](images/utilities/vessel_85.png)<br>**5. Zeppelin Platform** | ![Propeller Platform: Dark](images/utilities/vessel_91.png)<br>**6. Propeller Platform: Dark** | ![Balloon Platform: Cream](images/utilities/vessel_92.png)<br>**7. Balloon Platform: Cream** | ![Square Balloon Platform: Verdigris](images/utilities/vessel_93.png)<br>**8. Square Balloon Platform: Verdigris** |
+| ![Great Rotor Platform](images/utilities/vessel_170.png)<br>**9. Great Rotor Platform** | ![Long Sky Pier](images/utilities/vessel_171.png)<br>**10. Long Sky Pier** |  |  |
 
 ## Apartments & Towers
 

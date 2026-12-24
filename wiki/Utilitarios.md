@@ -10,7 +10,7 @@ Escolha primeiro o **Type** (os títulos abaixo) e depois o preset: os números 
 
 **Harbor & Village Parts** tem os guindastes, o navio de contêineres, o armazém, o bote, o poço, a fonte e a plantação que o Area Builder usa. A seed muda o tamanho e as cores do navio, dos contêineres, do guindaste e da plantação.
 
-**Tipos:** [Ship](#ship) · [Airship](#airship) · [Steampunk Airship](#steampunk-airship) · [Submarine](#submarine) · [Spaceship](#spaceship) · [Road Vehicle](#road-vehicle) · [Theme Park Rides](#theme-park-rides) · [Harbor & Village Parts](#harbor--village-parts) · [Bridge](#bridge) · [Billboard / Sign](#billboard--sign) · [Maze](#maze)
+**Tipos:** [Ship](#ship) · [Great Ship](#great-ship) · [Airship](#airship) · [Steampunk Airship](#steampunk-airship) · [Submarine](#submarine) · [Great Submarine](#great-submarine) · [Spaceship](#spaceship) · [Road Vehicle](#road-vehicle) · [Theme Park Rides](#theme-park-rides) · [Harbor & Village Parts](#harbor--village-parts) · [Bridge](#bridge) · [Billboard / Sign](#billboard--sign) · [Maze](#maze)
 
 ## Ship
 
@@ -19,6 +19,17 @@ Escolha primeiro o **Type** (os títulos abaixo) e depois o preset: os números 
 | ![Pirate Galleon](images/utilities/1.png)<br>**1. Pirate Galleon** | ![Pirate Sloop](images/utilities/2.png)<br>**2. Pirate Sloop** | ![Pirate Brig](images/utilities/3.png)<br>**3. Pirate Brig** | ![Merchant Caravel](images/utilities/4.png)<br>**4. Merchant Caravel** |
 | ![Man-o'-War](images/utilities/5.png)<br>**5. Man-o'-War** | ![Spanish Galleon](images/utilities/6.png)<br>**6. Spanish Galleon** | ![Ghost Ship](images/utilities/7.png)<br>**7. Ghost Ship** | ![Fishing Boat](images/utilities/8.png)<br>**8. Fishing Boat** |
 | ![Red Sail Trader](images/utilities/9.png)<br>**9. Red Sail Trader** | ![Cherry Yacht](images/utilities/10.png)<br>**10. Cherry Yacht** | ![Crimson Raider](images/utilities/11.png)<br>**11. Crimson Raider** | ![Anchored Galleon (furled)](images/utilities/12.png)<br>**12. Anchored Galleon (furled)** |
+
+## Great Ship
+
+Navios grandes de onze tipos, do barco viking e do galeão ao transatlântico e ao encouraçado. **Form** escolhe o tipo, **Width** (até 200) e **Depth** (comprimento, até 300) o tamanho, e a seed as proporções. **Guns** define canhões e torres, 0 = sem armas. **Sails Set** desligado deixa só os mastros. Um navio nunca fica mais largo do que combina com o comprimento. Nas listas de blocos, **Sails & Gas Bags** e **Second Cloth** colorem velas, faixas e bandeiras.
+
+|  |  |  |  |
+|:-:|:-:|:-:|:-:|
+| ![Great Galleon](images/utilities/vessel_182.png)<br>**1. Great Galleon** | ![Pirate Flagship](images/utilities/vessel_183.png)<br>**2. Pirate Flagship** | ![Ship Of The Line](images/utilities/vessel_184.png)<br>**3. Ship Of The Line** | ![Tea Clipper](images/utilities/vessel_185.png)<br>**4. Tea Clipper** |
+| ![River Steamer](images/utilities/vessel_186.png)<br>**5. River Steamer** | ![Copper Paddle Steamer](images/utilities/vessel_187.png)<br>**6. Copper Paddle Steamer** | ![Gear Galleon](images/utilities/vessel_188.png)<br>**7. Gear Galleon** | ![Verdigris Gear Galleon](images/utilities/vessel_189.png)<br>**8. Verdigris Gear Galleon** |
+| ![Longship](images/utilities/vessel_190.png)<br>**9. Longship** | ![Treasure Junk](images/utilities/vessel_191.png)<br>**10. Treasure Junk** | ![Grey Battleship](images/utilities/vessel_192.png)<br>**11. Grey Battleship** | ![Ocean Liner](images/utilities/vessel_193.png)<br>**12. Ocean Liner** |
+| ![Container Ship](images/utilities/vessel_194.png)<br>**13. Container Ship** | ![Fishing Trawler](images/utilities/vessel_195.png)<br>**14. Fishing Trawler** |  |  |
 
 ## Airship
 
@@ -31,10 +42,14 @@ Escolha primeiro o **Type** (os títulos abaixo) e depois o preset: os números 
 
 ## Steampunk Airship
 
+Nove tipos: zepelim blindado, casco duplo, iate, fortaleza voadora, galeão do céu, galeão com asas e sem gás, baleia, barquinho a vela e uma cidade inteira no ar. **Form**, **Width**, **Depth**, **Guns** e a seed funcionam como nos navios.
+
 |  |  |  |  |
 |:-:|:-:|:-:|:-:|
-| ![Ironclad Airship](images/utilities/26.png)<br>**1. Ironclad Airship** | ![Twin Hull Cruiser](images/utilities/27.png)<br>**2. Twin Hull Cruiser** | ![Sky Yacht](images/utilities/28.png)<br>**3. Sky Yacht** | ![Flying Fortress](images/utilities/29.png)<br>**4. Flying Fortress** |
-| ![Verdigris Ironclad](images/utilities/30.png)<br>**5. Verdigris Ironclad** |  |  |  |
+| ![Ironclad Airship](images/utilities/vessel_86.png)<br>**1. Ironclad Airship** | ![Twin Hull Cruiser](images/utilities/vessel_87.png)<br>**2. Twin Hull Cruiser** | ![Sky Yacht](images/utilities/vessel_88.png)<br>**3. Sky Yacht** | ![Flying Fortress](images/utilities/vessel_89.png)<br>**4. Flying Fortress** |
+| ![Verdigris Ironclad](images/utilities/vessel_90.png)<br>**5. Verdigris Ironclad** | ![Great Sky Galleon](images/utilities/vessel_172.png)<br>**6. Great Sky Galleon** | ![Pirate Sky Galleon](images/utilities/vessel_173.png)<br>**7. Pirate Sky Galleon** | ![Twin Bag Sky Galleon](images/utilities/vessel_174.png)<br>**8. Twin Bag Sky Galleon** |
+| ![Winged Galleon](images/utilities/vessel_175.png)<br>**9. Winged Galleon** | ![Golden Wings](images/utilities/vessel_176.png)<br>**10. Golden Wings** | ![Sky Whale](images/utilities/vessel_177.png)<br>**11. Sky Whale** | ![Sail Skiff](images/utilities/vessel_178.png)<br>**12. Sail Skiff** |
+| ![Verdigris Skiff](images/utilities/vessel_179.png)<br>**13. Verdigris Skiff** | ![Sky Town](images/utilities/vessel_180.png)<br>**14. Sky Town** | ![Verdigris Sky Town](images/utilities/vessel_181.png)<br>**15. Verdigris Sky Town** |  |
 
 ## Submarine
 
@@ -43,6 +58,15 @@ Escolha primeiro o **Type** (os títulos abaixo) e depois o preset: os números 
 | ![Explorer](images/utilities/31.png)<br>**1. Explorer** | ![Nautilus](images/utilities/32.png)<br>**2. Nautilus** | ![Mini Sub](images/utilities/33.png)<br>**3. Mini Sub** | ![Yellow Sub](images/utilities/34.png)<br>**4. Yellow Sub** |
 | ![Hunter](images/utilities/35.png)<br>**5. Hunter** | ![Deep Sea Lab](images/utilities/36.png)<br>**6. Deep Sea Lab** | ![Brass Leviathan](images/utilities/37.png)<br>**7. Brass Leviathan** | ![Verdigris Diver](images/utilities/38.png)<br>**8. Verdigris Diver** |
 | ![Rusty Wreck](images/utilities/39.png)<br>**9. Rusty Wreck** | ![Navy Patrol](images/utilities/40.png)<br>**10. Navy Patrol** | ![Royal Sub](images/utilities/41.png)<br>**11. Royal Sub** |  |
+
+## Great Submarine
+
+Sete tipos: submarino de pesquisa, náutilus de latão, peixe-diabo mecânico, tubarão de ferro, submarino da marinha, estação no fundo do mar e submarino de duas bolhas. Os cascos são ocos e secos por dentro.
+
+|  |  |  |  |
+|:-:|:-:|:-:|:-:|
+| ![Yellow Research Sub](images/utilities/vessel_196.png)<br>**1. Yellow Research Sub** | ![Great Nautilus](images/utilities/vessel_197.png)<br>**2. Great Nautilus** | ![Mechanical Angler](images/utilities/vessel_198.png)<br>**3. Mechanical Angler** | ![Iron Shark Sub](images/utilities/vessel_199.png)<br>**4. Iron Shark Sub** |
+| ![Navy Submarine](images/utilities/vessel_200.png)<br>**5. Navy Submarine** | ![Deep Sea Station](images/utilities/vessel_201.png)<br>**6. Deep Sea Station** | ![Twin Bubble Sub](images/utilities/vessel_202.png)<br>**7. Twin Bubble Sub** | ![Verdigris Nautilus](images/utilities/vessel_203.png)<br>**8. Verdigris Nautilus** |
 
 ## Spaceship
 
