@@ -25,7 +25,7 @@ Apartment towers, twin towers, hospital and hotel have a real inside: a stairwel
 
 The **Type** menu has 17 kinds of structures and 10 of utilities, each with its picture. Presets that are only another colour or ground plan of one in the list are left out; **All Presets** brings them back. The headings below still go by the finer groups.
 
-**Types:** [Storybook Houses](#storybook-houses) · [Grand Town Houses](#grand-town-houses) · [Stacked Cities](#stacked-cities) · [Great Castles](#great-castles) · [Great Monuments](#great-monuments) · [Big Vehicles](#big-vehicles) · [Great Bridges](#great-bridges) · [Public Buildings](#public-buildings) · [Skyscrapers](#skyscrapers) · [Modern Villas](#modern-villas) · [Houses Of The World](#houses-of-the-world) · [Churches, Palaces & Lighthouses](#churches-palaces--lighthouses) · [Great Steampunk](#great-steampunk) · [Cyberpunk Buildings](#cyberpunk-buildings) · [Walls, Arches & Pillars](#walls-arches--pillars) · [Layout & Flying](#layout--flying) · [Detailed Houses](#detailed-houses) · [Timber Houses](#timber-houses) · [Village Houses](#village-houses) · [Modern Houses](#modern-houses) · [European House](#european-house) · [Japanese Houses](#japanese-houses) · [Swiss Chalets](#swiss-chalets) · [Mediterranean Houses](#mediterranean-houses) · [Pueblo Houses](#pueblo-houses) · [Viking Longhouses](#viking-longhouses) · [Log Cabins](#log-cabins) · [Fairy House](#fairy-house) · [Mushroom House](#mushroom-house) · [Haunted House](#haunted-house) · [Pirate House](#pirate-house) · [Ship House](#ship-house) · [Magic Shrine](#magic-shrine) · [City Buildings](#city-buildings) · [Public Buildings](#public-buildings) · [Steampunk Buildings](#steampunk-buildings) · [Airship Platform](#airship-platform) · [Apartments & Towers](#apartments--towers) · [Town Houses (Row)](#town-houses-row) · [Corner Buildings](#corner-buildings) · [Favela](#favela) · [Tower](#tower) · [Grand Tower](#grand-tower) · [Lighthouse](#lighthouse) · [Church](#church) · [Cathedral](#cathedral) · [Lamp Posts & Power Lines](#lamp-posts--power-lines)
+**Types:** [Storybook Houses](#storybook-houses) · [Grand Town Houses](#grand-town-houses) · [Stacked Cities](#stacked-cities) · [Great Castles](#great-castles) · [Great Monuments](#great-monuments) · [Rooms Inside](#rooms-inside) · [Big Vehicles](#big-vehicles) · [Great Bridges](#great-bridges) · [Public Buildings](#public-buildings) · [Skyscrapers](#skyscrapers) · [Modern Villas](#modern-villas) · [Houses Of The World](#houses-of-the-world) · [Churches, Palaces & Lighthouses](#churches-palaces--lighthouses) · [Great Steampunk](#great-steampunk) · [Cyberpunk Buildings](#cyberpunk-buildings) · [Walls, Arches & Pillars](#walls-arches--pillars) · [Layout & Flying](#layout--flying) · [Detailed Houses](#detailed-houses) · [Timber Houses](#timber-houses) · [Village Houses](#village-houses) · [Modern Houses](#modern-houses) · [European House](#european-house) · [Japanese Houses](#japanese-houses) · [Swiss Chalets](#swiss-chalets) · [Mediterranean Houses](#mediterranean-houses) · [Pueblo Houses](#pueblo-houses) · [Viking Longhouses](#viking-longhouses) · [Log Cabins](#log-cabins) · [Fairy House](#fairy-house) · [Mushroom House](#mushroom-house) · [Haunted House](#haunted-house) · [Pirate House](#pirate-house) · [Ship House](#ship-house) · [Magic Shrine](#magic-shrine) · [City Buildings](#city-buildings) · [Public Buildings](#public-buildings) · [Steampunk Buildings](#steampunk-buildings) · [Airship Platform](#airship-platform) · [Apartments & Towers](#apartments--towers) · [Town Houses (Row)](#town-houses-row) · [Corner Buildings](#corner-buildings) · [Favela](#favela) · [Tower](#tower) · [Grand Tower](#grand-tower) · [Lighthouse](#lighthouse) · [Church](#church) · [Cathedral](#cathedral) · [Lamp Posts & Power Lines](#lamp-posts--power-lines)
 
 ### Every click another house
 
@@ -159,6 +159,19 @@ For Great Castles, Great Steampunk and Cyberpunk Buildings (only **Variety** for
 ![All big vehicles](images/features/big-vehicles.png)
 
 11 presets on 9 models, in the menu **Vehicles & Cranes**. **Length** scales the whole vehicle, so the same car can be a prop or a giant. The train has **Cars And Engine**, the crane **Arm** and **Height**.
+
+## Rooms Inside
+
+![Ships, airships and submarines cut open](images/features/rooms-ships.png)
+
+![Castles, houses and towers cut open](images/features/rooms-buildings.png)
+
+The checkbox **Rooms Inside** is there for every build with closed floors. It adds walls or bulkheads with doors, ladders between the floors, a hatch to the open deck of a ship, and furniture.
+
+- **Kind Of Rooms**: *By The Building* picks what suits: cargo hold, gun deck, bunk rooms and captain's cabin in sailing ships; engine rooms, clinic and control room in steel ships; torpedo room in submarines; throne room, halls, barracks, prison and cellar in castles; offices in skyscrapers. Any other set can be chosen.
+- **Room Length** (6 to 30): how long a room may get before a wall goes in.
+- The outside does not change. Very big castles take some seconds longer.
+- The new rooms (Bunk Room, Cargo Hold, Gun Deck, Engine Room, Torpedo Room) are in **Furnish Room** too.
 
 ## Great Monuments
 
