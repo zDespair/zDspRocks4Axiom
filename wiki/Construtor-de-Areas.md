@@ -157,6 +157,7 @@ Salas e corredores embaixo da área. Dá para chegar a todas as salas, e uma esc
 
 ![Uma dungeon no chão e uma no ar](images/features/dungeon-places.png)
 
+- **Tamanho**: até 400 de largura, 400 de comprimento e 250 de altura, com túneis de até 30 do meio até a parede. Salões grandes ganham reentrâncias e saliências nas paredes e estalactites mais longas e grossas. Os maiores levam de 5 a 20 segundos. No subsolo a caverna precisa da altura dela em rocha embaixo de você; onde o mundo não tem profundidade, ela vai para cima.
 - **Place**: **Under The Ground** (embaixo da terra), **On The Ground** (uma construção com ameias, janelas com grades e portão) ou **In The Air** (a mesma sobre rocha flutuante, com uma torre de escada até o chão). **Height** define a altura do voo.
 - **See Inside**: a prévia fica sem teto, e a dungeon subterrânea aparece acima do chão. Ela é sempre colocada inteira e na altura real.
 - **Depth**: terra entre o ponto mais baixo da área e o primeiro teto. **Levels**: até 5 andares, um sobre o outro.
@@ -181,7 +182,7 @@ Abre o buraco e cria uma casca de pedra ao redor. **Um clique** é uma caverna. 
 - **Water**: um lago de água, lava, gelo ou neve fofa, com quedas pelas paredes.
 - **Inside**: estalactites, cristais, plantas e vida, blocos que brilham e coisas deixadas lá: mina velha, ruínas, ossos gigantes, tesouro, santuário ou acampamento.
 - **Blocks**: seus próprios blocos para paredes, chão, teto, estalactites, cristais e luzes, até quatro de cada.
-- **Gates**: até 12 portões em volta da caverna, sempre simétricos: 2 ficam de frente um para o outro, 3 fazem um triângulo, 4 ficam nos cantos. Escolha largura (até 41), altura (até 50), estilo (arco aberto, grade, grade levantada, portas grandes), pedras e giro. A passagem atrás termina depois de alguns blocos ou sobe até a superfície.
+- **Gates**: até 12 portões em volta da caverna, sempre simétricos: 2 ficam de frente um para o outro, 3 fazem um triângulo, 4 ficam nos cantos. Escolha largura (até 81), altura (até 100), estilo (arco aberto, grade, grade levantada, portas grandes), pedras e giro. A passagem atrás termina depois de alguns blocos ou sobe até a superfície.
 - **Dragon's Gold** (em Things Left There e nos presets Dragon's Lair): ouro amontoado nos cantos ou pelo chão todo, com gemas, tesouros grandes e marcas de garra. Dá para adicionar um ninho com ovos e um dragão dormindo.
 
 ![Covil de dragão, portas grandes, grade levantada e uma caverna com quatro portões](images/features/cave-gates.png)
