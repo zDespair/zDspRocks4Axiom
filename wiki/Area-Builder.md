@@ -166,6 +166,22 @@ Rooms and corridors under the area. Every room can be reached, and a spiral stai
 
 It needs at least 25 blocks in both directions.
 
+## Cave
+
+![The 34 kinds of cave, cut open](images/features/caves.png)
+
+Digs the hole and puts a shell of rock round it. **One click** is one cave. **More clicks** make a chamber on every point, with tunnels from one to the next; the arrows move the points, also up and down.
+
+- **Cave**: 34 presets, from a plain stone cave to crystals, lava, ice, ruins, a dragon's gold or a garden under a hole in the roof. Each one sets everything below, and all of it can be changed.
+- **Place**: **Under The Ground** hollows out the rock below you, with **Rock Above** its roof. **On The Clicked Block** puts a hill with the cave in it there, for flat worlds or the air. Where the world is not deep enough, it goes on top by itself.
+- **See Inside**: the preview is drawn without the upper half, and a cave under the ground is shown above it. It is always placed whole and at its real height.
+- **Shape**: 9 shapes, width and length up to 200 and height up to 120. **Side Tunnels**, **Tunnel Width** and **Roughness** change it further.
+- **Shell**: thickness of the rock round the hole, 0 to 16. It keeps out water, sand and other caves. 0 only digs.
+- **Ways In**: a tunnel to the outside, from the side you choose, and a hole in the roof.
+- **Water**: a lake of water, lava, ice or powder snow, with falls down the walls.
+- **Inside**: dripstones, crystals, plants and life, glowing blocks, and things left there: an old mine, ruins, giant bones, treasure, a shrine or a camp.
+- **Blocks**: your own blocks for walls, floor, roof, dripstones, crystals and lights, up to four of each.
+
 ## Theme Park
 
 Each ride is also available on its own: **Theme Park Rides** in [Utilities](Building-Utilities).
