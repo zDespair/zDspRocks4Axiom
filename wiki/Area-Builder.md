@@ -97,11 +97,16 @@ A style of its own in the **Style** list, below the normal **European Town**. Ro
 
 ![High-rise cities](images/features/cities.png)
 
+![The new towers, river and bridges](images/features/new-cities.png)
+
 Click about 250 x 250 blocks. The city stands on one level, every block is filled with towers cut to their plot, and road viaducts, trains and bridges go over the streets and through the towers in tunnels.
 
 - **City**: Modern, Art Deco, Steampunk, Cyberpunk, Old Brick, Green Future, Concrete, Stacked Old City and Oriental, each with its own towers, piers, trains, bridges and lamps. The **Tall & Chaotic** ones are up to 240 blocks high, with towers on the roofs of other towers and ways one over the other.
 - **Tower Height**, **Chaos**, **Block Size**, **Street Width**: the shape of the city. **Chaos** 0 = orderly and highest in the middle.
 - **Rooms Inside**: walls, stairs and furniture. Needs many more blocks.
+- **River With Great Bridges**: one street becomes a river with ships, and every street that meets it gets a great bridge at road level. Needs a city about 210 blocks wide.
+- **Public Buildings** (0 to 8): stadium, opera house, school, market hall, conservatory, bank and fire station, as many as there is room for.
+- **Building Sites** (0 to 6): houses still being built, with a tower crane.
 - **Road Viaducts**, **Train Lines**, **Height**, **Bends**: what runs up high. Every train line gets a train and, where there is room, a station with a lift tower.
 - **Through The Towers**: off = the viaducts stay over the streets.
 - **Bridges Between Towers**, **Traffic**, **In The Air** (airships over the steampunk city, flying cars over the cyberpunk one).

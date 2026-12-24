@@ -97,11 +97,16 @@ Se couberem poucas casas, clique uma área maior ou diminua o **Block Size**. Um
 
 ![Cidades altas](images/features/cities.png)
 
+![As torres, o rio e as pontes novas](images/features/new-cities.png)
+
 Clique uma área de uns 250 x 250 blocos. A cidade fica em um nível só, cada quarteirão é preenchido com torres cortadas para o lote, e viadutos, trens e passarelas passam por cima das ruas e por dentro das torres, em túneis.
 
 - **City**: Modern, Art Deco, Steampunk, Cyberpunk, Old Brick, Green Future, Concrete, Stacked Old City e Oriental, cada uma com suas torres, pilares, trens, passarelas e postes. As **Tall & Chaotic** têm até 240 blocos de altura, com torres em cima de torres e viadutos uns sobre os outros.
 - **Tower Height**, **Chaos**, **Block Size**, **Street Width**: a forma da cidade. **Chaos** 0 = organizada e mais alta no centro.
 - **Rooms Inside**: paredes, escadas e móveis. Usa muito mais blocos.
+- **River With Great Bridges**: uma rua vira um rio com navios, e cada rua que o cruza ganha uma ponte grande no nível da rua. Precisa de uma cidade com uns 210 blocos de largura.
+- **Public Buildings** (0 a 8): estádio, ópera, escola, mercado, estufa, banco e bombeiros, conforme o espaço.
+- **Building Sites** (0 a 6): prédios ainda em obra, com guindaste.
 - **Road Viaducts**, **Train Lines**, **Height**, **Bends**: o que passa no alto. Cada linha tem um trem e, onde couber, uma estação com torre de elevador.
 - **Through The Towers**: desligado = os viadutos ficam sobre as ruas.
 - **Bridges Between Towers**, **Traffic**, **In The Air** (dirigíveis na steampunk, carros voadores na cyberpunk).
