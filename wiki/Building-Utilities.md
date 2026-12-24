@@ -10,7 +10,11 @@ Pick the **Type** first (the titles below), then the preset: the numbers are the
 
 **Harbor & Village Parts** has the cranes, container ship, warehouse, rowing boat, well, fountain and field used by the Area Builder. The seed changes the size and colours of the ship, containers, crane and field.
 
-**Types:** [Ship](#ship) · [Great Ship](#great-ship) · [Airship](#airship) · [Steampunk Airship](#steampunk-airship) · [Submarine](#submarine) · [Great Submarine](#great-submarine) · [Spaceship](#spaceship) · [Road Vehicle](#road-vehicle) · [Theme Park Rides](#theme-park-rides) · [Harbor & Village Parts](#harbor--village-parts) · [Bridge](#bridge) · [Billboard / Sign](#billboard--sign) · [Maze](#maze)
+**Fair, Camp & Farm Pieces** has the 65 things the [Ready Scenes](Area-Builder#ready-scene) are made of, one at a time: **Wood** and two **Colours**; **Size** for the round and ridge tents and the pavilion.
+
+**Sea Floor Pieces** has 26 things of the [Sea Floor](Area-Builder#sea-floor), with **Size** and colours. **Under Water** on: the blocks hold water. Off: for land, with concrete instead of corals.
+
+**Types:** [Ship](#ship) · [Great Ship](#great-ship) · [Airship](#airship) · [Steampunk Airship](#steampunk-airship) · [Submarine](#submarine) · [Great Submarine](#great-submarine) · [Spaceship](#spaceship) · [Road Vehicle](#road-vehicle) · [Theme Park Rides](#theme-park-rides) · [Harbor & Village Parts](#harbor--village-parts) · [Fair, Camp & Farm Pieces](#fair-camp--farm-pieces) · [Sea Floor Pieces](#sea-floor-pieces) · [Bridge](#bridge) · [Billboard / Sign](#billboard--sign) · [Maze](#maze)
 
 ## Ship
 
@@ -115,6 +119,40 @@ Sixteen kinds of ship: freighters, cruisers, fighters, saucers, battleships, cor
 | ![Gantry Crane](images/utilities/82.png)<br>**1. Gantry Crane** | ![Container Ship](images/utilities/83.png)<br>**2. Container Ship** | ![Container Stack](images/utilities/84.png)<br>**3. Container Stack** | ![Port Warehouse](images/utilities/85.png)<br>**4. Port Warehouse** |
 | ![Harbor Crane](images/utilities/86.png)<br>**5. Harbor Crane** | ![Steampunk Crane](images/utilities/87.png)<br>**6. Steampunk Crane** | ![Rowing Boat](images/utilities/88.png)<br>**7. Rowing Boat** | ![Fish Rack](images/utilities/89.png)<br>**8. Fish Rack** |
 | ![Village Well](images/utilities/90.png)<br>**9. Village Well** | ![Fountain](images/utilities/91.png)<br>**10. Fountain** | ![Crop Field](images/utilities/92.png)<br>**11. Crop Field** |  |
+
+## Fair, Camp & Farm Pieces
+
+|  |  |  |  |
+|:-:|:-:|:-:|:-:|
+| ![Market Stall](images/utilities/kit_0.png)<br>**1. Market Stall** | ![Long Market Stall](images/utilities/kit_1.png)<br>**2. Long Market Stall** | ![Striped Round Tent](images/utilities/kit_2.png)<br>**3. Striped Round Tent** | ![Small Ridge Tent](images/utilities/kit_3.png)<br>**4. Small Ridge Tent** |
+| ![Log Frame Tent](images/utilities/kit_4.png)<br>**5. Log Frame Tent** | ![Camping Tent](images/utilities/kit_5.png)<br>**6. Camping Tent** | ![Army Tent](images/utilities/kit_6.png)<br>**7. Army Tent** | ![Desert Tent](images/utilities/kit_7.png)<br>**8. Desert Tent** |
+| ![Pavilion](images/utilities/kit_8.png)<br>**9. Pavilion** | ![Stage](images/utilities/kit_9.png)<br>**10. Stage** | ![Tilt Yard](images/utilities/kit_10.png)<br>**11. Tilt Yard** | ![Spectators' Stand](images/utilities/kit_11.png)<br>**12. Spectators' Stand** |
+| ![Archery Range](images/utilities/kit_12.png)<br>**13. Archery Range** | ![Hay Cart](images/utilities/kit_13.png)<br>**14. Hay Cart** | ![Covered Wagon](images/utilities/kit_14.png)<br>**15. Covered Wagon** | ![Maypole](images/utilities/kit_15.png)<br>**16. Maypole** |
+| ![Bonfire](images/utilities/kit_16.png)<br>**17. Bonfire** | ![Fire Pit With Logs](images/utilities/kit_17.png)<br>**18. Fire Pit With Logs** | ![Cooking Fire](images/utilities/kit_18.png)<br>**19. Cooking Fire** | ![Picnic Table](images/utilities/kit_19.png)<br>**20. Picnic Table** |
+| ![Feast Table](images/utilities/kit_20.png)<br>**21. Feast Table** | ![Crates & Barrels](images/utilities/kit_21.png)<br>**22. Crates & Barrels** | ![Wood Pile](images/utilities/kit_22.png)<br>**23. Wood Pile** | ![Hay Bales](images/utilities/kit_23.png)<br>**24. Hay Bales** |
+| ![Wooden Lookout](images/utilities/kit_24.png)<br>**25. Wooden Lookout** | ![Canoe Rack](images/utilities/kit_25.png)<br>**26. Canoe Rack** | ![Totem Pole](images/utilities/kit_26.png)<br>**27. Totem Pole** | ![Barn](images/utilities/kit_27.png)<br>**28. Barn** |
+| ![Silo](images/utilities/kit_28.png)<br>**29. Silo** | ![Wind Pump](images/utilities/kit_29.png)<br>**30. Wind Pump** | ![Chicken Coop](images/utilities/kit_30.png)<br>**31. Chicken Coop** | ![Greenhouse](images/utilities/kit_31.png)<br>**32. Greenhouse** |
+| ![Empty Pen With Shelter](images/utilities/kit_32.png)<br>**33. Empty Pen With Shelter** | ![Scarecrow](images/utilities/kit_33.png)<br>**34. Scarecrow** | ![Beehives](images/utilities/kit_34.png)<br>**35. Beehives** | ![Roofed Well](images/utilities/kit_35.png)<br>**36. Roofed Well** |
+| ![Catapult](images/utilities/kit_36.png)<br>**37. Catapult** | ![Weapon Rack](images/utilities/kit_37.png)<br>**38. Weapon Rack** | ![Entrance Arch](images/utilities/kit_38.png)<br>**39. Entrance Arch** | ![Park Bench](images/utilities/kit_39.png)<br>**40. Park Bench** |
+| ![Flower Bed](images/utilities/kit_40.png)<br>**41. Flower Bed** | ![Parasol & Loungers](images/utilities/kit_41.png)<br>**42. Parasol & Loungers** | ![Beach Bar](images/utilities/kit_42.png)<br>**43. Beach Bar** | ![Lifeguard Tower](images/utilities/kit_43.png)<br>**44. Lifeguard Tower** |
+| ![Beach Hut](images/utilities/kit_44.png)<br>**45. Beach Hut** | ![Swimming Pool](images/utilities/kit_45.png)<br>**46. Swimming Pool** | ![Mine Head](images/utilities/kit_46.png)<br>**47. Mine Head** | ![Miners' Shed](images/utilities/kit_47.png)<br>**48. Miners' Shed** |
+| ![Ore Pile](images/utilities/kit_48.png)<br>**49. Ore Pile** | ![Sawmill Shed](images/utilities/kit_49.png)<br>**50. Sawmill Shed** | ![Log Pile](images/utilities/kit_50.png)<br>**51. Log Pile** | ![Plank Stack](images/utilities/kit_51.png)<br>**52. Plank Stack** |
+| ![Great Pumpkin](images/utilities/kit_52.png)<br>**53. Great Pumpkin** | ![Hay Maze](images/utilities/kit_53.png)<br>**54. Hay Maze** | ![Christmas Tree](images/utilities/kit_54.png)<br>**55. Christmas Tree** | ![Ice Rink](images/utilities/kit_55.png)<br>**56. Ice Rink** |
+| ![Red Gate (Torii)](images/utilities/kit_56.png)<br>**57. Red Gate (Torii)** | ![Paper Lanterns](images/utilities/kit_57.png)<br>**58. Paper Lanterns** | ![Wedding Aisle](images/utilities/kit_58.png)<br>**59. Wedding Aisle** | ![Gazebo](images/utilities/kit_59.png)<br>**60. Gazebo** |
+| ![Flag Pole](images/utilities/kit_60.png)<br>**61. Flag Pole** | ![Round Fountain](images/utilities/kit_61.png)<br>**62. Round Fountain** | ![Grape Press](images/utilities/kit_62.png)<br>**63. Grape Press** | ![Barrel Rack](images/utilities/kit_63.png)<br>**64. Barrel Rack** |
+| ![Garden Pond](images/utilities/kit_64.png)<br>**65. Garden Pond** |  |  |  |
+
+## Sea Floor Pieces
+
+|  |  |  |  |
+|:-:|:-:|:-:|:-:|
+| ![Brain Coral](images/utilities/sea_0.png)<br>**1. Brain Coral** | ![Branching Coral](images/utilities/sea_1.png)<br>**2. Branching Coral** | ![Table Coral](images/utilities/sea_2.png)<br>**3. Table Coral** | ![Tube Coral](images/utilities/sea_3.png)<br>**4. Tube Coral** |
+| ![Fan Coral](images/utilities/sea_4.png)<br>**5. Fan Coral** | ![Barrel Sponge](images/utilities/sea_5.png)<br>**6. Barrel Sponge** | ![Anemone](images/utilities/sea_6.png)<br>**7. Anemone** | ![Giant Kelp](images/utilities/sea_7.png)<br>**8. Giant Kelp** |
+| ![Overgrown Boulder](images/utilities/sea_8.png)<br>**9. Overgrown Boulder** | ![Rock Pillar](images/utilities/sea_9.png)<br>**10. Rock Pillar** | ![Rock Arch](images/utilities/sea_10.png)<br>**11. Rock Arch** | ![Giant Clam](images/utilities/sea_11.png)<br>**12. Giant Clam** |
+| ![Horn Shell](images/utilities/sea_12.png)<br>**13. Horn Shell** | ![Starfish](images/utilities/sea_13.png)<br>**14. Starfish** | ![Giant Skeleton](images/utilities/sea_14.png)<br>**15. Giant Skeleton** | ![Hot Vent](images/utilities/sea_15.png)<br>**16. Hot Vent** |
+| ![Ice Spike](images/utilities/sea_16.png)<br>**17. Ice Spike** | ![Anchor](images/utilities/sea_17.png)<br>**18. Anchor** | ![Treasure Chest](images/utilities/sea_18.png)<br>**19. Treasure Chest** | ![Drowned Temple](images/utilities/sea_19.png)<br>**20. Drowned Temple** |
+| ![Row Of Arches](images/utilities/sea_20.png)<br>**21. Row Of Arches** | ![Ring Of Columns](images/utilities/sea_21.png)<br>**22. Ring Of Columns** | ![Broken Tower](images/utilities/sea_22.png)<br>**23. Broken Tower** | ![Sunken Dome](images/utilities/sea_23.png)<br>**24. Sunken Dome** |
+| ![Sunken Spire](images/utilities/sea_24.png)<br>**25. Sunken Spire** | ![Shipwreck](images/utilities/sea_25.png)<br>**26. Shipwreck** |  |  |
 
 ## Bridge
 
