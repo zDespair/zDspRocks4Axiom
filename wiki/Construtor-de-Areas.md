@@ -315,6 +315,52 @@ Tira os telhados de uma construção pronta e põe outros. Cada torre e cada ala
 
 Deixa a construção mais comprida, larga ou alta sem deformar: repete trechos inteiros com janelas e andares inteiros. **Repeat Another Part** tenta outro trecho quando pegou o errado.
 
+## Mobiliar a construção inteira (Furnish A Build)
+
+![Duas construções antes e depois, cortadas](images/features/furnish-all.png)
+
+Clique dois cantos em volta de uma construção pronta e todos os cômodos fechados são mobiliados de uma vez. Ele acha os andares, decide o que é cada cômodo e mobilia; a linha de status diz o que saiu.
+
+- **What It Is**: descobre pelos blocos, ou você escolhe: casa, castelo, navio, submarino, steampunk, casa moderna, escritórios.
+- **Furniture**, **Wood**, **How Much**: o estilo de todos os cômodos.
+- **Walls In Long Halls** divide um andar que é um salão só, com portas. **Length Of A Room** define o tamanho.
+- **Ladders Between Floors**: só onde ainda não há escada.
+- Cômodos que já têm móveis ficam como estão.
+
+## Assentar no terreno (Settle Into The Land)
+
+![Construções antes e depois](images/features/settle.png)
+
+Para construção que flutua, afunda no morro ou parece só largada ali. Clique dois cantos perto dela; o terreno em volta é lido sozinho.
+
+- **Foundation**: base de pedra, blocos da própria parede, só terra, estacas de madeira ou nada.
+- **Reach**: até onde o chão muda. Terra que entrou nos cômodos é retirada.
+- **Earth Against The Walls**: quanto da base o barranco cobre.
+- **Path From The Doors**: seis tipos de caminho, com meio degrau na subida e lanternas. Sem porta, procura um portão.
+- **Bushes & Flowers**, **Stones**: arbusto nunca fica na frente de janela ou porta.
+
+## Detalhar uma parede (Detail A Wall)
+
+![Uma parede lisa em seis estilos](images/features/detail-wall.png)
+
+Clique o canto de baixo de uma parede lisa e depois o canto de cima oposto. Só ela muda; portas e janelas que já existem ficam.
+
+- **Style**: qualquer um dos 61. **Keep The Blocks Of The Wall** usa só os detalhes do estilo.
+- **Columns**, **Bands Between Floors**, **Sills & Lintels**, **Balconies**: como no estilo, com ou sem.
+- **Corners**, **Base**, **Cornice**: cantos, rodapé e topo que saem um bloco.
+- Em parede grossa o vidro fica um bloco para dentro.
+
+## Em obras (Under Construction)
+
+![Construções prontas e em obras](images/features/works.png)
+
+Volta uma construção pronta para quando estava sendo feita. O desfazer traz a pronta de volta.
+
+- **How Far It Is**: até onde as paredes foram. **Frame Of The Rest** mostra a estrutura do que falta.
+- **Stages Round It**: andaimes de madeira, aço, bambu ou scaffolding, com escadas. Em prédio alto também ficam pendurados nos andares novos.
+- **Crane**: guindaste de torre em cinco cores ou de madeira com roda, até três.
+- **Piles Of Material**, **Fence**, **Trodden Ground**: o canteiro.
+
 ## Jardins e praças (Garden / Square)
 
 ![Os 13 jardins e praças](images/features/gardens.png)

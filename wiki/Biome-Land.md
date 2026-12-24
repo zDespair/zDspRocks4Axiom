@@ -38,7 +38,7 @@ Plains, Forest Hills, Pine Highlands, Birch Hills, Dark Forest, Jungle Hills, Au
 
 ![Great Lands inside one outline](images/features/land-great.png)
 
-All 114 [Great Lands](Terrain) can be a region too: **Add Plains**, **Add Real Places** and **Add Fantasy Lands**, each with pictures.
+All 153 [Great Lands](Terrain) can be a region too: **Add Plains**, **Add Ready To Build**, **Add Real Places** and **Add Fantasy Lands**, each with pictures.
 
 - The height fits by itself: the land follows the ground at its border, is made as tall as the world and the size of the region allow, and canyons are dug in.
 - **Height Of This Region** makes it lower or taller. Lands with water level their shore.

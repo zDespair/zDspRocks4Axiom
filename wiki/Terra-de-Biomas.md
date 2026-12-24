@@ -38,7 +38,7 @@ Planície, colinas de floresta, terras altas de pinheiro, colinas de bétula, fl
 
 ![Great Lands dentro de um só contorno](images/features/land-great.png)
 
-As 114 [Great Lands](Terrenos) também podem ser regiões: **Add Plains**, **Add Real Places** e **Add Fantasy Lands**, todas com miniaturas.
+As 153 [Great Lands](Terrenos) também podem ser regiões: **Add Plains**, **Add Ready To Build**, **Add Real Places** e **Add Fantasy Lands**, todas com miniaturas.
 
 - A altura se ajusta sozinha: o terreno acompanha o chão na borda, fica tão alto quanto o mundo e o tamanho da região permitem, e os cânions são cavados.
 - **Height Of This Region** deixa mais baixo ou mais alto. Terrenos com água nivelam a própria margem.

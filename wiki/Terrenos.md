@@ -37,7 +37,7 @@ North é o norte do mundo (z menor). A Rotation em Placement gira a peça pronta
 
 ## Great Lands
 
-114 paisagens inteiras: 52 de lugares reais, 29 de fantasia e 33 planícies. São as primeiras do menu de presets. Foram desenhadas para Size 256 (funciona de 96 a 512). Nos terrenos de mar, a água fica no nível do chão clicado; os do céu têm **Float Height**.
+153 paisagens inteiras: 69 de lugares reais, 37 de fantasia, 33 planícies e 14 prontas para construir em cima. São as primeiras do menu de presets. Foram desenhadas para Size 256 (funciona de 96 a 512). Nos terrenos de mar, a água fica no nível do chão clicado; os do céu têm **Float Height**.
 
 - **Land** troca só a forma e mantém seus blocos, árvores e plantas, então dá para misturar forma e visual. O menu de presets troca tudo.
 - **Facets**, **Facet Size** e **Facet Height**: como os paredões são talhados, de lisos a colunas altas. **Overhangs** e **Ledges** fazem a rocha sair da parede.
@@ -110,6 +110,40 @@ Paisagens orientais; no menu elas também ficam nos seus próprios grupos.
 | ![Yellow Mountains](images/terrain/land108.png)<br>**108. Yellow Mountains**<br>Huangshan, China | ![Wuyi Red Cliffs](images/terrain/land109.png)<br>**109. Wuyi Red Cliffs**<br>Nine Bend River, China | ![Rice Valley Between Giants](images/terrain/land110.png)<br>**110. Rice Valley Between Giants**<br>Terraced fields among huge mossy rocks |
 | ![Golden Tree Peaks](images/terrain/land111.png)<br>**111. Golden Tree Peaks**<br>Grey rock walls, moss and yellow cloud trees | ![Cherry Island Lake](images/terrain/land112.png)<br>**112. Cherry Island Lake**<br>Steep islets with old cherries in still water | ![Red Pine Gorge](images/terrain/land113.png)<br>**113. Red Pine Gorge**<br>A deep river gorge under red pines |
 | ![Cloud Pine Plain](images/terrain/land114.png)<br>**114. Cloud Pine Plain**<br>Moss, low pines and round pools |  |  |
+
+
+### Prontos para construir
+
+14 terrenos feitos para receber uma construção: chão plano e sem árvores onde vai a vila, o castelo ou o porto, com a paisagem em volta. O portão, a passagem do rio, a estrada e as rampas já estão lá.
+
+|  |  |  |
+|:-:|:-:|:-:|
+| ![Castle Hill](images/terrain/land115.png)<br>**115. Castle Hill**<br>A level top in the bend of a river, one road winding up | ![River Loop Town](images/terrain/land116.png)<br>**116. River Loop Town**<br>Flat ground inside a loop of the river, hills across the water | ![River Island](images/terrain/land117.png)<br>**117. River Island**<br>One river parts round a long level island |
+| ![Sheltered Harbour](images/terrain/land118.png)<br>**118. Sheltered Harbour**<br>A round bay between two headlands, a level quay all along it | ![Lake Shore Town](images/terrain/land119.png)<br>**119. Lake Shore Town**<br>A level meadow between a lake and high mountains | ![Cliff Shelf City](images/terrain/land120.png)<br>**120. Cliff Shelf City**<br>A broad ledge half way up a great wall, a river far below |
+| ![Mountain Pass](images/terrain/land121.png)<br>**121. Mountain Pass**<br>A road over the saddle between two peaks, narrow enough for a gate | ![Twin Headlands](images/terrain/land122.png)<br>**122. Twin Headlands**<br>Two level heights with the sea between them, made for a bridge | ![Stepped City Hill](images/terrain/land123.png)<br>**123. Stepped City Hill**<br>Five wide levels one above the other, joined by ramps |
+| ![Battle Valley](images/terrain/land124.png)<br>**124. Battle Valley**<br>Two equal bases, a river between them, three ways across | ![Crater City](images/terrain/land125.png)<br>**125. Crater City**<br>A ring of mountains round flat ground, one gate through the wall | ![Waterfall Hollow](images/terrain/land126.png)<br>**126. Waterfall Hollow**<br>Level ground under a half ring of cliffs with five falls |
+| ![Plateau Plots](images/terrain/land127.png)<br>**127. Plateau Plots**<br>Level pieces of land at many heights with green clefts between | ![Old Quarry](images/terrain/land128.png)<br>**128. Old Quarry**<br>Benches cut down into pale stone, a haul road and a green pool |   |
+
+### Mais lugares reais
+
+|  |  |  |
+|:-:|:-:|:-:|
+| ![Santorini](images/terrain/land129.png)<br>**129. Santorini**<br>Greece | ![Cinque Terre](images/terrain/land130.png)<br>**130. Cinque Terre**<br>Liguria, Italy | ![Meteora](images/terrain/land131.png)<br>**131. Meteora**<br>Thessaly, Greece |
+| ![Mont Saint-Michel Bay](images/terrain/land132.png)<br>**132. Mont Saint-Michel Bay**<br>Normandy, France | ![Guanabara Bay](images/terrain/land133.png)<br>**133. Guanabara Bay**<br>Rio de Janeiro, Brazil | ![Lofoten Islands](images/terrain/land134.png)<br>**134. Lofoten Islands**<br>Norway |
+| ![Nile Valley](images/terrain/land135.png)<br>**135. Nile Valley**<br>Upper Egypt | ![Huacachina Oasis](images/terrain/land136.png)<br>**136. Huacachina Oasis**<br>Peru | ![Loch and Castle Point](images/terrain/land137.png)<br>**137. Loch and Castle Point**<br>Scottish Highlands |
+| ![Lake Bled](images/terrain/land138.png)<br>**138. Lake Bled**<br>Slovenia | ![Machu Picchu Ridge](images/terrain/land139.png)<br>**139. Machu Picchu Ridge**<br>Andes, Peru | ![Petra Basin](images/terrain/land140.png)<br>**140. Petra Basin**<br>Jordan |
+| ![Douro Vineyards](images/terrain/land141.png)<br>**141. Douro Vineyards**<br>Portugal | ![Redwood Forest](images/terrain/land142.png)<br>**142. Redwood Forest**<br>California, USA | ![Black Forest Hills](images/terrain/land143.png)<br>**143. Black Forest Hills**<br>Germany |
+| ![Finnish Lakeland](images/terrain/land144.png)<br>**144. Finnish Lakeland**<br>Finland | ![Sundarbans Mangroves](images/terrain/land145.png)<br>**145. Sundarbans Mangroves**<br>Bangladesh and India |   |
+
+### Mais fantasia
+
+**Cloud Ground** tem topos planos para uma cidade no céu. **Drained Sea Floor** vem sem água, para você encher.
+
+|  |  |  |
+|:-:|:-:|:-:|
+| ![End Isles](images/terrain/land146.png)<br>**146. End Isles**<br>Pale islands over nothing, purple stalks on them | ![Haunted Marsh](images/terrain/land147.png)<br>**147. Haunted Marsh**<br>Black water, dead trees and roots that lean over it | ![Land Of Great Roots](images/terrain/land148.png)<br>**148. Land Of Great Roots**<br>Roots as thick as houses arch over a green floor |
+| ![Fallen Star Crater](images/terrain/land149.png)<br>**149. Fallen Star Crater**<br>A burnt bowl with a shard of light in the middle | ![Cloud Ground](images/terrain/land150.png)<br>**150. Cloud Ground**<br>Heaps of cloud with level tops, ready for a city in the sky | ![Broken Plate](images/terrain/land151.png)<br>**151. Broken Plate**<br>Flat land cracked into pieces that sank to different depths |
+| ![Soul Sand Valley](images/terrain/land152.png)<br>**152. Soul Sand Valley**<br>Blue dusk, long dunes and bare ribs of rock | ![Drained Sea Floor](images/terrain/land153.png)<br>**153. Drained Sea Floor**<br>Sand ripples, coral heads and stone tables where the sea was |   |
 
 
 ## Canyons & Mesas

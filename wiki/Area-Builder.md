@@ -314,6 +314,52 @@ Takes the roofs off a build that stands there and puts on others. Every tower an
 
 Makes a build longer, wider or taller without scaling it: whole bays with their windows and whole floors are repeated. **Repeat Another Part** tries other places when the wrong one was taken.
 
+## Furnish A Build
+
+![Two builds before and after, cut open](images/features/furnish-all.png)
+
+Click two corners round a finished build and every closed room is furnished at once. It finds the floors, decides what each room is and fills it; the status line says which rooms came out.
+
+- **What It Is**: found out by the blocks, or chosen: house, castle, ship, submarine, steampunk, modern house, offices.
+- **Furniture**, **Wood**, **How Much**: the look of all rooms.
+- **Walls In Long Halls** divides a floor that is one long room, with doors. **Length Of A Room** sets how often.
+- **Ladders Between Floors**: only where no stairs go up yet.
+- Rooms that have furniture already are left alone. For one room at a time use [Furnish Room](#furnish-room).
+
+## Settle Into The Land
+
+![Builds before and after](images/features/settle.png)
+
+For a build that hovers, sinks into a hill or just stands there like a toy. Click two corners close round it; the land round it is read by itself.
+
+- **Foundation**: stone plinth, the blocks of its own walls, earth only, wooden posts or none.
+- **Reach**: how far out the ground changes. Earth that got into the rooms is dug out.
+- **Earth Against The Walls**: how much of the foundation the bank covers.
+- **Path From The Doors**: six kinds, with half steps on slopes and lanterns beside it. Without a door it looks for a gateway.
+- **Bushes & Flowers**, **Stones**: bushes never stand before a window or a door.
+
+## Detail A Wall
+
+![One plain wall in six styles](images/features/detail-wall.png)
+
+Click the lower corner of one plain wall, then its opposite upper corner. Only that wall changes; doors and windows that are there stay.
+
+- **Style**: any of the 61. **Keep The Blocks Of The Wall** takes only its details.
+- **Columns**, **Bands Between Floors**, **Sills & Lintels**, **Balconies**: as the style has it, with, or without.
+- **Corners**, **Base**, **Cornice**: courses that stand out one block.
+- In a thick wall the glass lies one block behind the face. In solid rock it gets a dark ground.
+
+## Under Construction
+
+![Finished builds and their sites](images/features/works.png)
+
+Takes a finished build back to the time it was built. Undo brings the finished one back.
+
+- **How Far It Is**: where the walls stop. **Frame Of The Rest** shows posts, beams and rafters of what is still to come.
+- **Stages Round It**: timber, steel, bamboo or scaffolding blocks, with ladders. On high houses they also hang at the newest floors.
+- **Crane**: a tower crane in five colours or a wooden one with a tread wheel, up to three.
+- **Piles Of Material**, **Fence**, **Trodden Ground**: the site.
+
 ## Garden / Square
 
 ![The 13 gardens and squares](images/features/gardens.png)
