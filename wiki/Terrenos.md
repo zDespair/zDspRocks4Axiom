@@ -22,6 +22,11 @@ Opções para qualquer relevo, em **Squares, Glitch & Walking** e **Decay**:
 
 **Tópicos:** [Great Lands](#great-lands) · [Canyons & Mesas](#canyons--mesas) · [Fantasy Lands](#fantasy-lands) · [Hills & Plains](#hills--plains) · [Mountains](#mountains) · [Caves & Layers](#caves--layers)
 
+
+## Altura da base
+
+Em Placement: **Fixed Base Height** monta o terreno no Y que você escolher (**Fill Down To The Ground** preenche embaixo), e **Stay Above The Void** sobe a peça quando a parte mais baixa passaria do fundo do mundo.
+
 ## Direções
 
 - **Runs To** (seção Shape): a direção do cânion, vale, rio ou crista. Existe em todos os Great Lands e nos relevos Canyon, Mountains e Dunes. By Seed = outra direção a cada seed.

@@ -13,6 +13,14 @@ Click the outline of a new land, draw regions with their own biome inside it, an
 
 Every point can be moved with the arrows or under **Points**. Where two regions lie over each other, the later one wins.
 
+
+## Base Height
+
+- **Fixed Base Height** (section Land): the plain between the biomes lies at the Y you set, for example 100, whatever the old ground is. Canyons, lakes and depressions go down from there, mountains and plateaus go up. At the outline the land slopes to the old ground.
+- **Stay Above The Void**: without a fixed height, the land is lifted just enough when a canyon or a lake would go under the bottom of the world.
+- **Hollow Inside**: only a shell of rock 20 blocks thick, for far fewer blocks.
+- **Base Land** (choose The Land in the list of regions): what lies between the biomes: a plain, hills, mountains, dunes, mesas, plateaus, a canyon, terraces and more, with blocks of your own.
+
 ## Biomes
 
 Plains, Forest Hills, Pine Highlands, Birch Hills, Dark Forest, Jungle Hills, Autumn Hills, Cherry Meadow, Swamp, Savanna, Rocky Mountains, Snowy Peaks, Snowy Forest, Desert, Badlands, Volcano, Mushroom Land, Lake, Beach, Flower Meadow, Crimson Land and Warped Land.

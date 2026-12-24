@@ -33,6 +33,15 @@ The **Type** menu has 18 kinds of structures and 10 of utilities, each with its 
 
 **Variety** stands at the top of the options of every house, apartment, ship and structure type. Each seed changes the sizes and swaps left and right; with **Random Shapes** on it also draws the plan, floors, roof, porch, towers and dormers anew. Set Variety to 0 (and Build Variation to 0) for the exact house, or turn Random Shapes off to keep the shape you set. Bridges, walls and arches keep the length you give, signs their text; mazes only change their paths, and lamps, vehicles and rides stay as they are.
 
+
+## Colours
+
+- **Reset Colors** (under the preset, and in Palette & Ruins): all blocks as the preset has them.
+- **Change Single Blocks**: click the icon of a block to turn it into another one, with its stairs, slabs and walls.
+- **Load Style** in every block list: the same list of the other presets of this type, and the ready styles.
+- A new preset comes with its own colours. **Keep Colors With New Presets** keeps the palette and the changed blocks instead.
+- Great Castles can be about 40 blocks wide and more.
+
 ## Storybook Houses
 
 ![The 19 storybook houses](images/features/storybook.png)

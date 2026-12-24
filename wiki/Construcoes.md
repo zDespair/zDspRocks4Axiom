@@ -33,6 +33,15 @@ O menu **Type** tem 18 tipos de estruturas e 10 de utilitários, cada um com sua
 
 **Variety** fica no topo das opções de todos os tipos de casa, apartamento, navio e estrutura. Cada semente muda os tamanhos e troca esquerda e direita; com **Random Shapes** ligado, também sorteia planta, andares, telhado, varanda, torres e janelas do telhado. Ponha Variety em 0 (e Build Variation em 0) para ter a casa exata, ou desligue Random Shapes para manter a forma que você escolheu. Pontes, muros e arcos mantêm o comprimento que você dá, e as placas o texto; labirintos só mudam os caminhos, e postes, veículos e brinquedos ficam como são.
 
+
+## Cores
+
+- **Reset Colors** (embaixo do preset e em Palette & Ruins): todos os blocos como no preset.
+- **Change Single Blocks**: clique no ícone de um bloco para trocar por outro, com escadas, lajes e muros junto.
+- **Load Style** em cada lista de blocos: a mesma lista dos outros presets desse tipo e os estilos prontos.
+- Um preset novo vem com as cores dele. **Keep Colors With New Presets** mantém a paleta e os blocos trocados.
+- Os Great Castles podem ter a partir de uns 40 blocos de largura.
+
 ## Storybook Houses
 
 ![As 19 casas de conto](images/features/storybook.png)

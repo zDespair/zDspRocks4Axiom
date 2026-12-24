@@ -22,6 +22,11 @@ Options for any relief, in **Squares, Glitch & Walking** and **Decay**:
 
 **Topics:** [Great Lands](#great-lands) · [Canyons & Mesas](#canyons--mesas) · [Fantasy Lands](#fantasy-lands) · [Hills & Plains](#hills--plains) · [Mountains](#mountains) · [Caves & Layers](#caves--layers)
 
+
+## Base Height
+
+Under Placement: **Fixed Base Height** builds the terrain on the Y you set (**Fill Down To The Ground** makes it solid below), and **Stay Above The Void** lifts it when its lowest part would go under the bottom of the world.
+
 ## Directions
 
 - **Runs To** (section Shape): the compass direction of the canyon, valley, river or ridge. It is there for all Great Lands and for the reliefs Canyon, Mountains and Dunes. By Seed = another direction with every seed.

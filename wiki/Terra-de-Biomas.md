@@ -13,6 +13,14 @@ Clique o contorno de um terreno novo, desenhe regiões com bioma próprio dentro
 
 Todo ponto pode ser movido com as setas ou em **Points**. Onde duas regiões se cobrem, vale a mais nova.
 
+
+## Altura da base
+
+- **Fixed Base Height** (seção Land): a planície entre os biomas fica no Y que você escolher, por exemplo 100, seja qual for o chão antigo. Cânions, lagos e depressões descem a partir dali, montanhas e platôs sobem. No contorno o terreno desce até o chão antigo.
+- **Stay Above The Void**: sem altura fixa, o terreno sobe só o necessário quando um cânion ou lago passaria do fundo do mundo.
+- **Hollow Inside**: só uma casca de rocha de 20 blocos, com muito menos blocos.
+- **Base Land** (escolha a terra na lista de regiões): o que existe entre os biomas: planície, morros, montanhas, dunas, mesas, platôs, cânion, terraços e mais, com os seus próprios blocos.
+
 ## Biomas
 
 Planície, colinas de floresta, terras altas de pinheiro, colinas de bétula, floresta escura, colinas de selva, colinas de outono, campo de cerejeiras, pântano, savana, montanhas rochosas, picos nevados, floresta nevada, deserto, badlands, vulcão, terra de cogumelos, lago, praia, campo de flores, terra carmesim e terra distorcida.
