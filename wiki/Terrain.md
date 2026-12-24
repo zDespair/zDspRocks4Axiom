@@ -24,7 +24,7 @@ Options for any relief, in **Squares, Glitch & Walking** and **Decay**:
 
 ## Great Lands
 
-107 whole landscapes: 50 after real places, 25 that never were and 32 plains. They are the first in the preset menu. Drawn for Size 256 (96 to 512 works). Lands by the sea stand so that the water is level with the ground you click; the sky lands have a **Float Height**.
+114 whole landscapes: 52 after real places, 29 that never were and 33 plains. They are the first in the preset menu. Drawn for Size 256 (96 to 512 works). Lands by the sea stand so that the water is level with the ground you click; the sky lands have a **Float Height**.
 
 - **Land** changes only the shape and keeps your blocks, trees and plants, so shapes and looks can be mixed. The preset menu changes everything.
 - **Facets**, **Facet Size** and **Facet Height**: how the cliffs are hewn, from smooth to tall flutes. **Overhangs** and **Ledges** push rock out of the wall.
@@ -87,6 +87,17 @@ Options for any relief, in **Squares, Glitch & Walking** and **Decay**:
 | ![Step Lowlands](images/terrain/land100.png)<br>**100. Step Lowlands**<br>Broad low steps of turf | ![Table Prairie](images/terrain/land101.png)<br>**101. Table Prairie**<br>Small flat hills over an open plain | ![Autumn Plain](images/terrain/land102.png)<br>**102. Autumn Plain**<br>Birch and maple in red and gold |
 | ![Blossom Plain](images/terrain/land103.png)<br>**103. Blossom Plain**<br>Cherry trees over petals and a still pool | ![Glow Plain](images/terrain/land104.png)<br>**104. Glow Plain**<br>Blue ground, violet grass, crystals | ![Toadstool Plain](images/terrain/land105.png)<br>**105. Toadstool Plain**<br>Mycelium and mushrooms of all sizes |
 | ![Crimson Plain](images/terrain/land106.png)<br>**106. Crimson Plain**<br>Red fungus fields | ![Warped Plain](images/terrain/land107.png)<br>**107. Warped Plain**<br>Teal fungus fields |  |
+
+### Far East
+
+Lands of the far east; they also stand in their own groups of the menu.
+
+|  |  |  |
+|:-:|:-:|:-:|
+| ![Yellow Mountains](images/terrain/land108.png)<br>**108. Yellow Mountains**<br>Huangshan, China | ![Wuyi Red Cliffs](images/terrain/land109.png)<br>**109. Wuyi Red Cliffs**<br>Nine Bend River, China | ![Rice Valley Between Giants](images/terrain/land110.png)<br>**110. Rice Valley Between Giants**<br>Terraced fields among huge mossy rocks |
+| ![Golden Tree Peaks](images/terrain/land111.png)<br>**111. Golden Tree Peaks**<br>Grey rock walls, moss and yellow cloud trees | ![Cherry Island Lake](images/terrain/land112.png)<br>**112. Cherry Island Lake**<br>Steep islets with old cherries in still water | ![Red Pine Gorge](images/terrain/land113.png)<br>**113. Red Pine Gorge**<br>A deep river gorge under red pines |
+| ![Cloud Pine Plain](images/terrain/land114.png)<br>**114. Cloud Pine Plain**<br>Moss, low pines and round pools |  |  |
+
 
 ## Canyons & Mesas
 

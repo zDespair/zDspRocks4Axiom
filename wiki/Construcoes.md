@@ -106,6 +106,20 @@ Marcos do mundo e de fantasia, 33 presets em 13 planos.
 - **Random Monument** sorteia outro plano a cada semente. **Variety** muda tamanhos e partes.
 - Eles ocupam o lugar dos palácios, templos e pirâmides antigos no menu.
 
+## Construções orientais (Oriental Builds)
+
+![Todas as construções orientais](images/features/oriental.png)
+
+Pagodes, templos, casas-torre, palácios, portões, torii, pavilhões, pontes, casas para vilas e cidades inteiras na encosta. No menu: **Oriental: Pagodas, Temples & Gates**.
+
+- **Plan** e **Kind Of It**: 16 formas, quase todas com duas ou três variações (pagode de 4, 6 ou 8 lados, salão em plataforma, em muralha de pedra ou em palafita...).
+- **Storeys**, **Width**, **Depth**, **Height**: de um pavilhão de jardim até uma torre de 300 blocos.
+- **Walls**: janelas de treliça, paredes de papel, janelas redondas ou misturado. **Raised Corners** levanta os cantos do telhado.
+- **Overgrown** coloca musgo e trepadeiras nos telhados. **Mountain Town** tem **Terraces** e **Buildings**.
+- Os muros com telha também estão na ferramenta River & Path em **Wall / Fence**, e as pontes vermelhas nos estilos de ponte dos rios.
+
+![Terrenos, vilas e cidades orientais](images/features/far-east.png)
+
 ## Great Steampunk
 
 ![As construções steampunk grandes](images/features/steamworks.png)

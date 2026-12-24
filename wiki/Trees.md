@@ -51,6 +51,13 @@ Pick the **Type** first (the titles below), then the preset: the numbers are the
 | ![Cartoon Egg Tree](images/trees/84.png)<br>**84. Cartoon Egg Tree** | ![Cartoon Autumn Cloud](images/trees/85.png)<br>**85. Cartoon Autumn Cloud** | ![Cartoon Soft Ice](images/trees/86.png)<br>**86. Cartoon Soft Ice** | ![Cartoon Bell Pine](images/trees/87.png)<br>**87. Cartoon Bell Pine** |
 | ![Cartoon Snowy Bell Pine](images/trees/88.png)<br>**88. Cartoon Snowy Bell Pine** |  |  |  |
 
+## Far East
+
+|  |  |  |  |
+|:-:|:-:|:-:|:-:|
+| ![Red Cloud Pine](images/trees/89.png)<br>**89. Red Cloud Pine** | ![Golden Cloud Tree](images/trees/90.png)<br>**90. Golden Cloud Tree** | ![Green Cloud Pine](images/trees/91.png)<br>**91. Green Cloud Pine** | ![Great Old Cherry](images/trees/92.png)<br>**92. Great Old Cherry** |
+| ![Small Red Cloud Pine](images/trees/93.png)<br>**93. Small Red Cloud Pine** | ![Small Golden Cloud Tree](images/trees/94.png)<br>**94. Small Golden Cloud Tree** | ![Small Cloud Pine](images/trees/95.png)<br>**95. Small Cloud Pine** | ![Ginkgo](images/trees/96.png)<br>**96. Ginkgo** |
+
 ## Stylized Trees
 
 ![The 14 stylized trees](images/features/stylized-trees.png)

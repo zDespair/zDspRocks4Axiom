@@ -60,7 +60,7 @@ The area is cut into blocks by streets. Big buildings go near the middle, and ho
 | European Towns | European Town, European Town: Closed Blocks, Grand Old Town |
 | Cold Lands | Viking Village, Alpine Chalet Village, Log Cabin Camp, Northern Wood Village |
 | Warm Lands | Mediterranean Town, Desert Pueblo, Tropical Village |
-| Asia | Japanese Village, Old Asian Shop Town |
+| Asia | Japanese Village, Old Asian Shop Town, Red Pagoda Town, Shogun Village, Hanok Village |
 | Fantasy | Mushroom Village, Fairy Village, Spooky Village, Pirate Town |
 | Steampunk | Steampunk Workshops, Great Steampunk Town |
 | Stacked & Neon | Favela, Cyberpunk District, Patchwork Quarter |
@@ -95,11 +95,11 @@ A style of its own in the **Style** list, below the normal **European Town**. Ro
 
 ## High-Rise City
 
-![The 16 cities](images/features/cities.png)
+![High-rise cities](images/features/cities.png)
 
 Click about 250 x 250 blocks. The city stands on one level, every block is filled with towers cut to their plot, and road viaducts, trains and bridges go over the streets and through the towers in tunnels.
 
-- **City**: Modern, Art Deco, Steampunk, Cyberpunk, Old Brick, Green Future, Concrete and Stacked Old City, each with its own towers, piers, trains, bridges and lamps. The **Tall & Chaotic** ones are up to 240 blocks high, with towers on the roofs of other towers and ways one over the other.
+- **City**: Modern, Art Deco, Steampunk, Cyberpunk, Old Brick, Green Future, Concrete, Stacked Old City and Oriental, each with its own towers, piers, trains, bridges and lamps. The **Tall & Chaotic** ones are up to 240 blocks high, with towers on the roofs of other towers and ways one over the other.
 - **Tower Height**, **Chaos**, **Block Size**, **Street Width**: the shape of the city. **Chaos** 0 = orderly and highest in the middle.
 - **Rooms Inside**: walls, stairs and furniture. Needs many more blocks.
 - **Road Viaducts**, **Train Lines**, **Height**, **Bends**: what runs up high. Every train line gets a train and, where there is room, a station with a lift tower.

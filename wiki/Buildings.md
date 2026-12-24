@@ -106,6 +106,20 @@ Landmarks of the world and of fantasy, 33 presets on 13 plans.
 - **Random Monument** draws another plan with each seed. **Variety** changes the sizes and the parts.
 - They took the place of the older palaces, temples and pyramids in the menu.
 
+## Oriental Builds
+
+![All oriental builds](images/features/oriental.png)
+
+Pagodas, temples, tower houses, palaces, gates, torii, pavilions, bridges, houses for villages and whole hillside towns. In the menu: **Oriental: Pagodas, Temples & Gates**.
+
+- **Plan** and **Kind Of It**: 16 plans, most of them in two or three kinds (a pagoda with 4, 6 or 8 sides, a hall on a platform, on stone walls or on stilts...).
+- **Storeys**, **Width**, **Depth**, **Height**: any size from a garden pavilion to a tower of 300 blocks.
+- **Walls**: lattice windows, paper walls, round windows or mixed. **Raised Corners** bends the roof corners up.
+- **Overgrown** puts moss and vines on the roofs. **Mountain Town** has **Terraces** and **Buildings**.
+- The tiled walls are also in the River & Path tool under **Wall / Fence**, and the red bridges under the bridge styles of rivers.
+
+![Far eastern lands, villages and cities](images/features/far-east.png)
+
 ## Great Steampunk
 
 ![The great steampunk builds](images/features/steamworks.png)

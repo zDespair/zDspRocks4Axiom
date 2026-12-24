@@ -60,7 +60,7 @@ As ruas cortam a área em quarteirões. Os prédios grandes ficam perto do centr
 | European Towns | European Town, European Town: Closed Blocks, Grand Old Town |
 | Cold Lands | Viking Village, Alpine Chalet Village, Log Cabin Camp, Northern Wood Village |
 | Warm Lands | Mediterranean Town, Desert Pueblo, Tropical Village |
-| Asia | Japanese Village, Old Asian Shop Town |
+| Asia | Japanese Village, Old Asian Shop Town, Red Pagoda Town, Shogun Village, Hanok Village |
 | Fantasy | Mushroom Village, Fairy Village, Spooky Village, Pirate Town |
 | Steampunk | Steampunk Workshops, Great Steampunk Town |
 | Stacked & Neon | Favela, Cyberpunk District, Patchwork Quarter |
@@ -95,11 +95,11 @@ Se couberem poucas casas, clique uma área maior ou diminua o **Block Size**. Um
 
 ## Cidade de prédios altos (High-Rise City)
 
-![As 16 cidades](images/features/cities.png)
+![Cidades altas](images/features/cities.png)
 
 Clique uma área de uns 250 x 250 blocos. A cidade fica em um nível só, cada quarteirão é preenchido com torres cortadas para o lote, e viadutos, trens e passarelas passam por cima das ruas e por dentro das torres, em túneis.
 
-- **City**: Modern, Art Deco, Steampunk, Cyberpunk, Old Brick, Green Future, Concrete e Stacked Old City, cada uma com suas torres, pilares, trens, passarelas e postes. As **Tall & Chaotic** têm até 240 blocos de altura, com torres em cima de torres e viadutos uns sobre os outros.
+- **City**: Modern, Art Deco, Steampunk, Cyberpunk, Old Brick, Green Future, Concrete, Stacked Old City e Oriental, cada uma com suas torres, pilares, trens, passarelas e postes. As **Tall & Chaotic** têm até 240 blocos de altura, com torres em cima de torres e viadutos uns sobre os outros.
 - **Tower Height**, **Chaos**, **Block Size**, **Street Width**: a forma da cidade. **Chaos** 0 = organizada e mais alta no centro.
 - **Rooms Inside**: paredes, escadas e móveis. Usa muito mais blocos.
 - **Road Viaducts**, **Train Lines**, **Height**, **Bends**: o que passa no alto. Cada linha tem um trem e, onde couber, uma estação com torre de elevador.
