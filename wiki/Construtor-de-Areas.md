@@ -111,6 +111,26 @@ Clique uma área de uns 250 x 250 blocos. A cidade fica em um nível só, cada q
 - **Through The Towers**: desligado = os viadutos ficam sobre as ruas.
 - **Bridges Between Towers**, **Traffic**, **In The Air** (dirigíveis na steampunk, carros voadores na cyberpunk).
 
+## Ponte de margem a margem (Bridge Bank To Bank)
+
+![Pontes entre dois lugares clicados](images/features/bank-bridges.png)
+
+Clique no chão onde a ponte começa e onde ela termina. Ela vai em qualquer direção, começa e termina na altura do terreno, sobe quando uma margem é mais alta e os pilares descem até o fundo. Mais cliques continuam com outra ponte.
+
+- **Bridge**: 16 tipos. *Automatic* escolhe um que combine com o comprimento e a profundidade; **Reroll** escolhe outro. As pequenas começam em 7 blocos; as grandes precisam de 41 a 81.
+- **Road Width** (0 = o normal) e **Rise In The Middle**, para navios passarem por baixo.
+- Uma ponta pode ficar até 45 blocos mais alta a cada 100 blocos de comprimento. Acima de 280 blocos ela é feita em partes.
+
+## Ferrovia (Railway)
+
+![Ferrovias sobre vales e através de morros](images/features/railways.png)
+
+Clique em dois lugares ou mais. A linha faz curva por eles e acha as alturas sozinha: aterros e cortes, pontes sobre água e vales, túneis com entrada de pedra nos morros.
+
+- **Railway**: Old Stone (pedra), Red Brick (tijolo), Modern, Steampunk ou Timber (madeira), cada uma com suas pontes, estações e trem.
+- **Tracks** (1 ou 2 trilhos), **Stations** (nenhuma, nas pontas, em cada ponto) e **Train**, que acompanha as curvas.
+- **Size**: blocos por metro. **Steepest Slope**: um valor pequeno faz mais pontes e túneis.
+
 ## Rios e lagos (Rivers & Lakes)
 
 ![Rios e lagos em quatro tipos de terreno, vistos de cima](images/features/rivers.png)

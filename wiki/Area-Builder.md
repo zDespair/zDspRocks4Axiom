@@ -111,6 +111,26 @@ Click about 250 x 250 blocks. The city stands on one level, every block is fille
 - **Through The Towers**: off = the viaducts stay over the streets.
 - **Bridges Between Towers**, **Traffic**, **In The Air** (airships over the steampunk city, flying cars over the cyberpunk one).
 
+## Bridge (Bank To Bank)
+
+![Bridges between two clicked places](images/features/bank-bridges.png)
+
+Click the ground where the bridge begins and where it ends. It goes in any direction, starts and ends at the height of the ground, climbs when one bank is higher, and its piers go down to the bed. More clicks go on with another bridge.
+
+- **Bridge**: 16 kinds. *Automatic* picks one that fits the length and the depth; **Reroll** picks another. Small ones start at 7 blocks, great ones need 41 to 81.
+- **Road Width** (0 = as usual) and **Rise In The Middle**, so that ships fit under it.
+- One end can be up to 45 blocks higher for every 100 blocks of length. Over 280 blocks it is built in several parts.
+
+## Railway
+
+![Railways over valleys and through hills](images/features/railways.png)
+
+Click two places or more. The line bends through them and finds its heights by itself: banks and cuttings, bridges over water and valleys, tunnels with stone fronts through hills.
+
+- **Railway**: Old Stone, Red Brick, Modern, Steampunk or Timber, each with its own bridges, stations and train.
+- **Tracks** (1 or 2), **Stations** (none, at both ends, at every point) and **Train**, which follows the bends.
+- **Size**: blocks for one metre. **Steepest Slope**: a small one makes more bridges and tunnels.
+
 ## Rivers & Lakes
 
 ![Rivers and lakes on four kinds of ground, from above](images/features/rivers.png)
