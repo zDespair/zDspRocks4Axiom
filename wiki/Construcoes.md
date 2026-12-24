@@ -25,7 +25,7 @@ Os prédios, o hospital e o hotel têm interior de verdade: escada até o terra�
 
 O menu **Type** tem 17 tipos de estruturas e 10 de utilitários, cada um com sua miniatura. Presets que eram só outra cor ou outra planta de um que já está na lista ficam de fora; **All Presets** traz todos de volta. Os títulos abaixo ainda seguem os grupos mais detalhados.
 
-**Tipos:** [Storybook Houses](#storybook-houses) · [Grand Town Houses](#grand-town-houses) · [Stacked Cities](#stacked-cities) · [Great Castles](#great-castles) · [Great Monuments](#great-monuments) · [Vilas modernas (Modern Villas)](#vilas-modernas-modern-villas) · [Casas do mundo (Houses Of The World)](#casas-do-mundo-houses-of-the-world) · [Igrejas, palácios e faróis (Churches, Palaces & Lighthouses)](#igrejas-palácios-e-faróis-churches-palaces--lighthouses) · [Great Steampunk](#great-steampunk) · [Cyberpunk Buildings](#cyberpunk-buildings) · [Walls, Arches & Pillars](#walls-arches--pillars) · [Layout & Flying](#layout--flying) · [Detailed Houses](#detailed-houses) · [Timber Houses](#timber-houses) · [Village Houses](#village-houses) · [Modern Houses](#modern-houses) · [European House](#european-house) · [Japanese Houses](#japanese-houses) · [Swiss Chalets](#swiss-chalets) · [Mediterranean Houses](#mediterranean-houses) · [Pueblo Houses](#pueblo-houses) · [Viking Longhouses](#viking-longhouses) · [Log Cabins](#log-cabins) · [Fairy House](#fairy-house) · [Mushroom House](#mushroom-house) · [Haunted House](#haunted-house) · [Pirate House](#pirate-house) · [Ship House](#ship-house) · [Magic Shrine](#magic-shrine) · [City Buildings](#city-buildings) · [Public Buildings](#public-buildings) · [Steampunk Buildings](#steampunk-buildings) · [Airship Platform](#airship-platform) · [Apartments & Towers](#apartments--towers) · [Town Houses (Row)](#town-houses-row) · [Corner Buildings](#corner-buildings) · [Favela](#favela) · [Tower](#tower) · [Grand Tower](#grand-tower) · [Lighthouse](#lighthouse) · [Church](#church) · [Cathedral](#cathedral) · [Lamp Posts & Power Lines](#lamp-posts--power-lines)
+**Tipos:** [Storybook Houses](#storybook-houses) · [Grand Town Houses](#grand-town-houses) · [Stacked Cities](#stacked-cities) · [Great Castles](#great-castles) · [Great Monuments](#great-monuments) · [Veículos grandes (Big Vehicles)](#veículos-grandes-big-vehicles) · [Pontes grandes (Great Bridges)](#pontes-grandes-great-bridges) · [Prédios públicos (Public Buildings)](#prédios-públicos-public-buildings) · [Arranha-céus (Skyscrapers)](#arranha-céus-skyscrapers) · [Vilas modernas (Modern Villas)](#vilas-modernas-modern-villas) · [Casas do mundo (Houses Of The World)](#casas-do-mundo-houses-of-the-world) · [Igrejas, palácios e faróis (Churches, Palaces & Lighthouses)](#igrejas-palácios-e-faróis-churches-palaces--lighthouses) · [Great Steampunk](#great-steampunk) · [Cyberpunk Buildings](#cyberpunk-buildings) · [Walls, Arches & Pillars](#walls-arches--pillars) · [Layout & Flying](#layout--flying) · [Detailed Houses](#detailed-houses) · [Timber Houses](#timber-houses) · [Village Houses](#village-houses) · [Modern Houses](#modern-houses) · [European House](#european-house) · [Japanese Houses](#japanese-houses) · [Swiss Chalets](#swiss-chalets) · [Mediterranean Houses](#mediterranean-houses) · [Pueblo Houses](#pueblo-houses) · [Viking Longhouses](#viking-longhouses) · [Log Cabins](#log-cabins) · [Fairy House](#fairy-house) · [Mushroom House](#mushroom-house) · [Haunted House](#haunted-house) · [Pirate House](#pirate-house) · [Ship House](#ship-house) · [Magic Shrine](#magic-shrine) · [City Buildings](#city-buildings) · [Public Buildings](#public-buildings) · [Steampunk Buildings](#steampunk-buildings) · [Airship Platform](#airship-platform) · [Apartments & Towers](#apartments--towers) · [Town Houses (Row)](#town-houses-row) · [Corner Buildings](#corner-buildings) · [Favela](#favela) · [Tower](#tower) · [Grand Tower](#grand-tower) · [Lighthouse](#lighthouse) · [Church](#church) · [Cathedral](#cathedral) · [Lamp Posts & Power Lines](#lamp-posts--power-lines)
 
 ### Cada clique, outra casa
 
@@ -135,6 +135,30 @@ Valem para Great Castles, Great Steampunk e Cyberpunk Buildings (só **Variety**
 
 - Lajes brancas avançam sobre paredes de vidro; piscina, terraços, entrada de carro, cercas vivas e árvores vêm junto.
 - **Green Roofs** acima de 0.3 planta grama nos telhados planos. Mais **Height** dá mais andares.
+
+## Arranha-céus (Skyscrapers)
+
+![Todos os arranha-céus](images/features/skyscrapers.png)
+
+20 presets em 10 plantas, no menu **Skyscrapers & Apartments**: torre de vidro, girada, curva, blocos deslocados, torres gêmeas com pontes, loft de tijolo, prédio em cunha, torre jardim, de concreto e com coroa. **Height** vai até 300; mais altura dá mais andares. A seed muda recuos, topos e fachadas.
+
+## Prédios públicos (Public Buildings)
+
+![Todos os prédios públicos](images/features/public-buildings.png)
+
+13 presets em 8 plantas, em **City & Public Buildings**: banco, ópera, estádio, escola, bombeiros, aeroporto, estufa de vidro e mercado.
+
+## Pontes grandes (Great Bridges)
+
+![Todas as pontes grandes](images/features/great-bridges.png)
+
+12 presets em 8 plantas, no topo do menu **Bridges**. Vão de oeste a leste. **Length**, **Width Of The Road** e **Height** dão o tamanho; a ponte levadiça tem **Road** (de Closed a Wide Open).
+
+## Veículos grandes (Big Vehicles)
+
+![Todos os veículos grandes](images/features/big-vehicles.png)
+
+11 presets em 9 modelos, no menu **Vehicles & Cranes**. **Length** escala o veículo inteiro: o mesmo carro pode ser um detalhe de rua ou um gigante. O trem tem **Cars And Engine**; o guindaste, **Arm** e **Height**.
 
 ## Great Monuments
 
