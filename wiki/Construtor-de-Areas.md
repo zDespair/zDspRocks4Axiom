@@ -149,6 +149,16 @@ Clique os cantos por cima de uma margem, com um pouco de terra e um pouco de ág
 
 Precisa de pelo menos 36 blocos nas duas direções. Uns 100 x 100 ficam bons, e 130 para o Cargo Port.
 
+### Portos grandes
+
+![Três portos grandes](images/features/great-harbors.png)
+
+**Great Sailing Harbor** (veleiros), **Great Modern Port** (moderno) e **Great Steampunk Harbor** são para os navios grandes da ferramenta Building. Use 250 x 220 blocos ou mais; o mínimo é 120 x 120.
+
+- Molhes de pedra com navios de 40 a 150 blocos, dois quebra-mares com farol, guindastes altos, armazéns e contêineres ou ferrovia.
+- **Shipyard**: uma doca seca no cais com um navio pela metade, entre andaimes e sob um guindaste grande. A terra precisa de uns 65 blocos atrás do cais.
+- **Rooms In The Ships**: conveses com beliches, porões e casa de máquinas.
+
 ## Dungeon
 
 ![Os 10 tipos de dungeon, sem o teto](images/features/dungeons.png)

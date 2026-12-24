@@ -149,6 +149,16 @@ Click the corners over a shore, with some land and some water inside. The quay f
 
 It needs at least 36 blocks in both directions. About 100 x 100 looks right, and 130 for a Cargo Port.
 
+### Great harbors
+
+![Three great harbors](images/features/great-harbors.png)
+
+**Great Sailing Harbor**, **Great Modern Port** and **Great Steampunk Harbor** are for the big ships of the Building tool. Take 250 x 220 blocks or more; the least is 120 x 120.
+
+- Stone moles with ships of 40 to 150 blocks, two breakwaters with a lighthouse, tall cranes, warehouses, and containers or a railway.
+- **Shipyard**: a dry dock in the quay with a ship half built between scaffolds, under a big crane. The land needs about 65 blocks behind the quay.
+- **Rooms In The Ships**: decks with bunks, holds and engine rooms.
+
 ## Dungeon
 
 ![The 10 kinds of dungeon, without ceilings](images/features/dungeons.png)
