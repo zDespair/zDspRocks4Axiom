@@ -168,11 +168,11 @@ Precisa de pelo menos 25 blocos nas duas direções.
 
 ## Caverna (Cave)
 
-![Os 34 tipos de caverna, cortados ao meio](images/features/caves.png)
+![Os 39 tipos de caverna, cortados ao meio](images/features/caves.png)
 
 Abre o buraco e cria uma casca de pedra ao redor. **Um clique** é uma caverna. **Mais cliques** fazem uma câmara em cada ponto, com túneis de uma para a outra; as setas movem os pontos, também para cima e para baixo.
 
-- **Cave**: 34 presets, da caverna de pedra simples a cristais, lava, gelo, ruínas, o ouro de um dragão ou um jardim embaixo de uma abertura no teto. Cada um define tudo que vem abaixo, e tudo pode ser mudado.
+- **Cave**: 39 presets, da caverna de pedra simples a cristais, lava, gelo, ruínas, o ouro de um dragão ou um jardim embaixo de uma abertura no teto. Cada um define tudo que vem abaixo, e tudo pode ser mudado.
 - **Place**: **Under The Ground** escava a rocha embaixo de você, com **Rock Above** blocos sobre o teto. **On The Clicked Block** coloca ali um morro com a caverna dentro, para mundos planos ou no ar. Onde o mundo não tem profundidade, ela vai para cima sozinha.
 - **See Inside**: o preview aparece sem a metade de cima, e uma caverna subterrânea é mostrada acima do chão. Ela sempre é colocada inteira e na altura certa.
 - **Shape**: 9 formatos, largura e comprimento até 200 e altura até 120. **Side Tunnels**, **Tunnel Width** e **Roughness** mudam mais.
@@ -181,6 +181,10 @@ Abre o buraco e cria uma casca de pedra ao redor. **Um clique** é uma caverna. 
 - **Water**: um lago de água, lava, gelo ou neve fofa, com quedas pelas paredes.
 - **Inside**: estalactites, cristais, plantas e vida, blocos que brilham e coisas deixadas lá: mina velha, ruínas, ossos gigantes, tesouro, santuário ou acampamento.
 - **Blocks**: seus próprios blocos para paredes, chão, teto, estalactites, cristais e luzes, até quatro de cada.
+- **Gates**: até 12 portões em volta da caverna, sempre simétricos: 2 ficam de frente um para o outro, 3 fazem um triângulo, 4 ficam nos cantos. Escolha largura (até 41), altura (até 50), estilo (arco aberto, grade, grade levantada, portas grandes), pedras e giro. A passagem atrás termina depois de alguns blocos ou sobe até a superfície.
+- **Dragon's Gold** (em Things Left There e nos presets Dragon's Lair): ouro amontoado nos cantos ou pelo chão todo, com gemas, tesouros grandes e marcas de garra. Dá para adicionar um ninho com ovos e um dragão dormindo.
+
+![Covil de dragão, portas grandes, grade levantada e uma caverna com quatro portões](images/features/cave-gates.png)
 
 ## Parque de diversões (Theme Park)
 
