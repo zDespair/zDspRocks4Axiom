@@ -31,7 +31,6 @@
 - [Trees & Bushes](Trees)
 - [Buildings: Structures](Buildings)
 - [Buildings: Utilities](Building-Utilities)
-- [Animals](Animals)
 
 **Outras ferramentas**
 - [Presets de Terreno](Terrenos)
@@ -43,4 +42,3 @@
 - [Árvores e Cogumelos](Arvores)
 - [Construções: Estruturas](Construcoes)
 - [Construções: Utilitários](Utilitarios)
-- [Animais](Animais)
