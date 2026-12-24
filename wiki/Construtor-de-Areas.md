@@ -224,6 +224,30 @@ Abre o buraco e cria uma casca de pedra ao redor. **Um clique** é uma caverna. 
 
 ![Covil de dragão, portas grandes, grade levantada e uma caverna com quatro portões](images/features/cave-gates.png)
 
+## Fundo do mar (Sea Floor)
+
+![Os 20 tipos de fundo do mar, sem a água](images/features/sea-floor.png)
+
+Clique em dois cantos sobre o mar (ou mais, para qualquer contorno). Tudo fica debaixo d'água e já vem waterlogged. Em terra seca ele cava uma bacia e enche. A prévia esconde a água.
+
+- **Sea Floor**: 20 presets. Cada um ajusta tudo abaixo, e tudo pode ser mudado.
+- **Depth**: água acima do fundo; **0** deixa o fundo como está. **Trench** abre uma fenda atravessando a área.
+- **Corals**, **Size Of The Corals** (tamanho), **Colours** (cores), **Kelp** (acima de 0.4 também algas da altura de árvores), **Seagrass**, **Glowing Things** (luzes).
+- **Sight**: navio naufragado, cemitério de navios, ruínas, cidade submersa, ossada gigante, fontes quentes, conchas gigantes, arcos de rocha ou pilares de gelo, com **How Many**, **Ruin Level**, **Ships**, **Tilt** (inclinação) e **Masts Above The Water** (mastros fora d'água).
+- **Blocks**: seus próprios blocos de chão, rochas e construções.
+
+## Cena pronta (Ready Scene)
+
+![As 20 cenas](images/features/scenes.png)
+
+Um lugar inteiro em dois cliques: um centro, caminhos, tudo que combina ao longo deles, plantações, árvores e uma borda. Só construções e decoração. A partir de 40 x 40 blocos; de 80 a 150 aparece mais coisa.
+
+- **Scene**: feiras, acampamentos, fazendas e lugares fora da cidade.
+- **How Full** (quão cheio), **Small Things** (miudezas), **Trees**, **Fields** (só fazendas; em ladeira viram terraços).
+- **Ways From The Middle** (quantos caminhos), **Width Of The Ways**, **Entrance** (lado da entrada), **Gate**, **Lamps**, **Edge** (cerca, cerca viva, paliçada, muro baixo).
+- **Old Trees**: o que fazer com as árvores que já estão ali.
+- **Colours And Blocks**: madeira, duas cores de tecido, blocos dos caminhos e do chão.
+
 ## Parque de diversões (Theme Park)
 
 Cada brinquedo também existe separado: **Theme Park Rides** em [Utilitários](Utilitarios).

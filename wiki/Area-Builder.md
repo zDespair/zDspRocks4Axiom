@@ -224,6 +224,30 @@ Digs the hole and puts a shell of rock round it. **One click** is one cave. **Mo
 
 ![A dragon's lair, great doors, a raised portcullis and a cave with four gates](images/features/cave-gates.png)
 
+## Sea Floor
+
+![The 20 kinds of sea floor, without the water](images/features/sea-floor.png)
+
+Click two corners over the sea (or more, for any outline). Everything is placed under water and is waterlogged. On dry land it digs a basin and fills it. The preview hides the water.
+
+- **Sea Floor**: 20 presets. Each one sets everything below, and all of it can be changed.
+- **Depth**: water over the floor; **0** leaves the floor as it is. **Trench** cuts a crack through the area.
+- **Corals**, **Size Of The Corals**, **Colours**, **Kelp** (over 0.4 also kelp as tall as trees), **Seagrass**, **Glowing Things**.
+- **Sight**: sunken ship, ship graveyard, drowned ruins, sunken city, giant bones, hot vents, giant shells, rock arches or ice pillars, with **How Many**, **Ruin Level**, **Ships**, **Tilt** and **Masts Above The Water**.
+- **Blocks**: your own floor, rocks and buildings.
+
+## Ready Scene
+
+![The 20 scenes](images/features/scenes.png)
+
+A whole place in two clicks: a middle, ways, everything that belongs there along them, fields, trees and an edge. Only buildings and decoration. From 40 x 40 blocks; 80 to 150 shows the most.
+
+- **Scene**: fairs, camps, farms, and places out of town.
+- **How Full**, **Small Things**, **Trees**, **Fields** (farms only; on a slope they step like terraces).
+- **Ways From The Middle**, **Width Of The Ways**, **Entrance**, **Gate**, **Lamps**, **Edge** (fence, hedge, palisade, low wall).
+- **Old Trees**: what happens to trees that already grow there.
+- **Colours And Blocks**: wood, two cloth colours, the blocks of the ways and of the ground.
+
 ## Theme Park
 
 Each ride is also available on its own: **Theme Park Rides** in [Utilities](Building-Utilities).
