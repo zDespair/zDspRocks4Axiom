@@ -218,7 +218,9 @@ Um clique no mar faz a ilha inteira: praia, morro, floresta, vila e um porto na 
 
 ![Sala de jantar, sala, quarto, cozinha, bar, ferreiro, estufa, sala de jogos e mezanino](images/features/rooms.png)
 
-Clique no chão de um cômodo fechado que já existe. São 17 tipos, como quarto, cozinha, sala, bar, ferreiro, adega, sala de jogos, estufa e açougue.
+Clique no chão de um cômodo fechado que já existe, ou ligue **Build The Room Too** para criar o cômodo inteiro, com piso, paredes, janelas, teto e porta. São 49 tipos: os comuns de uma casa e Throne Room, Great Hall, Chapel, War Room, Treasury, Prison, Alchemy Lab, Enchanting Room, Observatory, Tea Room, Fire Pit Room, Dojo, Bath House, Shrine, Workshop, Boiler Room, Control Room, Clock Room, Hacker Den, Server Room, Clinic, Noodle Bar, Arcade, Night Club, Captain's Cabin, Hammam, Crypt, Music Room, Office, Kids Room, Gym, Laundry. Todo cômodo funciona em todo estilo; o menu mostra primeiro os que combinam.
+
+![Cômodos dos estilos](images/features/room-styles.png)
 
 | Style | Visual |
 |---|---|
@@ -226,16 +228,28 @@ Clique no chão de um cômodo fechado que já existe. São 17 tipos, como quarto
 | Modern | Quartzo, sofá curvo nas salas grandes, luminárias de end rod |
 | Medieval | Cercas, pedra, velas e lanternas |
 | Simple | Só blocos comuns |
+| Castle | Pedra, mesas longas, estandartes, armaduras, colunas |
+| Japanese | Tatami, painéis de papel, alcova com pergaminho, mesas baixas |
+| Steampunk | Canos de cobre, engrenagens, caldeiras, lâmpadas |
+| Cyberpunk | Paredes escuras, faixas de luz, telas, neon; sem madeira |
+| Wizard | Livros, ametista, poções, círculo no piso |
+| Gothic | Pedra-negra, tecido vermelho, velas, caveiras |
+| Arabian Palace | Azulejos em estrela, almofadas, muitas lanternas |
+| Pirate Ship | Tábuas, caixotes, beliches, mapas |
 
-Os três primeiros usam estados de bloco do debug stick, como portas de encosto e escadas de canto como pés de mesa. Eles ficam assim até um bloco vizinho mudar.
+Todos menos o Simple usam estados de bloco do debug stick, como portas de encosto e escadas de canto como pés de mesa. Eles ficam assim até um bloco vizinho mudar.
 
 - **Second Wood** é a madeira dos encostos, braços, portas e painéis. **Colour** também escolhe o material dos assentos.
+- **Build The Room Too**: um cômodo novo em volta do bloco clicado, com **Width**, **Depth**, **Height**, **Far Wall**, **Windows** e **Ceiling**.
+- **New Floor And Beams**: num cômodo que já existe, troca o piso pelo do estilo e põe vigas no teto.
+- **Walls And Floor**: três conjuntos de blocos por estilo, ou pela seed.
+- **Rug Made Of**: *Blocks In The Floor* faz o tapete no próprio piso com lã, blocos e escadas, então nenhuma cadeira abre buraco nele. *Carpet On The Floor* usa carpete, com lã embaixo do que fica em cima. Onde o piso é o teto de outro cômodo, usa carpete.
 - **Wall Panels**: painéis no pé das paredes e moldura no teto.
 - **Loft Floor**: um mezanino em parte do cômodo, com escada e guarda-corpo. **Upstairs** escolhe para que ele serve. O cômodo precisa ter 7 blocos de altura ou mais.
 
 - Os móveis ficam nas paredes, baixos embaixo das janelas. As portas ficam livres, e dá para andar até todo canto.
-- Portas e passagens de um bloco de largura contam como o fim do cômodo. Ele pode ter até 900 blocos de chão e precisa de teto.
-- Nada que já está no cômodo é trocado.
+- Portas e passagens de um bloco de largura contam como o fim do cômodo. Ele pode ter até 1600 blocos de chão e precisa de teto.
+- Nada que já está no cômodo é trocado, só o piso embaixo do tapete ou com New Floor And Beams.
 
 ### Um móvel só
 

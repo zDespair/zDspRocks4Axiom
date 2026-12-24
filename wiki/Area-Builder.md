@@ -218,7 +218,9 @@ One click over the sea makes a whole island: beach, hill, forest, a village and 
 
 ![Dining room, living room, bedroom, kitchen, bar, blacksmith, greenhouse, game room and loft floor](images/features/rooms.png)
 
-Click the floor inside a closed room that is already built. There are 17 kinds of rooms, such as bedroom, kitchen, living room, bar, blacksmith, wine cellar, game room, greenhouse and butcher.
+Click the floor inside a closed room that is already built, or turn on **Build The Room Too** to get the whole room, with floor, walls, windows, ceiling and door. There are 49 kinds of rooms: the usual ones of a house, and Throne Room, Great Hall, Chapel, War Room, Treasury, Prison, Alchemy Lab, Enchanting Room, Observatory, Tea Room, Fire Pit Room, Dojo, Bath House, Shrine, Workshop, Boiler Room, Control Room, Clock Room, Hacker Den, Server Room, Clinic, Noodle Bar, Arcade, Night Club, Captain's Cabin, Hammam, Crypt, Music Room, Office, Kids Room, Gym, Laundry. Every room can be made in every style; the menu lists the ones that suit the style first.
+
+![Rooms of the styles](images/features/room-styles.png)
 
 | Style | Look |
 |---|---|
@@ -226,16 +228,28 @@ Click the floor inside a closed room that is already built. There are 17 kinds o
 | Modern | Quartz, curved sofa in big living rooms, lamps made of rods |
 | Medieval | Fences, stone, candles and lanterns |
 | Simple | Plain blocks only |
+| Castle | Stone, long tables, banners, armor, columns and gate chandeliers |
+| Japanese | Tatami, paper screens, scroll alcove, low tables, paper lamps |
+| Steampunk | Copper pipes, gears, boilers, bulbs |
+| Cyberpunk | Dark walls, light strips, screens, neon; no wood |
+| Wizard | Books, amethyst, potions, a circle in the floor |
+| Gothic | Blackstone, red cloth, candles, skulls |
+| Arabian Palace | Star tiles, cushions, many small lanterns |
+| Pirate Ship | Planks, crates, bunks, charts |
 
-The first three use block states of the debug stick, such as doors as chair backs and corner stairs as table legs. They stay as placed until a block next to them changes.
+All but Simple use block states of the debug stick, such as doors as chair backs and corner stairs as table legs. They stay as placed until a block next to them changes.
 
 - **Second Wood** is for chair backs, arms, doors and panels. **Colour** also chooses the material of the seats.
+- **Build The Room Too**: a new room round the block you click, with **Width**, **Depth**, **Height**, **Far Wall**, **Windows** and **Ceiling**.
+- **New Floor And Beams**: for a room that is there: a floor of the style and beams under the ceiling.
+- **Walls And Floor**: three sets of blocks for every style, or by the seed.
+- **Rug Made Of**: *Blocks In The Floor* weaves the rug from wool, blocks and stairs, so no chair cuts a hole into it. *Carpet On The Floor* lays carpets, with wool under everything that stands on them. Where the floor is the ceiling of another room, carpet is used.
 - **Wall Panels**: panels at the foot of the walls and a cornice under the ceiling.
 - **Loft Floor**: a second floor over a part of the room, with stairs and a railing. **Upstairs** chooses what it is for. The room has to be 7 blocks high or more.
 
 - Furniture goes along the walls and stays low under windows. Doors stay free, and every place can be walked to.
-- Doors and openings one block wide count as the end of the room. A room can have up to 900 floor blocks and needs a ceiling.
-- Nothing that is already in the room is replaced.
+- Doors and openings one block wide count as the end of the room. A room can have up to 1600 floor blocks and needs a ceiling.
+- Nothing that is already in the room is replaced, only the floor under a rug or with New Floor And Beams.
 
 ### One piece of furniture
 
@@ -247,6 +261,8 @@ Set **Place** to a piece instead of Whole Room, and right-click the floor where 
 - For a chandelier, click the floor under it. It needs a ceiling.
 - Drag the arrows to move the piece before placing it.
 - The Double Bed and Canopy Bed are made of blocks, so you can not sleep in them.
+
+The last pieces of the list are from the styles: throne, scroll alcove, paper screens, gears, pipes, boiler, work bench, screens, neon sign, server rack, vending machine, armor, crates and more.
 
 **Christmas Tree** adds a decorated tree with presents to a whole room, where there is space for it.
 
