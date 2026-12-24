@@ -10,7 +10,7 @@ Escolha primeiro o **Type** (os títulos abaixo) e depois o preset: os números 
 
 **Harbor & Village Parts** tem os guindastes, o navio de contêineres, o armazém, o bote, o poço, a fonte e a plantação que o Area Builder usa. A seed muda o tamanho e as cores do navio, dos contêineres, do guindaste e da plantação.
 
-**Fair, Camp & Farm Pieces** tem as 65 peças das [cenas prontas](Construtor-de-Areas), uma de cada vez: **Wood** (madeira) e duas cores; **Size** nas tendas redondas e simples e no pavilhão.
+**Fair, Camp & Farm Pieces** tem as 74 peças das [cenas prontas](Construtor-de-Areas), uma de cada vez: **Wood** (madeira) e duas cores; **Size** nas tendas redondas e simples e no pavilhão.
 
 **Sea Floor Pieces** tem 26 peças do [fundo do mar](Construtor-de-Areas), com **Size** e cores. **Under Water** ligado: os blocos seguram água. Desligado: para terra, com concreto no lugar dos corais.
 
@@ -140,7 +140,9 @@ Dezesseis tipos de nave: cargueiros, cruzadores, caças, discos, encouraçados, 
 | ![Great Pumpkin](images/utilities/kit_52.png)<br>**53. Great Pumpkin** | ![Hay Maze](images/utilities/kit_53.png)<br>**54. Hay Maze** | ![Christmas Tree](images/utilities/kit_54.png)<br>**55. Christmas Tree** | ![Ice Rink](images/utilities/kit_55.png)<br>**56. Ice Rink** |
 | ![Red Gate (Torii)](images/utilities/kit_56.png)<br>**57. Red Gate (Torii)** | ![Paper Lanterns](images/utilities/kit_57.png)<br>**58. Paper Lanterns** | ![Wedding Aisle](images/utilities/kit_58.png)<br>**59. Wedding Aisle** | ![Gazebo](images/utilities/kit_59.png)<br>**60. Gazebo** |
 | ![Flag Pole](images/utilities/kit_60.png)<br>**61. Flag Pole** | ![Round Fountain](images/utilities/kit_61.png)<br>**62. Round Fountain** | ![Grape Press](images/utilities/kit_62.png)<br>**63. Grape Press** | ![Barrel Rack](images/utilities/kit_63.png)<br>**64. Barrel Rack** |
-| ![Garden Pond](images/utilities/kit_64.png)<br>**65. Garden Pond** |  |  |  |
+| ![Garden Pond](images/utilities/kit_64.png)<br>**65. Garden Pond** | ![Parterre Garden](images/utilities/kit_65.png)<br>**66. Parterre Garden** | ![Pergola](images/utilities/kit_66.png)<br>**67. Pergola** | ![Wedding Cake](images/utilities/kit_67.png)<br>**68. Wedding Cake** |
+| ![Topiary](images/utilities/kit_68.png)<br>**69. Topiary** | ![Log Crane](images/utilities/kit_69.png)<br>**70. Log Crane** | ![Tree Stumps](images/utilities/kit_70.png)<br>**71. Tree Stumps** | ![Sawdust Pile](images/utilities/kit_71.png)<br>**72. Sawdust Pile** |
+| ![Water Mill](images/utilities/kit_72.png)<br>**73. Water Mill** | ![Log Wagon](images/utilities/kit_73.png)<br>**74. Log Wagon** |  |  |
 
 ## Sea Floor Pieces
 

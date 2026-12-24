@@ -52,6 +52,7 @@ As ruas cortam a área em quarteirões. Os prédios grandes ficam perto do centr
 - **Max Slope**: um lote mais inclinado que isso fica vazio. Aumente em morros.
 - **Palette** e **Ruin Level**: mudam todas as construções de uma vez, por exemplo para uma vila abandonada.
 - **Surround With**: muro, sebe, cerca ou muralha no contorno, aberto onde passa uma rua.
+- **Market & Farmyards**: barracas em volta da praça; cercados, galinheiros, feno e carroças atrás das casas, e um celeiro nas vilas de campo maiores.
 - **Fields** (plantações) só aparecem em vilas. **Parked Cars** (carros) só em cidades que têm carros.
 
 | Estilo de construção | Vilas |
@@ -295,6 +296,7 @@ Um clique no mar faz a ilha inteira: praia, morro, floresta, vila e um porto na 
 - **Hill Height** e **Coast**: a altura do morro e o quanto a costa tem baías.
 - **Village**, **Harbor** e **Forest**: desligue o que não quiser.
 - **Hide Inner Blocks**: vale só para o preview. O interior da ilha é sempre colocado.
+- **Reef Around**: corais, algas e rochas na água rasa (só no mar).
 
 ## Mobiliar um cômodo (Furnish Room)
 

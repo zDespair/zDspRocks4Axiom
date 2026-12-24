@@ -52,6 +52,7 @@ The area is cut into blocks by streets. Big buildings go near the middle, and ho
 - **Max Slope**: a plot steeper than this stays empty. Raise it on hills.
 - **Palette** and **Ruin Level**: change every building at once, for example into an abandoned village.
 - **Surround With**: a wall, hedge, fence or city wall on the outline, open where a street goes through.
+- **Market & Farmyards**: stalls round the square; pens, coops, hay and carts behind the houses, a barn in bigger country villages.
 - **Fields** appear only in villages. **Parked Cars** appear only in towns and cities that have cars.
 
 | Building style | Villages |
@@ -295,6 +296,7 @@ One click over the sea makes a whole island: beach, hill, forest, a village and 
 - **Hill Height** and **Coast**: how high the hill is, and how deep the bays are.
 - **Village**, **Harbor** and **Forest**: turn each one off if you do not want it.
 - **Hide Inner Blocks**: only for the preview. The inside of the island is always placed.
+- **Reef Around**: corals, weed and rocks in the shallow water (only in the sea).
 
 ## Furnish Room
 
