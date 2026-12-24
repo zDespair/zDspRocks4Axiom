@@ -46,10 +46,24 @@ Escolha primeiro o **Type** (os títulos abaixo) e depois o preset: os números 
 
 ## Spaceship
 
+Dezesseis tipos de nave: cargueiros, cruzadores, caças, discos, encouraçados, corvetas, gunships, casco duplo, transportes com hélices, exploradoras, naves com anel, estações, porta-naves, alienígenas, foguetes e mineradoras.
+
+- **Ship Form**: o tipo. A seed muda proporções, placas e, nos caças, as asas.
+- **Width** até 200 e **Depth** (comprimento) até 300. Uma nave nunca fica mais larga do que combina com o comprimento.
+- **Landed**: apoiada nas pernas, com a rampa aberta nas que têm uma. Desligado: voando com os motores acesos.
+- **Armour Gaps**: frestas entre as placas que mostram o interior escuro. **Small Parts**: grades, caixas e antenas. **Guns**: torres, 0 = sem armas. **Slopes**: escadas nos degraus, na cor mais próxima.
+- **Interior**: andares, paredes com passagens, escadas de mão e salas nos cascos maiores. A porta-naves tem um hangar aberto com navinhas.
+- A cor **Path** é o brilho dos motores, e o fogo acompanha.
+
 |  |  |  |  |
 |:-:|:-:|:-:|:-:|
-| ![Cargo Freighter](images/utilities/42.png)<br>**1. Cargo Freighter** | ![Red Tanker (Flying)](images/utilities/43.png)<br>**2. Red Tanker (Flying)** | ![Star Cruiser (Flying)](images/utilities/44.png)<br>**3. Star Cruiser (Flying)** | ![Dark Destroyer](images/utilities/45.png)<br>**4. Dark Destroyer** |
-| ![Star Fighter](images/utilities/46.png)<br>**5. Star Fighter** | ![Flying Saucer](images/utilities/47.png)<br>**6. Flying Saucer** | ![Landed Saucer](images/utilities/48.png)<br>**7. Landed Saucer** |  |
+| ![Cargo Freighter](images/utilities/space_01.png)<br>**1. Cargo Freighter** | ![Red Tanker (Flying)](images/utilities/space_02.png)<br>**2. Red Tanker (Flying)** | ![Star Cruiser (Flying)](images/utilities/space_03.png)<br>**3. Star Cruiser (Flying)** | ![Dark Destroyer](images/utilities/space_04.png)<br>**4. Dark Destroyer** |
+| ![Star Fighter](images/utilities/space_05.png)<br>**5. Star Fighter** | ![Flying Saucer](images/utilities/space_06.png)<br>**6. Flying Saucer** | ![Landed Saucer](images/utilities/space_07.png)<br>**7. Landed Saucer** | ![Navy Gunship](images/utilities/space_08.png)<br>**8. Navy Gunship** |
+| ![Olive Gunship (Flying)](images/utilities/space_09.png)<br>**9. Olive Gunship (Flying)** | ![Twin Hull Flagship](images/utilities/space_10.png)<br>**10. Twin Hull Flagship** | ![Red Corvette](images/utilities/space_11.png)<br>**11. Red Corvette** | ![Desert Corvette](images/utilities/space_12.png)<br>**12. Desert Corvette** |
+| ![Rescue Dropship](images/utilities/space_13.png)<br>**13. Rescue Dropship** | ![Army Dropship (Flying)](images/utilities/space_14.png)<br>**14. Army Dropship (Flying)** | ![Violet Explorer](images/utilities/space_15.png)<br>**15. Violet Explorer** | ![Black Racer](images/utilities/space_16.png)<br>**16. Black Racer** |
+| ![Ring Colony Ship](images/utilities/space_17.png)<br>**17. Ring Colony Ship** | ![Claw Station](images/utilities/space_18.png)<br>**18. Claw Station** | ![White Ring Station](images/utilities/space_19.png)<br>**19. White Ring Station** | ![Fleet Carrier](images/utilities/space_20.png)<br>**20. Fleet Carrier** |
+| ![Hive Ship](images/utilities/space_21.png)<br>**21. Hive Ship** | ![Bone Leviathan](images/utilities/space_22.png)<br>**22. Bone Leviathan** | ![Comic Rocket](images/utilities/space_23.png)<br>**23. Comic Rocket** | ![Launching Rocket](images/utilities/space_24.png)<br>**24. Launching Rocket** |
+| ![Asteroid Miner](images/utilities/space_25.png)<br>**25. Asteroid Miner** | ![Iron Battleship](images/utilities/space_26.png)<br>**26. Iron Battleship** | ![Rust Hauler](images/utilities/space_27.png)<br>**27. Rust Hauler** |  |
 
 ## Road Vehicle
 
