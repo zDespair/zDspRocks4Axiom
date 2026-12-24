@@ -19,7 +19,8 @@ Todo ponto pode ser movido com as setas ou em **Points**. Onde duas regiões se 
 - **Fixed Base Height** (seção Land): a planície entre os biomas fica no Y que você escolher, por exemplo 100, seja qual for o chão antigo. Cânions, lagos e depressões descem a partir dali, montanhas e platôs sobem. No contorno o terreno desce até o chão antigo.
 - **Stay Above The Void**: sem altura fixa, o terreno sobe só o necessário quando um cânion ou lago passaria do fundo do mundo.
 - **Hollow Inside**: só uma casca de rocha de 20 blocos, com muito menos blocos.
-- **Base Land** (escolha a terra na lista de regiões): o que existe entre os biomas: planície, morros, montanhas, dunas, mesas, platôs, cânion, terraços e mais, com os seus próprios blocos.
+- **Base Land** (escolha a terra na lista de regiões): o que existe entre os biomas. **Nothing** é o padrão: nenhum bloco muda, nem chão, nem árvores, nem água; ela só diz em que altura os biomas começam (**Fixed Base Height** define esse Y). Para criar terreno novo entre os biomas, escolha planície, morros, montanhas, dunas, mesas, platôs, cânion, terraços e mais, com os seus próprios blocos. **Plain** com **Height Of The Base Land** em 0 é totalmente plano.
+- **Old Water Runs In** (seção Land, desligado por padrão): desligado = lagoas dentro do terreno novo somem, e rios e mares ao lado ficam onde estão. Ligado = a água que já existe enche o terreno novo que ficar mais baixo.
 
 ## Biomas
 

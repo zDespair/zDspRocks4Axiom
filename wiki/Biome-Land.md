@@ -19,7 +19,8 @@ Every point can be moved with the arrows or under **Points**. Where two regions 
 - **Fixed Base Height** (section Land): the plain between the biomes lies at the Y you set, for example 100, whatever the old ground is. Canyons, lakes and depressions go down from there, mountains and plateaus go up. At the outline the land slopes to the old ground.
 - **Stay Above The Void**: without a fixed height, the land is lifted just enough when a canyon or a lake would go under the bottom of the world.
 - **Hollow Inside**: only a shell of rock 20 blocks thick, for far fewer blocks.
-- **Base Land** (choose The Land in the list of regions): what lies between the biomes: a plain, hills, mountains, dunes, mesas, plateaus, a canyon, terraces and more, with blocks of your own.
+- **Base Land** (choose The Land in the list of regions): what lies between the biomes. **Nothing** is the default: no block of it changes, neither ground, trees nor water; it only says how high the biomes start (**Fixed Base Height** sets that Y). For new land between the biomes choose a plain, hills, mountains, dunes, mesas, plateaus, a canyon, terraces and more, with blocks of your own. **Plain** with **Height Of The Base Land** at 0 is completely flat.
+- **Old Water Runs In** (section Land, off by default): off = ponds inside the new land disappear, rivers and seas beside it stay where they are. On = the water that is already there fills new land that lies lower.
 
 ## Biomes
 
