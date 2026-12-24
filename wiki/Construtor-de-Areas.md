@@ -250,6 +250,39 @@ Um lugar inteiro em dois cliques: um centro, caminhos, tudo que combina ao longo
 - **Old Trees**: o que fazer com as árvores que já estão ali.
 - **Colours And Blocks**: madeira, duas cores de tecido, blocos dos caminhos e do chão.
 
+## Ilhas flutuantes (Floating Islands)
+
+![Os 17 tipos de ilhas flutuantes](images/features/floating-islands.png)
+
+Clique em dois cantos (ou mais) no chão embaixo delas: a partir de 40 x 40 blocos, e 120 ou mais para vila ou construção grande.
+
+- **Islands**: 17 presets. **On The Big Island**: só árvores, uma vila, uma cena pronta ou uma construção grande; dá para trocar qual.
+- **Height** (altura), **Size Of The Big One** (tamanho da principal), **Little Islands** (quantas pequenas), **Up And Down** (variação de altura), **Shape Of The Rock** (camadas, colunas, cone, irregular), **Depth**, **Hills**, **Loose Rocks**.
+- **Bridges** (corda ou pedra), **Waterfalls** (cachoeiras) e o comprimento, **Trees**, **Hanging Leaves**, **Glowing Rock**, **Builds On The Little Ones**.
+- **Blocks**: chão, rocha e luzes à sua escolha.
+
+## Cidade subterrânea (Underground City)
+
+![As 10 cidades, cortadas](images/features/underground-city.png)
+
+Clique no chão em cima dela: a partir de 45 x 45 blocos, e 100 ou mais para ter terraços. A cidade fica na altura real; a prévia mostra sem o teto, acima do chão.
+
+- **City**: 10 presets, dos salões anões ao gelo.
+- **Cavern**: profundidade, altura, **Terraces** (terraços), **River** (rio de água ou lava), estalactites.
+- **City**: **Homes In The Walls** (casas na parede), **Houses And Stalls** (casas e barracas), **Pillars**, **Hanging Lodges** (casas penduradas com ponte), **High Square** (praça alta), **Hole To The Sky** (buraco para o céu), **Stairs To The Surface** (escada até a superfície).
+- **Blocks**: rocha, paredes, telhados e piso à sua escolha.
+
+## Estações (Seasons)
+
+![Uma vila e um bosque no inverno, na primavera e no outono](images/features/seasons.png)
+
+Muda a época do ano de um lugar que já existe, feito por você ou não. Clique em dois cantos em volta; a caixa vai de **Depth Below** até **Height Above**.
+
+- **Season**: inverno, primavera, verão, outono ou seca. **Strength**: o quanto muda.
+- Inverno: **Snow Depth** (altura da neve), **Frozen Water** (água congelada), **Snow On Roofs** (neve em manchas nos telhados; a borda mantém a cor).
+- Outono: cor das **Leaves**, **Leaves On The Ground** (folhas no chão). Seca: **Water Sinks** (a água baixa). **Bare Trees** (árvores peladas) no inverno, outono e seca.
+- Só muda o que está sob o céu aberto ou sob folhas. Desfazer traz tudo de volta.
+
 ## Parque de diversões (Theme Park)
 
 Cada brinquedo também existe separado: **Theme Park Rides** em [Utilitários](Utilitarios).

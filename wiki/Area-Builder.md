@@ -250,6 +250,39 @@ A whole place in two clicks: a middle, ways, everything that belongs there along
 - **Old Trees**: what happens to trees that already grow there.
 - **Colours And Blocks**: wood, two cloth colours, the blocks of the ways and of the ground.
 
+## Floating Islands
+
+![The 17 kinds of floating islands](images/features/floating-islands.png)
+
+Click two corners (or more) on the ground they float over: 40 x 40 blocks and up, 120 and more for a village or a great build.
+
+- **Islands**: 17 presets. **On The Big Island**: only trees, a village, a ready scene or a great build; you can change which.
+- **Height**, **Size Of The Big One**, **Little Islands**, **Up And Down**, **Shape Of The Rock** (layers, columns, cone, ragged), **Depth**, **Hills**, **Loose Rocks**.
+- **Bridges** (rope or stone), **Waterfalls** and their length, **Trees**, **Hanging Leaves**, **Glowing Rock**, **Builds On The Little Ones**.
+- **Blocks**: ground, rock and lights of your own.
+
+## Underground City
+
+![The 10 cities, cut open](images/features/underground-city.png)
+
+Click the ground over it: 45 x 45 blocks and up, 100 and more for the terraces. The city lies at its real height; the preview shows it without the roof, above the ground.
+
+- **City**: 10 presets, from dwarven halls to ice.
+- **Cavern**: depth, height, **Terraces**, **River** of water or lava, dripstones.
+- **City**: **Homes In The Walls**, **Houses And Stalls**, **Pillars**, **Hanging Lodges** with bridges, **High Square** over the crossing, **Hole To The Sky**, **Stairs To The Surface**.
+- **Blocks**: rock, walls, roofs and paving of your own.
+
+## Seasons
+
+![A village and a wood in winter, spring and autumn](images/features/seasons.png)
+
+Changes the time of the year of a place that already stands there, yours or not. Click two corners round it; the box goes from **Depth Below** to **Height Above**.
+
+- **Season**: winter, spring, summer, autumn or drought. **Strength**: how much changes.
+- Winter: **Snow Depth**, **Frozen Water**, **Snow On Roofs** (in patches; the rim keeps its colour).
+- Autumn: colour of the **Leaves**, **Leaves On The Ground**. Drought: **Water Sinks**. **Bare Trees** in winter, autumn and drought.
+- Only what lies under the open sky or under leaves changes. Undo brings everything back.
+
 ## Theme Park
 
 Each ride is also available on its own: **Theme Park Rides** in [Utilities](Building-Utilities).
