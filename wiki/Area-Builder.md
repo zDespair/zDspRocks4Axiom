@@ -324,7 +324,19 @@ Click two corners round a finished build and every closed room is furnished at o
 - **Furniture**, **Wood**, **How Much**: the look of all rooms.
 - **Walls In Long Halls** divides a floor that is one long room, with doors. **Length Of A Room** sets how often.
 - **Ladders Between Floors**: only where no stairs go up yet.
-- Rooms that have furniture already are left alone. For one room at a time use [Furnish Room](#furnish-room).
+- **Put Furniture In**: off for paint, walls and ladders only.
+- Rooms that have furniture already get no more of it. For one room at a time use [Furnish Room](#furnish-room).
+
+### Paint The Walls
+
+![Five wallpapers; the outside stays stone](images/features/paint-walls.png)
+
+In **Furnish A Build** and in **Furnish Room**. Changes the blocks of the walls from the inside only: a block with a face in the open air, or one that could be seen past glass, doors, stairs or fences outside, is never touched.
+
+- **Wallpaper**: plain, wood below, stripes, skirting and border, or fields between posts. **Colour Of The Walls**: 12 colours, or **Own Wall Block** and **Own Second Block**.
+- **Colours**: one for every floor, for every room, or for everything.
+- Walls between rooms and walls two blocks thick are painted. An outer wall one block thick is the front too, so it keeps its blocks; **Line Thin Outer Walls** puts a layer of wallpaper before it inside.
+- Posts, lamps and shelves in the wall stay.
 
 ## Settle Into The Land
 

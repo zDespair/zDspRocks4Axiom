@@ -325,7 +325,19 @@ Clique dois cantos em volta de uma construção pronta e todos os cômodos fecha
 - **Furniture**, **Wood**, **How Much**: o estilo de todos os cômodos.
 - **Walls In Long Halls** divide um andar que é um salão só, com portas. **Length Of A Room** define o tamanho.
 - **Ladders Between Floors**: só onde ainda não há escada.
-- Cômodos que já têm móveis ficam como estão.
+- **Put Furniture In**: desligado, faz só pintura, paredes e escadas.
+- Cômodos que já têm móveis não ganham mais.
+
+### Pintar as paredes (Paint The Walls)
+
+![Cinco papéis de parede; por fora continua pedra](images/features/paint-walls.png)
+
+No **Furnish A Build** e no **Furnish Room**. Troca o bloco das paredes só por dentro: bloco com face para o ar livre, ou que dê para ver por trás de vidro, porta, escada ou cerca do lado de fora, nunca é mexido.
+
+- **Wallpaper**: liso, madeira embaixo, listras, rodapé e faixa, ou quadros entre postes. **Colour Of The Walls**: 12 cores, ou **Own Wall Block** e **Own Second Block** para escolher o bloco.
+- **Colours**: uma cor por andar, por cômodo ou para tudo.
+- Pinta divisórias e paredes de 2 blocos. Parede externa de 1 bloco também é a fachada, então fica como está; **Line Thin Outer Walls** coloca uma camada de papel de parede na frente dela, por dentro.
+- Postes, luzes e estantes na parede ficam.
 
 ## Assentar no terreno (Settle Into The Land)
 
