@@ -115,6 +115,7 @@ Clique a área e a água acha o próprio caminho: o mod calcula por onde a chuva
 - **Water**: Rivers And Lakes, One Big River, Mountain Streams, Lakes Only ou Pond Land. Ajusta os números abaixo.
 - **Rivers** e **Side Streams**: quantos rios, e quantos afluentes entram neles. **Width** e **Depth** valem para o fim do maior rio.
 - **Main River Flows Through**: o maior rio entra pelo lado oposto da área, em vez de nascer dentro dela.
+- **Main River Runs To**: o lado da área por onde o maior rio sai (North = norte, North West = noroeste...); ele entra pelo lado oposto, em qualquer seed. Os outros rios continuam seguindo o terreno. By Seed = onde o chão é mais baixo.
 - **Winding**: as curvas crescem sozinhas, como em um rio de verdade: praia do lado de dentro, barranco e água funda do lado de fora. Voltas cujas pontas se encontram são cortadas e podem ficar para trás como água parada. As encostas seguram o rio no vale.
 - Rios largos ganham ilhas. Os degraus da água são corredeiras irregulares com pedras.
 - **Fill Hollows**: baixadas naturais viram lago. **More Lakes** cava lagos novos em lugares planos por onde passa muita água.

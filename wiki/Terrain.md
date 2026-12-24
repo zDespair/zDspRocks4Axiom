@@ -22,6 +22,14 @@ Options for any relief, in **Squares, Glitch & Walking** and **Decay**:
 
 **Topics:** [Great Lands](#great-lands) · [Canyons & Mesas](#canyons--mesas) · [Fantasy Lands](#fantasy-lands) · [Hills & Plains](#hills--plains) · [Mountains](#mountains) · [Caves & Layers](#caves--layers)
 
+## Directions
+
+- **Runs To** (section Shape): the compass direction of the canyon, valley, river or ridge. It is there for all Great Lands and for the reliefs Canyon, Mountains and Dunes. By Seed = another direction with every seed.
+- **Stand In The** (section Landmarks): the side of the terrain where the landmarks stand.
+- **Look To** (section Landmarks): where slabs rise to, horns lean to and arches open to.
+
+North is the north of the world (towards smaller z). Rotation under Placement turns the finished piece, so leave it at 0 to keep the direction you chose.
+
 ## Great Lands
 
 114 whole landscapes: 52 after real places, 29 that never were and 33 plains. They are the first in the preset menu. Drawn for Size 256 (96 to 512 works). Lands by the sea stand so that the water is level with the ground you click; the sky lands have a **Float Height**.

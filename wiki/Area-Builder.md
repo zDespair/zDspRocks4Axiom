@@ -115,6 +115,7 @@ Click the area and the water finds its own way: it is calculated where rain runs
 - **Water**: Rivers And Lakes, One Big River, Mountain Streams, Lakes Only or Pond Land. It sets the numbers below.
 - **Rivers** and **Side Streams**: how many, and how many smaller ones run into them. **Width** and **Depth** are those at the end of the biggest river.
 - **Main River Flows Through**: the biggest river comes in on the far side of the area instead of having its spring inside.
+- **Main River Runs To**: the side of the area where the biggest river leaves (North, North East, ...); it comes in on the opposite side, with every seed. The other rivers still follow the ground. By Seed = where the ground is lowest.
 - **Winding**: bends grow by themselves like in a real river: a beach on the inner side, a steep bank and deep water on the outer one. Loops whose ends meet are cut off and can stay behind as still water. Slopes hold the river in its valley.
 - Wide rivers get islands. Steps in the water are ragged rapids with stones.
 - **Fill Hollows**: natural hollows become lakes. **More Lakes** digs new ones into level places where a lot of water comes past.

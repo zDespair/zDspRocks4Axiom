@@ -87,6 +87,9 @@ They are in the same list, **Add An Area**.
 - **Town**: click its outline and choose a style or a European city. **Level The Ground Under Towns** flattens the hills there a little. More options are in the Area Builder.
 - **River**: click along its way, two points or more. It runs from the higher end to the lower one and winds between your points. **Bridges By Themselves** puts a bridge where it runs straight, about one for every 130 blocks.
 - **Rivers By Themselves** and **Lakes By Themselves** (above the list of regions): rivers that find their own way over the finished land, from the hills to the lowest places and the outline, with bridges if you like. They do not show in the plan.
+- **Biggest River Runs To**: the side of the land where the biggest of these rivers leaves, whatever the seed.
+- **Runs To** (in a biome with canyons, mountains, hills, dunes, plateaus or a Great Land): the compass direction its canyon, river, valley or ridges run to. A canyon then always goes through the middle of the region.
+- **Look To** (in an area for landmarks, and under Landmarks): where an arch opens, a rock leans, the water falls or a rift runs to. Landmarks that look the same from all sides do not have it.
 - **Bridge**: click both ends. It lies along the grid. Six styles.
 
 ![Two lands with rivers that found their own way](images/features/land-rivers.png)

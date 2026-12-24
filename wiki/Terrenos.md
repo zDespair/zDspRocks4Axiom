@@ -22,6 +22,14 @@ Opções para qualquer relevo, em **Squares, Glitch & Walking** e **Decay**:
 
 **Tópicos:** [Great Lands](#great-lands) · [Canyons & Mesas](#canyons--mesas) · [Fantasy Lands](#fantasy-lands) · [Hills & Plains](#hills--plains) · [Mountains](#mountains) · [Caves & Layers](#caves--layers)
 
+## Direções
+
+- **Runs To** (seção Shape): a direção do cânion, vale, rio ou crista. Existe em todos os Great Lands e nos relevos Canyon, Mountains e Dunes. By Seed = outra direção a cada seed.
+- **Stand In The** (seção Landmarks): o lado do terreno onde ficam os landmarks.
+- **Look To** (seção Landmarks): para onde as lajes sobem, os chifres se inclinam e os arcos abrem.
+
+North é o norte do mundo (z menor). A Rotation em Placement gira a peça pronta, então deixe em 0 para manter a direção escolhida.
+
 ## Great Lands
 
 114 paisagens inteiras: 52 de lugares reais, 29 de fantasia e 33 planícies. São as primeiras do menu de presets. Foram desenhadas para Size 256 (funciona de 96 a 512). Nos terrenos de mar, a água fica no nível do chão clicado; os do céu têm **Float Height**.

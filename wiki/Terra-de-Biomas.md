@@ -87,6 +87,9 @@ Ficam na mesma lista, **Add An Area**.
 - **Town** (cidade): clique o contorno e escolha um estilo ou uma cidade europeia. **Level The Ground Under Towns** aplaina um pouco os morros ali. As outras opções estão no Construtor de Áreas.
 - **River** (rio): clique ao longo do caminho, dois pontos ou mais. Ele corre da ponta mais alta para a mais baixa e faz curvas entre os seus pontos. **Bridges By Themselves** coloca pontes onde ele corre reto, mais ou menos uma a cada 130 blocos.
 - **Rivers By Themselves** e **Lakes By Themselves** (acima da lista de regiões): rios que acham o próprio caminho pelo terreno pronto, dos morros até as partes baixas e o contorno, com pontes se você quiser. Eles não aparecem no plano.
+- **Biggest River Runs To**: o lado do terreno por onde sai o maior desses rios, em qualquer seed.
+- **Runs To** (em bioma com cânion, montanhas, morros, dunas, platôs ou um dos Great Lands): a direção para onde correm o cânion, o rio, o vale ou as cristas. O cânion então sempre passa pelo meio da região.
+- **Look To** (em uma área de landmarks e na seção Landmarks): para onde o arco abre, a rocha se inclina, a água cai ou a fenda corre. Landmarks iguais de todos os lados não têm essa opção.
 - **Bridge** (ponte): clique as duas pontas. Ela fica alinhada à grade. Seis estilos.
 
 ![Dois terrenos com rios que acharam o próprio caminho](images/features/land-rivers.png)
