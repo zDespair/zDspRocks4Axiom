@@ -23,9 +23,9 @@ Apartment towers, twin towers, hospital and hotel have a real inside: a stairwel
 
 ![The Type menu](images/features/types.png)
 
-The **Type** menu has 18 kinds of structures and 10 of utilities, each with its picture. Presets that are only another colour or ground plan of one in the list are left out; **All Presets** brings them back. The headings below still go by the finer groups.
+The **Type** menu has 17 kinds of structures and 10 of utilities, each with its picture. Presets that are only another colour or ground plan of one in the list are left out; **All Presets** brings them back. The headings below still go by the finer groups.
 
-**Types:** [Storybook Houses](#storybook-houses) · [Grand Town Houses](#grand-town-houses) · [Stacked Cities](#stacked-cities) · [Great Castles](#great-castles) · [Great Monuments](#great-monuments) · [Great Steampunk](#great-steampunk) · [Cyberpunk Buildings](#cyberpunk-buildings) · [Walls, Arches & Pillars](#walls-arches--pillars) · [Layout & Flying](#layout--flying) · [Detailed Houses](#detailed-houses) · [Timber Houses](#timber-houses) · [Village Houses](#village-houses) · [Modern Houses](#modern-houses) · [European House](#european-house) · [Japanese Houses](#japanese-houses) · [Swiss Chalets](#swiss-chalets) · [Mediterranean Houses](#mediterranean-houses) · [Pueblo Houses](#pueblo-houses) · [Viking Longhouses](#viking-longhouses) · [Log Cabins](#log-cabins) · [Fairy House](#fairy-house) · [Mushroom House](#mushroom-house) · [Haunted House](#haunted-house) · [Pirate House](#pirate-house) · [Ship House](#ship-house) · [Magic Shrine](#magic-shrine) · [City Buildings](#city-buildings) · [Public Buildings](#public-buildings) · [Steampunk Buildings](#steampunk-buildings) · [Airship Platform](#airship-platform) · [Apartments & Towers](#apartments--towers) · [Town Houses (Row)](#town-houses-row) · [Corner Buildings](#corner-buildings) · [Favela](#favela) · [Tower](#tower) · [Grand Tower](#grand-tower) · [Lighthouse](#lighthouse) · [Church](#church) · [Cathedral](#cathedral) · [Lamp Posts & Power Lines](#lamp-posts--power-lines)
+**Types:** [Storybook Houses](#storybook-houses) · [Grand Town Houses](#grand-town-houses) · [Stacked Cities](#stacked-cities) · [Great Castles](#great-castles) · [Great Monuments](#great-monuments) · [Churches, Palaces & Lighthouses](#churches-palaces--lighthouses) · [Great Steampunk](#great-steampunk) · [Cyberpunk Buildings](#cyberpunk-buildings) · [Walls, Arches & Pillars](#walls-arches--pillars) · [Layout & Flying](#layout--flying) · [Detailed Houses](#detailed-houses) · [Timber Houses](#timber-houses) · [Village Houses](#village-houses) · [Modern Houses](#modern-houses) · [European House](#european-house) · [Japanese Houses](#japanese-houses) · [Swiss Chalets](#swiss-chalets) · [Mediterranean Houses](#mediterranean-houses) · [Pueblo Houses](#pueblo-houses) · [Viking Longhouses](#viking-longhouses) · [Log Cabins](#log-cabins) · [Fairy House](#fairy-house) · [Mushroom House](#mushroom-house) · [Haunted House](#haunted-house) · [Pirate House](#pirate-house) · [Ship House](#ship-house) · [Magic Shrine](#magic-shrine) · [City Buildings](#city-buildings) · [Public Buildings](#public-buildings) · [Steampunk Buildings](#steampunk-buildings) · [Airship Platform](#airship-platform) · [Apartments & Towers](#apartments--towers) · [Town Houses (Row)](#town-houses-row) · [Corner Buildings](#corner-buildings) · [Favela](#favela) · [Tower](#tower) · [Grand Tower](#grand-tower) · [Lighthouse](#lighthouse) · [Church](#church) · [Cathedral](#cathedral) · [Lamp Posts & Power Lines](#lamp-posts--power-lines)
 
 ### Every click another house
 
@@ -104,6 +104,18 @@ For Great Castles, Great Steampunk and Cyberpunk Buildings (only **Variety** for
 - **Variety**: how much each seed changes the width, depth and height, the places and heights of the parts, swaps left and right and adds towers and wings. 0 = always the same plan and size.
 - **Random Plan**: each seed picks one of the plans of the type, with the blocks you chose.
 
+
+## Churches, Palaces & Lighthouses
+
+![All churches, palaces, towers and lighthouses](images/features/churches-palaces-towers.png)
+
+36 presets on 16 plans, in the menu under **Churches, Palaces, Towers & Lighthouses**.
+
+- **Plans**: Village Church, Twin Tower Minster, Church With A Crossing Tower, Domed Basilica, Stave Church, Abbey With A Cloister, White Timber Church, Chateau With Round Towers, Domed Palace, Clock Tower, Watch Tower, Wizard Tower, Tall Lighthouse, Lighthouse On A Rock, Lighthouse House and Castle Lighthouse.
+- **Tower Roof**: pyramid, eight-sided spire, spire with pinnacles, bell-shaped helm or battlements; By Seed draws one. Lighthouses have **Pattern Of The Tower** instead: bands, a turning stripe, stone, chequers, eight-sided.
+- **Pointed Arches** goes from round to pointed, **Roof Steepness** from flat to steep. **Width**, **Depth** and **Height** up to 300.
+- **Furnished Inside**: benches, altar and lamps in churches, stairs or ladders in towers.
+- The seed changes the plan too: the tower of a village church stands beside it, in front or over the crossing.
 
 ## Great Monuments
 
