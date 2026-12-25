@@ -184,6 +184,7 @@ Dezesseis tipos de nave: cargueiros, cruzadores, caças, discos, encouraçados, 
 | ![Rooftop Channel Letters](images/utilities/156.png)<br>**29. Rooftop Channel Letters** | ![Retro Diner Sign](images/utilities/157.png)<br>**30. Retro Diner Sign** | ![Stair-Rounded Letters](images/utilities/letters-1.png)<br>**31. Stair-Rounded Letters** | ![Tall Letters](images/utilities/letters-2.png)<br>**32. Tall Letters** |
 | ![Small Slab Letters](images/utilities/letters-3.png)<br>**33. Small Slab Letters** | ![Fence Letters](images/utilities/letters-4.png)<br>**34. Fence Letters** | ![Wall Letters](images/utilities/letters-5.png)<br>**35. Wall Letters** | ![Post & Gate Letters](images/utilities/letters-6.png)<br>**36. Post & Gate Letters** |
 | ![Trapdoor Board Letters](images/utilities/letters-7.png)<br>**37. Trapdoor Board Letters** | ![Trapdoor-Framed Letters](images/utilities/letters-8.png)<br>**38. Trapdoor-Framed Letters** | ![Log Beam Letters](images/utilities/letters-9.png)<br>**39. Log Beam Letters** | ![Light Tube Letters](images/utilities/letters-10.png)<br>**40. Light Tube Letters** |
+| ![Wooden Serif Letters](images/utilities/letters-11.png)<br>**41. Wooden Serif Letters** | ![Stone Serif Letters](images/utilities/letters-12.png)<br>**42. Stone Serif Letters** |  |  |
 
 ## Maze
 

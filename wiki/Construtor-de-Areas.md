@@ -488,9 +488,11 @@ NPCs, hologramas e a ida para outros servidores vêm dos seus plugins. Os portai
 
 ![Peças do meio e molduras de portal](images/features/lobby-parts.png)
 
-![Os 11 tipos de letra](images/features/letter-fonts.png)
+![Os 13 tipos de letra](images/features/letter-fonts.png)
 
-**Letters Of** escolhe do que as letras são feitas: blocos, escadas, lajes, cercas, muros, postes com portões, alçapões, vigas de tronco ou luz. Letra fina se lê melhor com **Board Behind The Letters**. As mesmas letras estão na ferramenta de construção, em **Billboard / Sign**.
+**Letters Of** escolhe do que as letras são feitas: blocos, escadas, lajes, cercas, muros, postes com portões, alçapões, vigas de tronco, luz, ou **Serif Of Wood** e **Serif Of Stone**: letras grossas com serifa, de escadas e lajes, com alçapões encaixados nas hastes de madeira. Letra fina se lê melhor com **Board Behind The Letters**. As mesmas letras estão na ferramenta de construção, em **Billboard / Sign**.
+
+![As letras com serifa](images/features/letter-serif.png)
 
 ## Vila nas árvores (Tree Village)
 
