@@ -489,7 +489,7 @@ NPCs, holograms and the way to other servers come from your plugins. The portals
 
 ![The 13 kinds of letters](images/features/letter-fonts.png)
 
-**Letters Of** chooses what the names are made of: blocks, stairs, slabs, fences, walls, posts and gates, trapdoors, log beams, light, or **Serif Of Wood** and **Serif Of Stone**: thick book letters with feet, of stairs and slabs, with trapdoors sunk into the wooden stems. Thin letters are read better with **Board Behind The Letters**. The same letters are in the Building tool under **Billboard / Sign**.
+**Letters Of** chooses what the names are made of: blocks, stairs, slabs, fences, walls, posts and gates, trapdoors, log beams, light, or **Serif Of Wood** and **Serif Of Stone**: book letters with feet, whose thick strokes are blocks, stairs and slabs and whose thin strokes are trapdoors and fence posts, or walls and slabs in stone. Thin letters are read better with **Board Behind The Letters**. The same letters are in the Building tool under **Billboard / Sign**.
 
 ![The serif letters](images/features/letter-serif.png)
 

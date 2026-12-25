@@ -490,7 +490,7 @@ NPCs, hologramas e a ida para outros servidores vêm dos seus plugins. Os portai
 
 ![Os 13 tipos de letra](images/features/letter-fonts.png)
 
-**Letters Of** escolhe do que as letras são feitas: blocos, escadas, lajes, cercas, muros, postes com portões, alçapões, vigas de tronco, luz, ou **Serif Of Wood** e **Serif Of Stone**: letras grossas com serifa, de escadas e lajes, com alçapões encaixados nas hastes de madeira. Letra fina se lê melhor com **Board Behind The Letters**. As mesmas letras estão na ferramenta de construção, em **Billboard / Sign**.
+**Letters Of** escolhe do que as letras são feitas: blocos, escadas, lajes, cercas, muros, postes com portões, alçapões, vigas de tronco, luz, ou **Serif Of Wood** e **Serif Of Stone**: letras com serifa em que o traço grosso é de blocos, escadas e lajes e o traço fino é de alçapões e cercas, ou de muros e lajes na pedra. Letra fina se lê melhor com **Board Behind The Letters**. As mesmas letras estão na ferramenta de construção, em **Billboard / Sign**.
 
 ![As letras com serifa](images/features/letter-serif.png)
 
