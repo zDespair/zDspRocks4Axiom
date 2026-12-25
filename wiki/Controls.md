@@ -94,3 +94,9 @@ With **Deferred** off, each click places right away.
 - **Face Player Direction** turns each new preview to where you're looking. The Rotate sliders are added on top.
 - **Follow Terrain** fits the rocks to the ground again each time you move the preview. **Adapt To Terrain** does the same for metaballs and erosion.
 - **Place Without Confirmation** skips the preview: right-click places right away.
+
+## Long work
+
+Work that takes a while shows a card in the corner of the world: what is being done, how far it is, and **Cancel**. Big previews grow from the ground up over many frames, so the game goes on meanwhile. Before more than 350,000 blocks are put into the world, a page with the picture of the tool says so: that last step holds the game for a moment, because Axiom takes all blocks as one step (and one Ctrl+Z takes them back). **Delete** still cancels before it.
+
+![The card and the page](images/features/progress.png)

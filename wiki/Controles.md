@@ -94,3 +94,9 @@ Com **Deferred** desligado, cada clique já coloca.
 - **Face Player Direction** vira cada preview novo para onde você está olhando. Os sliders de Rotate somam por cima.
 - **Follow Terrain** reajusta as rochas ao chão sempre que você move o preview. **Adapt To Terrain** faz o mesmo para metaballs e erosão.
 - **Place Without Confirmation** pula o preview: o clique direito já coloca.
+
+## Trabalho demorado
+
+O que demora mostra um cartão no canto do mundo: o que está sendo feito, quanto já foi e **Cancel**. Previews grandes crescem do chão para cima em vários quadros, então o jogo continua andando. Antes de colocar mais de 350 mil blocos, uma página com a imagem da ferramenta avisa: esse último passo segura o jogo por um momento, porque o Axiom recebe todos os blocos de uma vez (e um Ctrl+Z desfaz tudo). **Delete** ainda cancela antes disso.
+
+![O cartão e a página](images/features/progress.png)
