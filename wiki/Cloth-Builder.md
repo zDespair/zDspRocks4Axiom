@@ -47,7 +47,7 @@ Under **Points** you can move any point block by block, also up into the air. **
 - **Next Click Adds** says which kind the next click is. After three arm points the dragon wing goes on to finger tips by itself.
 - **Give Me All The Points**: click only shoulder and tip, and this button puts a point on every joint and end, ready to drag.
 - **Add A Point After It** puts one halfway to the next. **Make It ...** changes the kind of the chosen point.
-- **Both Wings** makes the mirror. **Depth** and **Lies Flat** only count while you have not set the ends yourself.
+- You make one wing at a time. **Mirror The Wing** (off at first) adds the other one as its mirror. **Depth** and **Lies Flat** only count while you have not set the ends yourself.
 
 ## Colours and finish
 

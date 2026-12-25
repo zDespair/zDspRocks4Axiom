@@ -47,7 +47,7 @@ Em **Points** dá para mover qualquer ponto bloco a bloco, até no ar. **Lift** 
 - **Next Click Adds** diz qual tipo o próximo clique cria. Depois de três pontos de braço, a asa de dragão passa sozinha para as pontas dos dedos.
 - **Give Me All The Points**: clique só no ombro e na ponta, e este botão coloca um ponto em cada junta e em cada ponta para você arrastar.
 - **Add A Point After It** cria um ponto no meio do caminho até o próximo. **Make It ...** troca o tipo do ponto escolhido.
-- **Both Wings** faz a asa espelhada. **Depth** e **Lies Flat** só valem enquanto você não marcou as pontas.
+- É uma asa por vez. **Mirror The Wing** (começa desligado) cria a outra espelhada. **Depth** e **Lies Flat** só valem enquanto você não marcou as pontas.
 
 ## Cores e acabamento
 
