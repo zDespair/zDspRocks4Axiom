@@ -10,9 +10,11 @@ A área pode ter até 384 blocos de comprimento. Áreas grandes ou densas levam 
 
 ## Floresta (Forest)
 
-![Os 18 tipos de floresta](images/features/forests.png)
+![Os 57 tipos de floresta](images/features/forests.png)
 
-- **Forest**: a mistura de árvores, arbustos, cogumelos, plantas e chão.
+- **Forest**: 57 misturas de árvores, arbustos, plantas e chão. **Green Woods**: Temperate, Oak Wood, Old Mossy Wood, Birch & Aspen, Mountain Mixed Wood, Apple Orchard, Stylized Wood; **Conifers**: Pine, Fir Wood, Tall Pine Stand, Larch Wood, Redwood, Red Cloud Pines; **Warm & Dry**: Savanna, Baobab Plain, Dragon Blood Highland, Joshua Tree Desert, Eucalyptus Wood, Olive Grove, Italian Cypress Wood, Palm Coast; **Water & Jungle**: Jungle, Rain Forest, Bamboo Grove, Swamp, Cypress Swamp, Mangrove Shore, Willow Banks; **Autumn & Gold**: Autumn, Red Maple Wood, Golden Aspen & Ginkgo, Golden Cloud Trees, Golden Glade; **Blossom**: Cherry, Cherry & Cloud Pine, Magnolia Wood, Wisteria Wood, Jacaranda Wood, Flowering Azalea Wood, Orchard Colours; **Snow**: Snowy, Snowy Firs, Frozen Wood, Cartoon Snow; **Dark & Dead**: Dark Forest, Blackwood, Ghost Wood, Burnt & Dead, Dead Swamp; **Cartoon & Fantasy**: Cartoon, Cartoon Conifers, Cartoon Autumn, Cartoon Candy, Stylized Fantasy; **Nether & Mushrooms**: Crimson, Warped, Giant Mushrooms.
+- **Own Trees**: até quatro árvores da ferramenta de árvores no lugar das da floresta. Arbustos, plantas e chão continuam os mesmos.
+- **Mushrooms** começa em 0: nenhuma floresta tem cogumelo até você aumentar. Só a Giant Mushrooms é feita deles.
 - **Density**: de árvores bem separadas até copas encostadas.
 - **Small Trees**, **Bushes**, **Mushrooms**, **Plants**, **Fallen Logs** (troncos caídos) e **Rocks**: a quantidade de cada um. Em 0, não aparece.
 - **Clearings**: clareiras com grama e flores.
