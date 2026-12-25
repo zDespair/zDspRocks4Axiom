@@ -354,6 +354,58 @@ Para construção que flutua, afunda no morro ou parece só largada ali. Clique 
 - **Path From The Doors**: seis tipos de caminho, com meio degrau na subida e lanternas. Sem porta, procura um portão.
 - **Bushes & Flowers**, **Stones**: arbusto nunca fica na frente de janela ou porta.
 
+## Planificar terreno (Flatten Land)
+
+![Um nível, terraços e planícies calmas](images/features/flatten.png)
+
+Deixa o terreno pronto para construir. Clique em dois cantos para um retângulo ou em mais para qualquer contorno. **What To Do** tem três modos:
+
+- **One Level**: um lugar plano. **Height** escolhe a altura: a que move menos terra, ou a do canto mais baixo, mais alto ou primeiro. **Higher Or Lower** soma blocos.
+- **Terraces**: degraus morro acima, com **Step Height** blocos cada.
+- **Calm The Plains**: para terreno grande. Só tira o sobe-e-desce das planícies; morros, montanhas e encostas ficam com todos os blocos. **What Counts As Plain** define quanto o chão pode variar para contar como planície, **Smoothing** a largura das ondulações que somem e **How Calm** quanto delas.
+
+**Edges** encontra o terreno em volta com rampa suave, muro de pedra ou corte reto. **Surface** troca o bloco de cima. Com **Clear Trees & Plants** desligado, as árvores ficam e acompanham o chão. As construções dentro nunca são mexidas.
+
+## Suavizar emendas (Blend Edges)
+
+![Blend Edges, Paths Between Doors e Wall Around](images/features/blend-paths-wall.png)
+
+Tira a emenda entre dois terrenos, ou entre um terreno do mod e o mundo. Clique em volta da emenda, com terra dos dois lados dentro. **Smoothing** estica o degrau, **Mix The Grounds** faz os blocos de um lado entrarem no outro em línguas e **Uneven** deixa a encosta nova natural. As árvores acompanham o chão.
+
+## Caminhos entre portas (Paths Between Doors)
+
+Clique em volta de casas prontas: todas as portas no nível do chão são ligadas por uma rede de caminhos. Eles se ramificam, desviam de árvores e paredes, sobem com meio degrau e atravessam água sobre um deck. **Join Old Paths** aproveita os caminhos que já existem. São seis tipos ou um bloco seu, largura de 1 a 7, com lanternas se quiser.
+
+## Muralha em volta (Wall Around)
+
+Clique nos cantos e a muralha se fecha sozinha. **Kind** tem todos os muros, cercas vivas e cercas do River & Path. Ela segue o relevo, para nas casas que estão no caminho e abre um portão onde passa uma estrada (**Gates**: também um por lado, um só ou nenhum).
+
+## Margens (Dress The Shore)
+
+![As 6 margens](images/features/shores.png)
+
+Muda uma margem que já existe: areia, pedras, juncos e lama, campo, deck de madeira ou cais de pedra. Clique em volta dela, com água e terra dentro. **Width** é até onde chega dos dois lados.
+
+## Porão (Cellar Below)
+
+![Os 9 porões, vistos por cima](images/features/cellars.png)
+
+Escava um porão embaixo de uma casa pronta. Clique em dois cantos bem junto da casa. A escada desce encostada numa parede de dentro; casas pequenas ganham escada de mão sob um alçapão. **Hidden Way Out** cria uma passagem baixa até um alçapão lá fora; a linha de status diz onde ela sai.
+
+## Fundo distante (Backdrop)
+
+![Os 7 fundos](images/features/backdrops.png)
+
+Cenário distante para prints: só o lado que se vê, uma casca de blocos. Clique em dois cantos em volta do lugar que será olhado. **Side** e **Opening Angle** escolhem o pedaço do horizonte, **Rows** põe fileiras mais claras atrás. A linha de status diz a render distance necessária. Blocos que já existem ficam.
+
+## Esvaziar uma construção (Empty A Build)
+
+![Construções sem nada dentro](images/features/no-interior.png)
+
+Tira tudo de dentro de uma construção pronta e põe um bloco logo atrás de cada janela e porta, para parecer fechada por fora. Escolha um bloco escuro, branco como cortina, um que brilha para janela acesa ou qualquer outro.
+
+Construções novas têm o mesmo em **No Interior** no gerador de construções; vilas, ruas e cidades em **No Interiors**.
+
 ## Detalhar uma parede (Detail A Wall)
 
 ![Uma parede lisa em seis estilos](images/features/detail-wall.png)

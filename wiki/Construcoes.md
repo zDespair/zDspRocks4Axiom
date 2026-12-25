@@ -203,6 +203,8 @@ Valem para Great Castles, Great Steampunk e Cyberpunk Buildings (só **Variety**
 
 ![Castelos, casas e torres cortados](images/features/rooms-buildings.png)
 
+**No Interior** é o contrário: nada é feito por dentro, só um bloco à sua escolha logo atrás de cada janela e porta.
+
 A caixa **Rooms Inside** aparece em toda construção com andares fechados. Ela põe paredes ou anteparas com portas, escadas entre os andares, uma escotilha para o convés dos navios e os móveis.
 
 - **Kind Of Rooms**: *By The Building* escolhe o que combina: porão de carga, convés de canhões, beliches e cabine do capitão nos veleiros; casa de máquinas, enfermaria e sala de controle nos navios de aço; sala de torpedos nos submarinos; trono, salões, alojamento, prisão e adega nos castelos; escritórios nos arranha-céus. Dá para escolher qualquer outro conjunto.

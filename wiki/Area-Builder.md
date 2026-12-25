@@ -353,6 +353,58 @@ For a build that hovers, sinks into a hill or just stands there like a toy. Clic
 - **Path From The Doors**: six kinds, with half steps on slopes and lanterns beside it. Without a door it looks for a gateway.
 - **Bushes & Flowers**, **Stones**: bushes never stand before a window or a door.
 
+## Flatten Land
+
+![One level, terraces and calm plains](images/features/flatten.png)
+
+Makes land ready to build on. Click two corners for a rectangle or more for any outline. **What To Do** has three ways:
+
+- **One Level**: one flat place. **Height** picks the level: the one that moves the least earth, the lowest, highest or first corner. **Higher Or Lower** adds blocks to it.
+- **Terraces**: steps up a hill, each **Step Height** blocks higher.
+- **Calm The Plains**: for big land. Only the small ups and downs of flat country go; hills, mountains and their slopes keep every block. **What Counts As Plain** sets how much the land may rise and fall to be a plain, **Smoothing** how wide the waves are that go, **How Calm** how much of them.
+
+**Edges** meet the land with a soft slope, a stone wall or a straight cut. **Surface** changes the top block. **Clear Trees & Plants** off = trees stay and move with the ground. Builds inside are never touched.
+
+## Blend Edges
+
+![Blend Edges, Paths Between Doors and Wall Around](images/features/blend-paths-wall.png)
+
+Takes the seam out between two grounds, or between a terrain of the mod and the world. Click corners round the seam, with land of both sides inside. **Smoothing** draws the step out, **Mix The Grounds** lets the blocks of both sides reach into each other in tongues, **Uneven** keeps the new slope natural. Trees move with the ground.
+
+## Paths Between Doors
+
+Click corners round finished houses: every door at the ground is joined to the others with one net of paths. They branch off each other, go round trees and walls, climb with half steps and cross water on a deck. **Join Old Paths** starts from paths that are there already. Six kinds of path or a block of your own, any width from 1 to 7, lanterns if you like.
+
+## Wall Around
+
+Click the corners and the wall closes by itself. **Kind** has all walls, hedges and fences of River & Path. It follows the land, ends at houses that stand in its way, and has a gate wherever a path goes through (**Gates**: also one on every side, one in all, or none).
+
+## Dress The Shore
+
+![The 6 shores](images/features/shores.png)
+
+Changes a bank that is already there: sand, pebbles and boulders, reeds and mud, meadow, a wooden boardwalk or a stone quay. Click corners round it with water and land inside. **Width** is how far it reaches on both sides of the edge.
+
+## Cellar Below
+
+![The 9 cellars, cut open](images/features/cellars.png)
+
+Digs a cellar under a house that already stands. Click two corners close round the house. The stairs go down along a wall inside it; small houses get a ladder under a trapdoor. **Hidden Way Out** adds a low passage to a trapdoor in the open; the status line says where it comes up.
+
+## Backdrop
+
+![The 7 backdrops](images/features/backdrops.png)
+
+Far scenery for pictures: only the side that is seen, as a skin of blocks. Click two corners round the place that is looked at. **Side** and **Opening Angle** choose the part of the horizon, **Rows** put paler ones behind. The status line says which render distance it needs. Blocks that are there already stay.
+
+## Empty A Build
+
+![Builds with nothing inside](images/features/no-interior.png)
+
+Takes everything out of a finished build and puts one block right behind every window and door, so it looks shut from outside. Choose a dark block, white like curtains, a glowing one for lit windows, or any other.
+
+New builds have the same as **No Interior** in the Building Generator, villages, streets and cities as **No Interiors**.
+
 ## Detail A Wall
 
 ![One plain wall in six styles](images/features/detail-wall.png)

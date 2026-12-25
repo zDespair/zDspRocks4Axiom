@@ -203,6 +203,8 @@ For Great Castles, Great Steampunk and Cyberpunk Buildings (only **Variety** for
 
 ![Castles, houses and towers cut open](images/features/rooms-buildings.png)
 
+**No Interior** is the opposite: nothing is built inside, only one block of your choice right behind every window and door.
+
 The checkbox **Rooms Inside** is there for every build with closed floors. It adds walls or bulkheads with doors, ladders between the floors, a hatch to the open deck of a ship, and furniture.
 
 - **Kind Of Rooms**: *By The Building* picks what suits: cargo hold, gun deck, bunk rooms and captain's cabin in sailing ships; engine rooms, clinic and control room in steel ships; torpedo room in submarines; throne room, halls, barracks, prison and cellar in castles; offices in skyscrapers. Any other set can be chosen.
