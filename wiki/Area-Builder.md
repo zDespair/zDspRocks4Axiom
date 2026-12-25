@@ -1,6 +1,6 @@
 # Area Builder
 
-Click the corners of an area and it is filled with a whole forest, village, harbor, dungeon or theme park. It also makes streets with houses, ground details and islands, furnishes rooms and changes the blocks of finished builds. Choose which one with **Type**.
+Click the corners of an area and it is filled with a whole forest, village, harbor, dungeon or theme park. It also makes server lobbies, streets with houses, ground details and islands, furnishes rooms and changes the blocks of finished builds. Choose which one with **Type**.
 
 1. Right-click two opposite corners for a rectangle, or three and more corners for any outline.
 2. Wait for the preview. **Reroll** gives another version with the same options.
@@ -458,6 +458,38 @@ Repairs a build that already stands. Click two corners round it and tick what it
 - **Things Without A Hold**: plants, torches, lanterns, carpets and rails over air.
 - **Grass & Dirt**: grass under blocks turns to dirt, bare dirt beside grass turns to grass.
 - **Leaves Never Decay**.
+
+## Server Lobby
+
+![The 15 themes](images/features/lobby-themes.png)
+
+The lobby of a server with one click: a round square with a mosaic, something great in the middle, a portal with its name for every game mode, houses and things of the theme all round, and a giant chest for cosmetics. The status line says where the spawn and every portal are.
+
+- **Theme**: 15, from a fairytale kingdom to a neon city. It sets blocks, trees, houses, portals and the middle; each can be changed by itself.
+- **Stands On**: a floating island, the ground, a valley with cliffs or a domed hall. **Size**: 28 to 110 from the middle to the edge.
+- **Portals**: 1 to 12, their **Names** with commas between them. Nine frames, four fillings, one colour or each its own. **Each On An Island Of Its Own** puts them on small islands with bridges.
+- **Round The Square**: how many houses, things of the theme, trees and hills.
+- **For The Server**: cosmetics chests, stands for NPCs and crates, blank boards, a parkour course, light everywhere, an invisible wall.
+
+NPCs, holograms and the way to other servers come from your plugins. The portals hold no real portal blocks, which would send players to the Nether.
+
+### Mountains and great lands
+
+![Relief and bases](images/features/lobby-relief.png)
+
+**Relief** puts a mountain at the back, all round or here and there, with water coming down its cliffs, or lets the gardens climb in terraces.
+
+![Great lands behind a lobby](images/features/lobby-lands.png)
+
+**A Great Land Behind It** grows one of the 106 real places and fantasy lands of the Terrain tool out of the back of the lobby. **Fits The Theme** picks one: Mount Fuji for the Cherry Temple, a volcano for the Infernal Court. Its size is 90 to 220 blocks. These lobbies have 1 to 2.4 million blocks.
+
+### Middle, portals and letters
+
+![Pieces for the middle and portal frames](images/features/lobby-parts.png)
+
+![The 11 kinds of letters](images/features/letter-fonts.png)
+
+**Letters Of** chooses what the names are made of: blocks, stairs, slabs, fences, walls, posts and gates, trapdoors, log beams or light. Thin letters are read better with **Board Behind The Letters**. The same letters are in the Building tool under **Billboard / Sign**.
 
 ## Tree Village
 

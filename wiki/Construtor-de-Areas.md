@@ -460,6 +460,38 @@ Conserta uma construção pronta. Clique em dois cantos em volta e marque o que 
 - **Grass & Dirt**: grama debaixo de bloco vira terra, terra exposta ao lado de grama vira grama.
 - **Leaves Never Decay**: as folhas não caem mais.
 
+## Lobby de servidor (Server Lobby)
+
+![Os 15 temas](images/features/lobby-themes.png)
+
+Um lobby de servidor com um clique: praça redonda com mosaico, uma peça grande no meio, um portal com nome para cada modo de jogo, casas e objetos do tema em volta e um baú gigante de cosméticos. A linha de status diz onde ficam o spawn e cada portal.
+
+- **Theme**: 15, do reino de conto de fadas à cidade neon. Define blocos, árvores, casas, portais e a peça do meio; cada um pode ser trocado separadamente.
+- **Stands On**: ilha flutuante, chão, vale com penhascos ou salão com cúpula. **Size**: de 28 a 110, do meio até a borda.
+- **Portals**: de 1 a 12, com os nomes em **Names** separados por vírgula. Nove molduras, quatro recheios, uma cor só ou uma para cada. **Each On An Island Of Its Own** põe cada um numa ilhota com ponte.
+- **Round The Square**: quantidade de casas, objetos do tema, árvores e morros.
+- **For The Server**: baús de cosméticos, lugares para NPCs e crates, painéis vazios, parkour, luz em tudo e parede invisível.
+
+NPCs, hologramas e a ida para outros servidores vêm dos seus plugins. Os portais não têm blocos de portal de verdade, que mandariam os jogadores para o Nether.
+
+### Montanhas e grandes terrenos
+
+![Relevos e bases](images/features/lobby-relief.png)
+
+**Relief** põe montanha no fundo, em volta ou espalhada, com cascatas nos paredões, ou faz os jardins subirem em terraços.
+
+![Grandes terrenos atrás do lobby](images/features/lobby-lands.png)
+
+**A Great Land Behind It** faz um dos 106 lugares reais e fantásticos da ferramenta de terreno crescer atrás do lobby. **Fits The Theme** escolhe sozinho: Monte Fuji no Cherry Temple, vulcão no Infernal Court. O tamanho vai de 90 a 220 blocos. Esses lobbys têm de 1 a 2,4 milhões de blocos.
+
+### Meio, portais e letras
+
+![Peças do meio e molduras de portal](images/features/lobby-parts.png)
+
+![Os 11 tipos de letra](images/features/letter-fonts.png)
+
+**Letters Of** escolhe do que as letras são feitas: blocos, escadas, lajes, cercas, muros, postes com portões, alçapões, vigas de tronco ou luz. Letra fina se lê melhor com **Board Behind The Letters**. As mesmas letras estão na ferramenta de construção, em **Billboard / Sign**.
+
 ## Vila nas árvores (Tree Village)
 
 ![As 9 vilas nas árvores](images/features/tree-village.png)
