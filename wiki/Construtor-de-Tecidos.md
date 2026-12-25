@@ -35,7 +35,19 @@ Em **Points** dá para mover qualquer ponto bloco a bloco, até no ar. **Lift** 
 
 **Spider Web**: com dois pontos a teia fica pendurada entre eles, com três ou mais eles são os cantos. Threads, Ring Distance, Sag e Torn mudam a forma, e Dew coloca gotas nos anéis.
 
-**Feather Wing** (asa de pássaro) e **Dragon Wing** (asa de dragão): clique onde a asa nasce no corpo e depois onde fica a ponta. **Both Wings** faz a outra espelhada, **Lies Flat** vai de caída a aberta em voo, **Depth** é o comprimento das penas ou da membrana.
+**Feather Wing** (asa de pássaro) e **Dragon Wing** (asa de dragão) são desenhadas por pontos. Todo ponto pode ser arrastado depois e mostra o nome dele na tela.
+
+![Asas feitas por pontos](images/features/wing-points.png)
+
+| Ponto | Asa de dragão | Asa de pássaro |
+|---|---|---|
+| Braço (verde) | As juntas: ombro, cotovelo, punho, ou mais | A borda da frente, do ombro para fora |
+| Ponta (azul) | Uma ponta de dedo cada, da frente até o corpo | A linha onde as penas terminam, do corpo até a ponta |
+
+- **Next Click Adds** diz qual tipo o próximo clique cria. Depois de três pontos de braço, a asa de dragão passa sozinha para as pontas dos dedos.
+- **Give Me All The Points**: clique só no ombro e na ponta, e este botão coloca um ponto em cada junta e em cada ponta para você arrastar.
+- **Add A Point After It** cria um ponto no meio do caminho até o próximo. **Make It ...** troca o tipo do ponto escolhido.
+- **Both Wings** faz a asa espelhada. **Depth** e **Lies Flat** só valem enquanto você não marcou as pontas.
 
 ## Cores e acabamento
 

@@ -35,7 +35,19 @@ Under **Points** you can move any point block by block, also up into the air. **
 
 **Spider Web**: two points hang a web between them, three and more are its corners. Threads, Ring Distance, Sag and Torn shape it; Dew puts drops on the rings.
 
-**Feather Wing** and **Dragon Wing**: click where the wing grows from the body, then where its tip should be. **Both Wings** makes the mirror, **Lies Flat** goes from hanging down to spread for flight, **Depth** is the length of the feathers or the skin.
+**Feather Wing** and **Dragon Wing** are drawn with points. Every point can be dragged afterwards, and carries its name on the screen.
+
+![Wings made of points](images/features/wing-points.png)
+
+| Point | Dragon Wing | Feather Wing |
+|---|---|---|
+| Arm (green) | The joints: shoulder, elbow, wrist, or more | The front edge, from the shoulder out |
+| End (blue) | One finger tip each, from the front to the body | The line where the feathers end, from the body to the tip |
+
+- **Next Click Adds** says which kind the next click is. After three arm points the dragon wing goes on to finger tips by itself.
+- **Give Me All The Points**: click only shoulder and tip, and this button puts a point on every joint and end, ready to drag.
+- **Add A Point After It** puts one halfway to the next. **Make It ...** changes the kind of the chosen point.
+- **Both Wings** makes the mirror. **Depth** and **Lies Flat** only count while you have not set the ends yourself.
 
 ## Colours and finish
 
