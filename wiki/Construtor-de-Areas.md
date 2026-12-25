@@ -226,7 +226,9 @@ O terreno da área é nivelado e se junta aos morros em volta. A partir de 75 x 
 
 ## Tamanho e terreno distante (Size & Far Land)
 
-Todo tipo marcado por cantos tem o grupo **Size & Far Land**. **One Click Marks It All** cria uma área com a largura e o comprimento escolhidos em volta do seu próximo clique, até 2048 blocos. Depois disso os dois sliders mudam a área na hora. **Load Missing Chunks** carrega, ou gera, sozinho o terreno além da sua distância de renderização, sem precisar voar até lá. Funciona no seu próprio mundo. Um servidor só envia o que está perto de você, então nele ainda é preciso chegar mais perto. O Biome Land tem o mesmo grupo, e o Rivers & Paths tem a opção de carregar.
+Todo tipo marcado por cantos tem o grupo **Size & Far Land**. **One Click Marks It All** cria uma área com a largura e o comprimento escolhidos em volta do seu próximo clique, até 2048 blocos. Depois disso os dois sliders mudam a área na hora. **Load Missing Chunks** carrega, ou gera, sozinho o terreno além da sua distância de renderização, sem precisar voar até lá. Funciona no seu próprio mundo.
+
+**Em servidor** só o próprio servidor carrega terreno. Quando falta parte da área, a janela diz quantos chunks faltam, e o botão **Teleport There And Load Them** leva você até eles, parada por parada, guarda o que leu e traz você de volta para onde estava. **Stop And Bring Me Back** encerra na hora. É preciso estar no criativo ou espectador, e o servidor precisa permitir o teleporte do Axiom ou o `/tp`.
 
 ## Dungeon
 
@@ -633,7 +635,7 @@ Todos menos o Simple usam estados de bloco do debug stick, como portas de encost
 - **Loft Floor**: um mezanino em parte do cômodo, com escada e guarda-corpo. **Upstairs** escolhe para que ele serve. O cômodo precisa ter 7 blocos de altura ou mais.
 
 - Os móveis ficam nas paredes, baixos embaixo das janelas. As portas ficam livres, e dá para andar até todo canto.
-- Portas e passagens de um bloco de largura contam como o fim do cômodo. Ele pode ter até 1600 blocos de chão e precisa de teto.
+- Portas e passagens de um bloco de largura contam como o fim do cômodo. O cômodo pode ter qualquer tamanho, mas precisa de teto.
 - Nada que já está no cômodo é trocado, só o piso embaixo do tapete ou com New Floor And Beams.
 
 ### Um móvel só

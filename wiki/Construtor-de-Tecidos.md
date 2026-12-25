@@ -57,4 +57,4 @@ Em **Points** dá para mover qualquer ponto bloco a bloco, até no ar. **Lift** 
 - **Torn**: furos e bordas desfiadas.
 - **Keep Existing Blocks**: o tecido só ocupa lugares livres.
 
-O tecido pode ter até 160 blocos de comprimento.
+O tecido pode ter qualquer tamanho que caiba na memória do jogo.

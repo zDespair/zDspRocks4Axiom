@@ -6,7 +6,7 @@ Click the corners of an area and it is filled with a whole forest, village, harb
 2. Wait for the preview. **Reroll** gives another version with the same options.
 3. **Enter** places everything as one undo step. **Delete** removes the last corner.
 
-An area can be up to 384 blocks long. Big or dense areas take a few seconds. The ground is only read in chunks your game has loaded.
+There is no fixed size limit: the memory given to the game decides. Big or dense areas take a few seconds. The ground is only read in chunks your game has loaded.
 
 ## Forest
 
@@ -225,7 +225,9 @@ The land of the area is levelled and runs softly into the hills round it. From 7
 
 ## Size & Far Land
 
-Every kind that is marked with corners has a header **Size & Far Land**. **One Click Marks It All** makes an area of the width and length you set round your next click, up to 2048 blocks; after that the two sliders change it at once. **Load Missing Chunks** loads, or generates, land beyond your render distance by itself, so you need not fly there. It works in your own world. A server sends only what is near you, so there you still have to fly closer. Biome Land has the same header, and Rivers & Paths has the switch.
+Every kind that is marked with corners has a header **Size & Far Land**. **One Click Marks It All** makes an area of the width and length you set round your next click, up to 2048 blocks; after that the two sliders change it at once. **Load Missing Chunks** loads, or generates, land beyond your render distance by itself, so you need not fly there. It works in your own world.
+
+**On a server** nobody but the server can load land. When part of the area is missing, the window says how many chunks, and the button **Teleport There And Load Them** takes you to them stop after stop, keeps what it reads and brings you back to where you stood. **Stop And Bring Me Back** ends the trip at once. You need creative or spectator mode, and the server has to allow Axiom's teleport or `/tp`.
 
 ## Dungeon
 
@@ -632,7 +634,7 @@ All but Simple use block states of the debug stick, such as doors as chair backs
 - **Loft Floor**: a second floor over a part of the room, with stairs and a railing. **Upstairs** chooses what it is for. The room has to be 7 blocks high or more.
 
 - Furniture goes along the walls and stays low under windows. Doors stay free, and every place can be walked to.
-- Doors and openings one block wide count as the end of the room. A room can have up to 1600 floor blocks and needs a ceiling.
+- Doors and openings one block wide count as the end of the room. A room of any size works, but it needs a ceiling.
 - Nothing that is already in the room is replaced, only the floor under a rug or with New Floor And Beams.
 
 ### One piece of furniture

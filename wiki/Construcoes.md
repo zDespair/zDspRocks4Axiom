@@ -201,11 +201,15 @@ Valem para Great Castles, Great Steampunk e Cyberpunk Buildings (só **Variety**
 
 ![Castelos, casas e torres cortados](images/features/rooms-buildings.png)
 
+![O térreo de um castelo gigante](images/features/great-rooms.png)
+
 **No Interior** é o contrário: nada é feito por dentro, só um bloco à sua escolha logo atrás de cada janela e porta.
 
 A caixa **Rooms Inside** aparece em toda construção com andares fechados. Ela põe paredes ou anteparas com portas, escadas entre os andares, uma escotilha para o convés dos navios e os móveis.
 
 - **Kind Of Rooms**: *By The Building* escolhe o que combina: porão de carga, convés de canhões, beliches e cabine do capitão nos veleiros; casa de máquinas, enfermaria e sala de controle nos navios de aço; sala de torpedos nos submarinos; trono, salões, alojamento, prisão e adega nos castelos; escritórios nos arranha-céus. Dá para escolher qualquer outro conjunto.
+- **Great Halls And Corridors** (ligado): os andares enormes e vazios de palácios, castelos e casas grandes são divididos como plantas de palácios reais: corredores compridos, fileiras de cômodos ao longo das janelas num ritmo espelhado de grande e pequeno, e salões no eixo central. São 17 tipos de salão: banquete, biblioteca gigante, jardim interno, baile, trono, galeria de arte, banhos, cozinha grande, teatro, capela, sala de mapas, tesouro, pátio com fonte, sala de estar, arsenal, música e adega. Alguns ocupam dois ou três andares, outros são redondos, ovais ou de oito lados. O que não é sala fica maciço.
+- No fim o mod percorre a construção: cômodo isolado ganha uma porta, uma passagem entre os móveis ou uma escada.
 - **Room Length** (6 a 30): até que comprimento um cômodo vai antes de ganhar uma parede.
 - O lado de fora não muda. Castelos muito grandes levam alguns segundos a mais.
 - Os cômodos novos (Bunk Room, Cargo Hold, Gun Deck, Engine Room, Torpedo Room) também estão no **Furnish Room**.

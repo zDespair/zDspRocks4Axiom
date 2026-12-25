@@ -57,4 +57,4 @@ Under **Points** you can move any point block by block, also up into the air. **
 - **Torn**: holes and frayed edges.
 - **Keep Existing Blocks**: the cloth only fills free places.
 
-A cloth can be up to 160 blocks long.
+A cloth can have any size the game has memory for.

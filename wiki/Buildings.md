@@ -201,11 +201,15 @@ For Great Castles, Great Steampunk and Cyberpunk Buildings (only **Variety** for
 
 ![Castles, houses and towers cut open](images/features/rooms-buildings.png)
 
+![The ground floor of a great castle](images/features/great-rooms.png)
+
 **No Interior** is the opposite: nothing is built inside, only one block of your choice right behind every window and door.
 
 The checkbox **Rooms Inside** is there for every build with closed floors. It adds walls or bulkheads with doors, ladders between the floors, a hatch to the open deck of a ship, and furniture.
 
 - **Kind Of Rooms**: *By The Building* picks what suits: cargo hold, gun deck, bunk rooms and captain's cabin in sailing ships; engine rooms, clinic and control room in steel ships; torpedo room in submarines; throne room, halls, barracks, prison and cellar in castles; offices in skyscrapers. Any other set can be chosen.
+- **Great Halls And Corridors** (on): great empty floors of palaces, castles and big houses are laid out like real palace plans: long corridors, rows of rooms along the windows in a mirrored rhythm of big and small, and halls on the middle axis. There are 17 kinds of hall: banquet hall, great library, indoor garden, ballroom, throne hall, gallery of art, baths, great kitchen, theatre, chapel, map room, treasury, fountain court, salon, armoury, music hall and wine hall. Some go through two or three floors, some are round, oval or have eight sides. What is no room is solid.
+- At the end the mod walks through the build: a room that is cut off gets a door, a gap in the furniture or a ladder.
 - **Room Length** (6 to 30): how long a room may get before a wall goes in.
 - The outside does not change. Very big castles take some seconds longer.
 - The new rooms (Bunk Room, Cargo Hold, Gun Deck, Engine Room, Torpedo Room) are in **Furnish Room** too.

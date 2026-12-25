@@ -36,4 +36,4 @@ Under **Points** every point can be moved, also up into the air. For a column or
 - Two blocks and six patterns: plain, bands, ribs, fade, spiral and rim.
 - **Curved**, **Slabs**, **Lift** and **Keep Existing Blocks**.
 
-Points can be up to 300 blocks apart. A shape that would get too big is refused with a message.
+Points can be as far apart as you like. A shape that would get too big is refused with a message.
