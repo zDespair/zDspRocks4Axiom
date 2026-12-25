@@ -10,7 +10,7 @@ Pick the **Type** first (the titles below), then the preset: the numbers are the
 
 **Mushrooms**: **Stem Curve** bows the stem, **Fork Height** makes several grow from one stem, and **Rim** adds a band in another block round the cap. **Cap Form** has 12 shapes.
 
-**Types:** [Trees](#trees) · [Small Trees](#small-trees) · [Cartoon Trees](#cartoon-trees) · [Stylized Trees](#stylized-trees) · [God Trees](#god-trees) · [Flowering Bushes](#flowering-bushes) · [Grassy Bushes](#grassy-bushes) · [Wispy Shrubs](#wispy-shrubs) · [Mushrooms](#mushrooms)
+**Types:** [Trees](#trees) · [Small Trees](#small-trees) · [Cartoon Trees](#cartoon-trees) · [Stylized Trees](#stylized-trees) · [God Trees](#god-trees) · [Giant Trees](#giant-trees) · [Flowering Bushes](#flowering-bushes) · [Grassy Bushes](#grassy-bushes) · [Wispy Shrubs](#wispy-shrubs) · [Mushrooms](#mushrooms)
 
 ## Trees
 
@@ -60,20 +60,27 @@ Pick the **Type** first (the titles below), then the preset: the numbers are the
 
 ## Stylized Trees
 
-![The 14 stylized trees](images/features/stylized-trees.png)
+![The 34 stylized trees](images/features/stylized-trees.png)
 
 Trees as a builder makes them: a twisted trunk of two materials with ridges and dark hollows, curved limbs with separate clouds, and unusual blocks (wool, concrete, glass, ore, glazed terracotta) for colour and texture.
 
 - The block lists go from shade to light: the first block lies below, the last on top. **Light And Shade** sets how strongly.
 - **Trunk & Roots**: height, lean, bends, twist, ridges, wide foot, hollows and roots. **Limbs**: how many, how long, rise, curl, splits and bare twigs.
 - **Crown**: clouds, flat plates, umbrella, drooping limbs or no leaves; ragged edges, loose leaves, hanging strands, plants on top.
+- **Stems** (2 to 5) makes the trunk a braid of stems that wind round each other, with air between them. **Form** has two whole crowns more: **One Dome** and **Storeys**.
 - They come without any ground. **Stands On** can add a boulder or a hill.
 
 ## God Trees
 
-![The 7 god trees](images/features/god-trees.png)
+![The 19 god trees](images/features/god-trees.png)
 
 The same tree more than 100 blocks tall, with long forking roots. Height goes up to 300; a big one has 60,000 to 100,000 blocks. The smaller ones also grow in the forests **Stylized Wood** and **Stylized Fantasy**.
+
+## Giant Trees
+
+![The 16 giant trees](images/features/giant-trees.png)
+
+Trees of real kinds at 35 to 110 blocks: oak, beech, banyan, willow, baobab, redwood, cedar, maple, ash, cherry, kapok, mangrove, olive, frost pine, a dead oak and an old grown-together giant. Same options as the stylized trees. They can also be **Own Trees** of a forest.
 
 ## Flowering Bushes
 

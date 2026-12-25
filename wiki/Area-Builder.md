@@ -13,9 +13,10 @@ An area can be up to 384 blocks long. Big or dense areas take a few seconds. The
 ![The 57 kinds of forest](images/features/forests.png)
 
 - **Forest**: 57 mixes of trees, bushes, plants and floor. **Green Woods**: Temperate, Oak Wood, Old Mossy Wood, Birch & Aspen, Mountain Mixed Wood, Apple Orchard, Stylized Wood; **Conifers**: Pine, Fir Wood, Tall Pine Stand, Larch Wood, Redwood, Red Cloud Pines; **Warm & Dry**: Savanna, Baobab Plain, Dragon Blood Highland, Joshua Tree Desert, Eucalyptus Wood, Olive Grove, Italian Cypress Wood, Palm Coast; **Water & Jungle**: Jungle, Rain Forest, Bamboo Grove, Swamp, Cypress Swamp, Mangrove Shore, Willow Banks; **Autumn & Gold**: Autumn, Red Maple Wood, Golden Aspen & Ginkgo, Golden Cloud Trees, Golden Glade; **Blossom**: Cherry, Cherry & Cloud Pine, Magnolia Wood, Wisteria Wood, Jacaranda Wood, Flowering Azalea Wood, Orchard Colours; **Snow**: Snowy, Snowy Firs, Frozen Wood, Cartoon Snow; **Dark & Dead**: Dark Forest, Blackwood, Ghost Wood, Burnt & Dead, Dead Swamp; **Cartoon & Fantasy**: Cartoon, Cartoon Conifers, Cartoon Autumn, Cartoon Candy, Stylized Fantasy; **Nether & Mushrooms**: Crimson, Warped, Giant Mushrooms.
-- **Own Trees**: up to four trees of the tree tool instead of those of the forest. Bushes, plants and floor stay.
+- **Own Trees**: up to four trees of the tree tool, stylized and giant ones too, instead of those of the forest. Bushes, plants and floor stay.
 - **Mushrooms** starts at 0: no forest has any until you raise it. Only Giant Mushrooms is made of them.
 - **Density**: from trees far apart to crowns growing into each other.
+- **Space Between Trees**: 0 to 80 blocks more between every two trees, down to single trees on a plain. Biome Land has the same slider.
 - **Small Trees**, **Bushes**, **Mushrooms**, **Plants**, **Fallen Logs** and **Rocks**: how much of each. 0 leaves it out.
 - **Clearings**: open places with grass and flowers.
 - **Soft Edge**: the forest gets thinner towards the outline.

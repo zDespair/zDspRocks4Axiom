@@ -10,7 +10,7 @@ Escolha primeiro o **Type** (os títulos abaixo) e depois o preset: os números 
 
 **Mushrooms**: **Stem Curve** curva o caule, **Fork Height** faz vários saírem do mesmo caule, e **Rim** coloca uma borda de outro bloco no chapéu. **Cap Form** tem 12 formatos.
 
-**Tipos:** [Trees](#trees) · [Small Trees](#small-trees) · [Cartoon Trees](#cartoon-trees) · [Stylized Trees](#stylized-trees) · [God Trees](#god-trees) · [Flowering Bushes](#flowering-bushes) · [Grassy Bushes](#grassy-bushes) · [Wispy Shrubs](#wispy-shrubs) · [Mushrooms](#mushrooms)
+**Tipos:** [Trees](#trees) · [Small Trees](#small-trees) · [Cartoon Trees](#cartoon-trees) · [Stylized Trees](#stylized-trees) · [God Trees](#god-trees) · [Giant Trees](#giant-trees) · [Flowering Bushes](#flowering-bushes) · [Grassy Bushes](#grassy-bushes) · [Wispy Shrubs](#wispy-shrubs) · [Mushrooms](#mushrooms)
 
 ## Trees
 
@@ -61,7 +61,9 @@ Escolha primeiro o **Type** (os títulos abaixo) e depois o preset: os números 
 
 ## Stylized Trees
 
-![As 14 árvores estilizadas](images/features/stylized-trees.png)
+![As 34 árvores estilizadas](images/features/stylized-trees.png)
+
+**Stems** (2 a 5) faz o tronco de caules que se enrolam uns nos outros, com ar entre eles. Em **Form** há duas copas inteiras: **One Dome** (redonda) e **Storeys** (andares).
 
 Árvores como um builder faz: tronco torcido de dois materiais, com sulcos e ocos escuros, galhos curvos com nuvens separadas e blocos incomuns (lã, concreto, vidro, minério, terracota esmaltada) para dar cor e textura.
 
@@ -72,9 +74,15 @@ Escolha primeiro o **Type** (os títulos abaixo) e depois o preset: os números 
 
 ## God Trees
 
-![As 7 god trees](images/features/god-trees.png)
+![As 19 god trees](images/features/god-trees.png)
 
 A mesma árvore com mais de 100 blocos de altura e raízes longas que se dividem. A altura vai até 300; uma grande tem de 60 mil a 100 mil blocos. As menores também aparecem nas florestas **Stylized Wood** e **Stylized Fantasy**.
+
+## Giant Trees
+
+![As 16 árvores gigantes](images/features/giant-trees.png)
+
+Árvores de espécies reais com 35 a 110 blocos: carvalho, faia, figueira-de-bengala, salgueiro, baobá, sequoia, cedro, bordo, freixo, cerejeira, sumaúma, mangue, oliveira, pinheiro nevado, carvalho morto e uma gigante antiga de caules juntos. As opções são as mesmas das estilizadas. Também podem ser as **Own Trees** de uma floresta.
 
 ## Flowering Bushes
 
