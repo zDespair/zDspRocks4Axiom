@@ -77,7 +77,7 @@ Choose one under **Add An Area** and right-click its outline inside the land: tw
 
 - **Plateau** and **Depression**: **Height** or **Depth** in blocks, **Slope Width** (1 = a cliff) and **Flatness**.
 - **Sub-Plateaus Around** and **Sub-Depressions Around**: tables round the main one, each at another height, stepping down to the land (or up to it). The number is how many blocks they reach out. **Levels Inside** does the same inside the outline.
-- **Worn Edge**: gullies and ledges in the edge, crags of the Rock Formation tool in the slope and fallen blocks at its foot.
+- **Worn Edge**: gullies and ledges in the edge, crags of the Rocks tool in the slope and fallen blocks at its foot.
 - **Plain**: levels the land to its average height.
 - **Landmarks**: 15 great ones, shown below, and the smaller pieces of the Terrain tool. One point puts one landmark right there; an outline spreads **How Many** inside it.
 

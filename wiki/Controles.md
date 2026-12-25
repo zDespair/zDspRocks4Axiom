@@ -2,7 +2,7 @@
 
 ## Todas as ferramentas com preview
 
-Rock Formation, Terrain, Trees, Structures e Utilities.
+Rocks, Terrain, Trees, Structures e Utilities.
 
 | Tecla / ação | O que faz |
 |---|---|
@@ -21,14 +21,14 @@ Se você mudou as teclas de mover (nudge) do Axiom, o preview usa as suas em vez
 
 | Ferramenta | Quanto o R gira |
 |---|---|
-| Rock Formation | Rotate Step, 15° no começo. **T** inclina e **Y** rola também. |
+| Rocks | Rotate Step, 15° no começo. **T** inclina e **Y** rola também. |
 | Terrain | Rotation Step, 15° no começo. |
 | Trees | Sempre 90°. |
 | Structures, Utilities | Rotation Step, 90° no começo. Outros ângulos funcionam, mas ficam menos limpos. |
 
 As teclas só funcionam com o preview na tela e sem nenhum campo de texto ativo.
 
-## River & Path
+## Rivers & Paths
 
 | Tecla / ação | O que faz |
 |---|---|
@@ -49,7 +49,7 @@ No Forest com **Fill** em Brush: segure o botão direito para pintar, Enter colo
 
 ## Mover os pontos
 
-River & Path, Area Builder, Cloth Builder, Loft e Biome Land deixam mover os pontos que você clicou.
+Rivers & Paths, Area Builder, Cloth, Loft e Biome Land deixam mover os pontos que você clicou.
 
 | Tecla / ação | O que faz |
 |---|---|
@@ -57,12 +57,12 @@ River & Path, Area Builder, Cloth Builder, Loft e Biome Land deixam mover os pon
 | Arrastar as setas | Move o ponto. A prévia acompanha logo depois que você para. |
 | **Points** na janela da ferramenta | Move 1 ou 5 blocos por vez, ou remove o ponto. |
 
-- Em River & Path e Area Builder, o ponto movido para o lado segue o chão.
-- Subir e descer funciona em Cloth Builder e Loft, em Furnish Room e Palette Changer, e em estradas, ruas e ferrovias com **Route** em Straight.
+- Em Rivers & Paths e Area Builder, o ponto movido para o lado segue o chão.
+- Subir e descer funciona em Cloth e Loft, em Furnish Room e Palette Changer, e em estradas, ruas e ferrovias com **Route** em Straight.
 - Rochas, terrenos, árvores e construções já têm as setas na prévia inteira.
 - O pincel de floresta não tem pontos para mover.
 
-## Cloth Builder e Loft
+## Cloth e Loft
 
 | Tecla / ação | O que faz |
 |---|---|
@@ -83,7 +83,7 @@ Coloque **Mode** em Brush para plantar várias árvores a cada clique.
 
 Com **Deferred** desligado, cada clique já coloca.
 
-## Só no Rock Formation
+## Só no Rocks
 
 | Tecla / ação | O que faz |
 |---|---|

@@ -24,9 +24,9 @@
 **Other tools**
 - [Terrain Presets](Terrain)
 - [Biome Land](Biome-Land)
-- [River & Path](River-and-Path)
+- [Rivers & Paths](River-and-Path)
 - [Area Builder](Area-Builder)
-- [Cloth Builder](Cloth-Builder)
+- [Cloth](Cloth-Builder)
 - [Loft](Loft)
 - [Trees & Bushes](Trees)
 - [Buildings: Structures](Buildings)

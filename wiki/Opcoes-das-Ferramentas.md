@@ -2,7 +2,7 @@
 
 Para que serve cada seção da janela. Os nomes são os do mod, em inglês. Toda seção tem seu **Reset**, e passar o mouse numa opção mostra uma dica.
 
-Só o Rock Formation tem [Modo Fácil](Modo-Facil) e [Modo Avançado](Modo-Avancado). As outras mostram apenas as opções que o Type escolhido usa.
+Só o Rocks tem [Modo Fácil](Modo-Facil) e [Modo Avançado](Modo-Avancado). As outras mostram apenas as opções que o Type escolhido usa.
 
 ## Em todas as ferramentas com preview
 
@@ -17,7 +17,7 @@ Terrain, Structures e Utilities também têm **Extend To Ground**, que preenche 
 Toda ferramenta também tem **Favorites & My Presets**:
 
 - **Favoritos**: aperte **+** ao lado de um preset no menu. Os favoritos aparecem primeiro, e esta seção lista os de todos os Types.
-- **Seus presets**: digite um nome e aperte **Save These Options** para guardar todas as opções, com blocos e seed. Clique no nome para carregar. Os arquivos ficam em `config/zdsp4axiom/presets`, então dá para copiar para outro computador. No Rock Formation, as listas de blocos de sombra e cobertura não são salvas.
+- **Seus presets**: digite um nome e aperte **Save These Options** para guardar todas as opções, com blocos e seed. Clique no nome para carregar. Os arquivos ficam em `config/zdsp4axiom/presets`, então dá para copiar para outro computador. No Rocks, as listas de blocos de sombra e cobertura não são salvas.
 - **Show Pictures**: o menu de presets mostra uma imagem pequena de cada um, e uma maior ao passar o mouse. Desmarque para ter só a lista.
 
 ## Terrain
@@ -36,7 +36,7 @@ Toda ferramenta também tem **Favorites & My Presets**:
 | Blacklist Blocks | Blocos que ele nunca deve usar. |
 | Light | Sombras pintadas com blocos mais escuros. |
 
-## River & Path
+## Rivers & Paths
 
 | Seção | Serve para |
 |---|---|
@@ -77,7 +77,7 @@ Os dois continuam ligados quando você escolhe outro preset.
 
 - Toda paleta, estilo de blocos e menu de cor mostra as cores ao lado do nome. Numa construção, os quadradinhos mostram no que os blocos **dela** se transformam.
 - **Blocks of this build**, abaixo dos presets: os blocos principais do que está na tela. Pare o mouse num quadradinho para ver o nome.
-- **Generate Palettes** cria oito novas para clicar; aperte de novo para outras oito. Está em Structures, Utilities, nas ferramentas de área, em Terrain (rocha, chão e terra juntos, ou uma lista só), Trees, Rock Formation e nos cânions.
+- **Generate Palettes** cria oito novas para clicar; aperte de novo para outras oito. Está em Structures, Utilities, nas ferramentas de área, em Terrain (rocha, chão e terra juntos, ou uma lista só), Trees, Rocks e nos cânions.
 - **Every Copy Another Palette** (Layout & Flying) e **Every House Another** (vilas e ruas) dão cores próprias a cada construção.
 - 29 paletas prontas.
 
@@ -104,7 +104,6 @@ Os dois continuam ligados quando você escolhe outro preset.
 | Airship | Balloon, Ship |
 | Submarine | Hull, Tower & Deck, Fins & Propeller, Inside & Water |
 | Road Vehicle | Vehicle, e Side by Side para estacionar vários em fila |
-| Theme Park Rides | Ride, Size, Colour |
 | Harbor & Village Parts | Piece |
 | Bridge | Bridge, Structure, Deck & Details, Underside & Details |
 | Billboard / Sign | Sign, Content & Neon, LED Rows |

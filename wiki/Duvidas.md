@@ -30,7 +30,7 @@ Não. É client-side. Ele coloca os blocos pelo Axiom, então valem as mesmas re
 Só Fabric.
 
 **Os números dos presets mudaram.**
-O menu é em ordem alfabética, então presets novos empurram os números depois deles. A [Galeria de Presets](Galeria-de-Presets) sempre bate com a versão mais nova.
+A numeração recomeça em cada Type. A [Galeria de Presets](Galeria-de-Presets) sempre bate com a versão mais nova.
 
 ## Dá para limitar os blocos a uma versão do Minecraft?
 

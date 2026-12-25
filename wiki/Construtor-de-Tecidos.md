@@ -1,4 +1,4 @@
-# Construtor de Tecidos (Cloth Builder)
+# Construtor de Tecidos (Cloth)
 
 Clique nos lugares onde o tecido fica preso, e ele pende entre eles.
 

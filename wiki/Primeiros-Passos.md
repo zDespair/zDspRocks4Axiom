@@ -4,11 +4,11 @@ Todas as ferramentas funcionam do mesmo jeito. Aprendeu uma, sabe usar as outras
 
 | Ferramenta | O que faz | Presets |
 |---|---|---|
-| Rock Formation | Rochas, penhascos, montanhas, arcos, ilhas flutuantes | [Galeria](Galeria-de-Presets) |
+| Rocks | Rochas, penhascos, montanhas, arcos, ilhas flutuantes | [Galeria](Galeria-de-Presets) |
 | Terrain | Paisagens inteiras, arenas, terreno com glitch | [Terrenos](Terrenos) |
-| River & Path | Rios, estradas, ruas, trilhos, linhas de energia e muros entre os pontos que você clica | [Rios e Caminhos](Rios-e-Caminhos) |
+| Rivers & Paths | Rios, estradas, ruas, trilhos, linhas de energia e muros entre os pontos que você clica | [Rios e Caminhos](Rios-e-Caminhos) |
 | Area Builder | Uma floresta, vila, cidade, porto, dungeon ou parque de diversões na área que você clica | [Construtor de Áreas](Construtor-de-Areas) |
-| Cloth Builder | Toldos, velas, cortinas, bandeiras, tendas e tapetes entre os pontos que você clica | [Construtor de Tecidos](Construtor-de-Tecidos) |
+| Cloth | Toldos, velas, cortinas, bandeiras, tendas e tapetes entre os pontos que você clica | [Construtor de Tecidos](Construtor-de-Tecidos) |
 | Biome Land | Terreno novo com regiões de biomas diferentes, sobre o chão que já existe | [Terra de Biomas](Terra-de-Biomas) |
 | Loft | Canos, túneis, colunas, sofás curvos, telhados e cascos pelos pontos que você clica | [Ferramenta de Loft](Ferramenta-de-Loft) |
 | Trees | Árvores, arbustos, cogumelos | [Árvores](Arvores) |
@@ -25,7 +25,7 @@ Todas as ferramentas funcionam do mesmo jeito. Aprendeu uma, sabe usar as outras
 4. Mova com o gizmo ou as setas e gire com **R** (Shift + R volta). Clique de novo para outra versão. Mexa em qualquer opção e o preview acompanha.
 5. **Enter** coloca e **Delete** cancela. **Ctrl+Z** desfaz.
 
-As exceções são River & Path e Area Builder: cada clique adiciona um ponto ou canto, e Enter constrói tudo.
+As exceções são Rivers & Paths e Area Builder: cada clique adiciona um ponto ou canto, e Enter constrói tudo.
 
 ## Útil em todas as ferramentas
 
@@ -37,7 +37,7 @@ As exceções são River & Path e Area Builder: cada clique adiciona um ponto ou
 
 ## Sua primeira rocha
 
-1. Abra o editor do Axiom e escolha a ferramenta **Rock Formation** (ícone de montanha).
+1. Abra o editor do Axiom e escolha a ferramenta **Rocks** (ícone de montanha).
 2. Coloque no **Active Block** do Axiom o bloco que você quer usar: stone, andesite, tuff, o que for. A rocha inteira é feita dele, a não ser que você ligue sombra ou cobertura.
 3. Escolha um **Preset** no topo da janela da ferramenta. Boulder Cluster é um bom começo.
 4. Clique com o **botão direito** no chão. Depois de um instante aparece o preview transparente. Presets grandes podem levar alguns segundos; a linha de status avisa quando terminou.

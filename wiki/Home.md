@@ -6,6 +6,12 @@ Ferramentas de construção de mundo para o Axiom em um mod só: rochas, terreno
 
 ![Terrain, trees, buildings, airships](images/features/tools.png)
 
+## The tool bar / A barra de ferramentas
+
+![The ten tools](images/features/toolbar.png)
+
+First row / primeira linha: **Terrain**, **Biome Land**, **Rivers & Paths**, **Rocks**, **Trees**. Second row / segunda linha: **Buildings**, **Vehicles, Ships & Bridges**, **Area Builder**, **Cloth**, **Loft**.
+
 ## Choose your language / Escolha o idioma
 
 | English | Português |
@@ -23,6 +29,6 @@ Ferramentas de construção de mundo para o Axiom em um mod só: rochas, terreno
 | Tool | English | Português |
 |---|---|---|
 | Rocks | [Presets](Presets) | [Galeria de Presets](Galeria-de-Presets) |
-| Terrain | [Terrain Presets](Terrain) · [River & Path](River-and-Path) | [Presets de Terreno](Terrenos) · [Rios e Caminhos](Rios-e-Caminhos) |
+| Terrain | [Terrain Presets](Terrain) · [Rivers & Paths](River-and-Path) | [Presets de Terreno](Terrenos) · [Rios e Caminhos](Rios-e-Caminhos) |
 | Trees | [Trees, Bushes & Mushrooms](Trees) | [Árvores, Arbustos e Cogumelos](Arvores) |
 | Buildings | [Structures](Buildings) · [Utilities](Building-Utilities) | [Estruturas](Construcoes) · [Utilitários](Utilitarios) |

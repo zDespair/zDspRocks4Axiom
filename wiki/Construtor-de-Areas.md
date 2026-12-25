@@ -62,19 +62,23 @@ As ruas cortam a área em quarteirões. Os prédios grandes ficam perto do centr
 
 | Estilo de construção | Vilas |
 |---|---|
-| Medieval & Country | Medieval Timber Village, Country Village, Storybook Village, Stone & Brick Village |
+| Medieval & Country | Medieval Timber Village, Country Village, Storybook Village |
 | European Towns | European Town, European Town: Closed Blocks, Grand Old Town, Trulli Hamlet, Renaissance Town |
-| Cold Lands | Viking Village, Alpine Chalet Village, Log Cabin Camp, Northern Wood Village, Steppe Camp |
+| Cold Lands | Viking Village, Alpine Chalet Village, Log Cabin Camp, Steppe Camp |
 | Warm Lands | Mediterranean Town, Desert Pueblo, Tropical Village, Tower Town Of Yemen, Mud Town Of The Sahel, Moorish Town, Brazilian Colonial Town, Old West Town, New Orleans Quarter, Inca Village, Aztec Town, Amazon Village |
 | Asia | Japanese Village, Old Asian Shop Town, Red Pagoda Town, Shogun Village, Hanok Village, Thai Village, Balinese Village, Himalayan Village, Rajasthani Town, Japanese Suburb |
 | Fantasy | Mushroom Village, Fairy Village, Spooky Village, Pirate Town, Hobbit Shire, Goblin Slum, Orc Camp, Dwarven Halls Town, Candy Land, Atlantean Town, Solarpunk Village, Honeycomb Village, Vampire Town, Clockwork Town, Alien Colony, After The End |
 | Steampunk | Steampunk Workshops, Great Steampunk Town |
 | Stacked & Neon | Favela, Cyberpunk District, Patchwork Quarter |
-| Modern & City | Modern Suburb, Classic Apartment City, Glass Tower City, Colourful Block City, Art Deco City, Bauhaus Settlement |
+| Modern & City | Modern Suburb, Art Deco City, Bauhaus Settlement |
 
 Favela, cyberpunk, patchwork e great steampunk têm construções muito grandes: clique uma área de 200 x 200 ou mais.
 
 Se couberem poucas casas, clique uma área maior ou diminua o **Block Size**. Uma vila fica boa a partir de uns 100 x 100 blocos, e uma cidade a partir de uns 150 x 150.
+
+As vilas agora usam as casas mais novas: casarões de enxaimel, salões viking, chalés, cabanas e palafitas.
+
+![Villages](images/features/villages-new.png)
 
 ### Traçado das ruas, postes e bandeiras
 
@@ -397,7 +401,7 @@ Clique em volta de casas prontas: todas as portas no nível do chão são ligada
 
 ## Muralha em volta (Wall Around)
 
-Clique nos cantos e a muralha se fecha sozinha. **Kind** tem todos os muros, cercas vivas e cercas do River & Path. Ela segue o relevo, para nas casas que estão no caminho e abre um portão onde passa uma estrada (**Gates**: também um por lado, um só ou nenhum).
+Clique nos cantos e a muralha se fecha sozinha. **Kind** tem todos os muros, cercas vivas e cercas do Rivers & Paths. Ela segue o relevo, para nas casas que estão no caminho e abre um portão onde passa uma estrada (**Gates**: também um por lado, um só ou nenhum).
 
 ## Margens (Dress The Shore)
 
@@ -535,19 +539,6 @@ Casas estreitas agarradas na rocha, com passarelas sobre escoras, escadas, torre
 - **Looks To** (para onde olha), **Levels** (níveis), **Ledges** (rocha reta ou terraços largos), **At The Foot** (terra ou água embaixo), **Waterfalls** (cachoeiras).
 - **Houses**, **Floors At Most** (máximo de andares), **Bridges**, **Green** (verde).
 - **Blocks**: rocha, topo, paredes e telhados à sua escolha.
-
-## Parque de diversões (Theme Park)
-
-Cada brinquedo também existe separado: **Theme Park Rides** em [Utilitários](Utilitarios).
-
-![Um parque de 170 x 170 blocos](images/features/park.png)
-
-Caminhos com brinquedos, barracas, árvores e cerca. Os brinquedos grandes ficam perto do centro: roda-gigante, montanha-russa, circo, torre de queda, chapéu mexicano, barco pirata e casa assombrada.
-
-- **Big Rides** e **Small Rides & Stalls**: quantos de cada.
-- As opções de rua, espaço, paleta e muro funcionam como na vila.
-
-Uns 150 x 150 blocos comportam a maioria dos brinquedos grandes. Para fazer a sua própria montanha-russa, use o tipo **Roller Coaster** em [Rios e Caminhos](Rios-e-Caminhos).
 
 ## Rua com casas (Street With Houses)
 

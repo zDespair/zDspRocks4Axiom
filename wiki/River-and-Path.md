@@ -1,4 +1,4 @@
-# River & Path
+# Rivers & Paths
 
 Click points on the ground (like Axiom's Line tool) and get a river, stream, road, street, railway, trail or power line between them. Enter places it, Delete removes the last point.
 

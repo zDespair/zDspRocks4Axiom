@@ -77,7 +77,7 @@ Escolha em **Add An Area** e clique o contorno com o botão direito, dentro do t
 
 - **Plateau** (planalto) e **Depression** (depressão): **Height** ou **Depth** em blocos, **Slope Width** (1 = paredão) e **Flatness** (o quanto é plano).
 - **Sub-Plateaus Around** e **Sub-Depressions Around**: mesas em volta da principal, cada uma em uma altura, descendo (ou subindo) até o terreno. O número é até quantos blocos elas chegam. **Levels Inside** faz o mesmo dentro do contorno.
-- **Worn Edge**: ravinas e degraus na borda, rochas da ferramenta Rock Formation na encosta e blocos caídos no pé.
+- **Worn Edge**: ravinas e degraus na borda, rochas da ferramenta Rocks na encosta e blocos caídos no pé.
 - **Plain** (planície): nivela o terreno na altura média dele.
 - **Landmarks** (marcos): 15 grandes, mostrados abaixo, e as peças menores da ferramenta Terrain. Um ponto coloca um marco ali; um contorno espalha **How Many** lá dentro.
 

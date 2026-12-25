@@ -2,7 +2,7 @@
 
 ## Every tool with a preview
 
-Rock Formation, Terrain, Trees, Structures and Utilities.
+Rocks, Terrain, Trees, Structures and Utilities.
 
 | Key / action | What it does |
 |---|---|
@@ -21,14 +21,14 @@ If you changed Axiom's nudge keys, the preview follows your keys instead of the 
 
 | Tool | How R turns |
 |---|---|
-| Rock Formation | Rotate Step, 15° at the start. **T** tilts and **Y** rolls too. |
+| Rocks | Rotate Step, 15° at the start. **T** tilts and **Y** rolls too. |
 | Terrain | Rotation Step, 15° at the start. |
 | Trees | Always 90°. |
 | Structures, Utilities | Rotation Step, 90° at the start. Other angles work, but look rougher. |
 
 The keys only work while the preview exists and you're not typing in a text field.
 
-## River & Path
+## Rivers & Paths
 
 | Key / action | What it does |
 |---|---|
@@ -49,7 +49,7 @@ In Forest with **Fill** on Brush: hold the right mouse button to paint, Enter pl
 
 ## Moving points
 
-River & Path, Area Builder, Cloth Builder, Loft and Biome Land all let you move the points you clicked.
+Rivers & Paths, Area Builder, Cloth, Loft and Biome Land all let you move the points you clicked.
 
 | Key / action | What it does |
 |---|---|
@@ -57,12 +57,12 @@ River & Path, Area Builder, Cloth Builder, Loft and Biome Land all let you move 
 | Drag the arrows | Move the point. The preview follows a moment after you stop. |
 | **Points** in the tool window | Move it by 1 or 5 blocks, or remove it. |
 
-- In River & Path and Area Builder, a point moved sideways follows the ground.
-- Up and down works in Cloth Builder and Loft, for Furnish Room and Palette Changer, and for roads, streets and railways with **Route** on Straight.
+- In Rivers & Paths and Area Builder, a point moved sideways follows the ground.
+- Up and down works in Cloth and Loft, for Furnish Room and Palette Changer, and for roads, streets and railways with **Route** on Straight.
 - Rocks, terrains, trees and buildings already have the arrows on the whole preview.
 - The forest brush has no points to move.
 
-## Cloth Builder and Loft
+## Cloth and Loft
 
 | Key / action | What it does |
 |---|---|
@@ -83,7 +83,7 @@ Set **Mode** to Brush to plant several trees with each click.
 
 With **Deferred** off, each click places right away.
 
-## Rock Formation only
+## Rocks only
 
 | Key / action | What it does |
 |---|---|

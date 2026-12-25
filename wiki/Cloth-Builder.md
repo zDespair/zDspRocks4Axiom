@@ -1,4 +1,4 @@
-# Cloth Builder
+# Cloth
 
 Click the places the cloth is tied to, and it hangs between them.
 

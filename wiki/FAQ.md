@@ -30,7 +30,7 @@ No. It's client-side. It places blocks through Axiom, so the same rules apply as
 Fabric only.
 
 **The preset numbers changed.**
-The menu is alphabetical, so new presets push the numbers after them. The [Presets](Presets) page always matches the latest version.
+The numbers start again in every Type. The [Presets](Presets) page always matches the latest version.
 
 ## Can I limit the blocks to one Minecraft version?
 

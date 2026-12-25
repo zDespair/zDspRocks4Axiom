@@ -62,19 +62,23 @@ The area is cut into blocks by streets. Big buildings go near the middle, and ho
 
 | Building style | Villages |
 |---|---|
-| Medieval & Country | Medieval Timber Village, Country Village, Storybook Village, Stone & Brick Village |
+| Medieval & Country | Medieval Timber Village, Country Village, Storybook Village |
 | European Towns | European Town, European Town: Closed Blocks, Grand Old Town, Trulli Hamlet, Renaissance Town |
-| Cold Lands | Viking Village, Alpine Chalet Village, Log Cabin Camp, Northern Wood Village, Steppe Camp |
+| Cold Lands | Viking Village, Alpine Chalet Village, Log Cabin Camp, Steppe Camp |
 | Warm Lands | Mediterranean Town, Desert Pueblo, Tropical Village, Tower Town Of Yemen, Mud Town Of The Sahel, Moorish Town, Brazilian Colonial Town, Old West Town, New Orleans Quarter, Inca Village, Aztec Town, Amazon Village |
 | Asia | Japanese Village, Old Asian Shop Town, Red Pagoda Town, Shogun Village, Hanok Village, Thai Village, Balinese Village, Himalayan Village, Rajasthani Town, Japanese Suburb |
 | Fantasy | Mushroom Village, Fairy Village, Spooky Village, Pirate Town, Hobbit Shire, Goblin Slum, Orc Camp, Dwarven Halls Town, Candy Land, Atlantean Town, Solarpunk Village, Honeycomb Village, Vampire Town, Clockwork Town, Alien Colony, After The End |
 | Steampunk | Steampunk Workshops, Great Steampunk Town |
 | Stacked & Neon | Favela, Cyberpunk District, Patchwork Quarter |
-| Modern & City | Modern Suburb, Classic Apartment City, Glass Tower City, Colourful Block City, Art Deco City, Bauhaus Settlement |
+| Modern & City | Modern Suburb, Art Deco City, Bauhaus Settlement |
 
 The favela, cyberpunk, patchwork and great steampunk places have very large buildings: click an area of 200 x 200 or more.
 
 If only a few houses fit, click a bigger area or lower **Block Size**. A village needs about 100 x 100 blocks to look right, and a city about 150 x 150.
+
+The villages are built from the newer houses now: storybook and timber manors, longship halls, chalets, lodges, houses on stilts.
+
+![Villages](images/features/villages-new.png)
 
 ### Street plans, poles and flags
 
@@ -396,7 +400,7 @@ Click corners round finished houses: every door at the ground is joined to the o
 
 ## Wall Around
 
-Click the corners and the wall closes by itself. **Kind** has all walls, hedges and fences of River & Path. It follows the land, ends at houses that stand in its way, and has a gate wherever a path goes through (**Gates**: also one on every side, one in all, or none).
+Click the corners and the wall closes by itself. **Kind** has all walls, hedges and fences of Rivers & Paths. It follows the land, ends at houses that stand in its way, and has a gate wherever a path goes through (**Gates**: also one on every side, one in all, or none).
 
 ## Dress The Shore
 
@@ -534,19 +538,6 @@ Slender houses that cling to a rock face, with walkways on struts, stairs, ladde
 - **Looks To**, **Levels**, **Ledges** (sheer rock or broad terraces), **At The Foot** (land or water), **Waterfalls**.
 - **Houses**, **Floors At Most**, **Bridges**, **Green**.
 - **Blocks**: rock, top, walls and roofs of your own.
-
-## Theme Park
-
-Each ride is also available on its own: **Theme Park Rides** in [Utilities](Building-Utilities).
-
-![A theme park of 170 x 170 blocks](images/features/park.png)
-
-Paths with rides, stalls, trees and a fence. The big rides stand near the middle: Ferris wheel, roller coaster, circus tent, drop tower, swing ride, pirate swing and haunted house.
-
-- **Big Rides** and **Small Rides & Stalls**: how many of each.
-- The street, gap, palette and wall options work as in a village.
-
-About 150 x 150 blocks fit most of the big rides. For a roller coaster of your own, use the **Roller Coaster** type in [River & Path](River-and-Path).
 
 ## Street With Houses
 

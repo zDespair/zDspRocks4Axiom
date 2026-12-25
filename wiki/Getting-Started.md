@@ -4,11 +4,11 @@ All tools work the same way. Learn one and you know the others.
 
 | Tool | What it makes | Presets |
 |---|---|---|
-| Rock Formation | Rocks, cliffs, mountains, arches, floating islands | [Presets](Presets) |
+| Rocks | Rocks, cliffs, mountains, arches, floating islands | [Presets](Presets) |
 | Terrain | Whole landscapes, arenas, glitched land | [Terrain](Terrain) |
-| River & Path | Rivers, roads, streets, railways, power lines and walls between points you click | [River & Path](River-and-Path) |
+| Rivers & Paths | Rivers, roads, streets, railways, power lines and walls between points you click | [Rivers & Paths](River-and-Path) |
 | Area Builder | A whole forest, village, city, harbor, dungeon or theme park in the area you click | [Area Builder](Area-Builder) |
-| Cloth Builder | Awnings, sails, curtains, flags, tents and carpets between the points you click | [Cloth Builder](Cloth-Builder) |
+| Cloth | Awnings, sails, curtains, flags, tents and carpets between the points you click | [Cloth](Cloth-Builder) |
 | Biome Land | New land with regions of different biomes, on the ground that is there | [Biome Land](Biome-Land) |
 | Loft | Pipes, tunnels, columns, curved sofas, roofs and hulls through the points you click | [Loft](Loft) |
 | Trees | Trees, bushes, mushrooms | [Trees](Trees) |
@@ -25,7 +25,7 @@ All tools work the same way. Learn one and you know the others.
 4. Move it with the gizmo or the arrow keys, turn it with **R** (Shift + R goes back). Right-click again for another version. Change any slider and the preview follows.
 5. Press **Enter** to place it, or **Delete** to cancel. **Ctrl+Z** undoes it.
 
-River & Path and Area Builder are the exceptions: each click adds a point or a corner, and Enter builds it all.
+Rivers & Paths and Area Builder are the exceptions: each click adds a point or a corner, and Enter builds it all.
 
 ## Useful in every tool
 
@@ -37,7 +37,7 @@ River & Path and Area Builder are the exceptions: each click adds a point or a c
 
 ## Your first rock
 
-1. Open Axiom's editor and pick the **Rock Formation** tool (the mountain icon).
+1. Open Axiom's editor and pick the **Rocks** tool (the mountain icon).
 2. Choose the block you want in Axiom's **Active Block** slot. Stone, andesite, tuff, whatever. The whole rock is made of it unless you turn on shadows or top cover.
 3. Pick a **Preset** at the top of the tool window. Boulder Cluster is a safe start.
 4. **Right-click** the ground. A see-through preview appears after a moment. Big presets can take a few seconds; the status line tells you when it's done.

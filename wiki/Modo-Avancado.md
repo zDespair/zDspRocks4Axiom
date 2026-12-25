@@ -1,6 +1,6 @@
 # Modo Avançado (Rochas)
 
-Esta página é só do Rock Formation. Para as outras, veja [Opções de Cada Ferramenta](Opcoes-das-Ferramentas).
+Esta página é só do Rocks. Para as outras, veja [Opções de Cada Ferramenta](Opcoes-das-Ferramentas).
 
 Marque **Advanced Mode** no topo da janela. Tudo do [Modo Fácil](Modo-Facil) continua lá; esta página só fala do que é adicionado. Os presets também são um bom ponto de partida aqui: aplique um e veja quais sliders ele usa.
 

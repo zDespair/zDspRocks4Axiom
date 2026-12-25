@@ -1,8 +1,8 @@
 # Easy Mode (Rocks)
 
-This page is only about Rock Formation. For the others, see [Options of Each Tool](Tool-Options).
+This page is only about Rocks. For the others, see [Options of Each Tool](Tool-Options).
 
-This is what you see when you open the Rock Formation tool. If you only use presets and tweak a few things, you never need to leave it. Everything below is in the same order as in the tool window.
+This is what you see when you open the Rocks tool. If you only use presets and tweak a few things, you never need to leave it. Everything below is in the same order as in the tool window.
 
 Hover any option in game to see a short tooltip.
 

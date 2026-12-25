@@ -2,7 +2,7 @@
 
 What each section of the window is for. Names are the ones in the mod. Every section has its own **Reset**, and hovering an option shows a tooltip.
 
-Only Rock Formation has an [Easy](Easy-Mode) and an [Advanced](Advanced-Mode) mode. The other tools show only the options that the chosen Type uses.
+Only Rocks has an [Easy](Easy-Mode) and an [Advanced](Advanced-Mode) mode. The other tools show only the options that the chosen Type uses.
 
 ## In every tool with a preview
 
@@ -17,7 +17,7 @@ Terrain, Structures and Utilities also have **Extend To Ground**, which fills th
 Every tool also has **Favorites & My Presets**:
 
 - **Favorites**: press **+** beside a preset in the menu. Favorites come first in the menu, and this section lists the ones of every Type.
-- **My presets**: type a name and press **Save These Options** to keep every option, blocks and seed included. Press the name to load it. The files are in `config/zdsp4axiom/presets`, so you can copy them to another computer. In Rock Formation, the shadow and cover block lists are not saved.
+- **My presets**: type a name and press **Save These Options** to keep every option, blocks and seed included. Press the name to load it. The files are in `config/zdsp4axiom/presets`, so you can copy them to another computer. In Rocks, the shadow and cover block lists are not saved.
 - **Show Pictures**: the preset menu shows a small picture of each preset, and a bigger one when you hover. Untick it for a plain list.
 
 ## Terrain
@@ -36,7 +36,7 @@ Every tool also has **Favorites & My Presets**:
 | Blacklist Blocks | Blocks it should never use. |
 | Light | Shadows painted with darker blocks. |
 
-## River & Path
+## Rivers & Paths
 
 | Section | Use it to |
 |---|---|
@@ -46,7 +46,7 @@ Every tool also has **Favorites & My Presets**:
 | River | Flowing water, waterfalls, rocks, plants and banks. |
 | Details | Markings, sidewalks, lamps, worn roads and desire paths. |
 
-See [Area Builder](Area-Builder), [Cloth Builder](Cloth-Builder) and [Loft](Loft) for the options of those tools.
+See [Area Builder](Area-Builder), [Cloth](Cloth-Builder) and [Loft](Loft) for the options of those tools.
 
 ## Trees, bushes and mushrooms
 
@@ -77,7 +77,7 @@ Both stay on when you pick another preset.
 
 - Every palette, block style and colour menu shows its colours beside the name. For a build the squares show what **its own** blocks turn into.
 - **Blocks of this build** under the presets: the main blocks of what is shown now. Rest the mouse on a square for its name.
-- **Generate Palettes** makes eight new ones to click on; press again for eight others. It is in Structures, Utilities, the area tools, Terrain (rock, ground and soil together, or one list), Trees, Rock Formation and canyons.
+- **Generate Palettes** makes eight new ones to click on; press again for eight others. It is in Structures, Utilities, the area tools, Terrain (rock, ground and soil together, or one list), Trees, Rocks and canyons.
 - **Every Copy Another Palette** (Layout & Flying) and **Every House Another** (villages and streets) give each build colours of its own.
 - 29 ready palettes.
 
@@ -104,7 +104,6 @@ Both stay on when you pick another preset.
 | Airship | Balloon, Ship |
 | Submarine | Hull, Tower & Deck, Fins & Propeller, Inside & Water |
 | Road Vehicle | Vehicle, and Side by Side to park several in a row |
-| Theme Park Rides | Ride, Size, Colour |
 | Harbor & Village Parts | Piece |
 | Bridge | Bridge, Structure, Deck & Details, Underside & Details |
 | Billboard / Sign | Sign, Content & Neon, LED Rows |
