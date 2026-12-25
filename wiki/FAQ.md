@@ -39,3 +39,5 @@ Yes. **Blocks From**, at the top of every tool, limits colours, block lists, sea
 ## Does the copper change colour?
 
 No. Every tool always places waxed copper, even if you pick the normal one.
+
+**How big can it be?** There is no fixed limit any more. Sliders grow when you pull them to the end, Ctrl+click types any number, and the memory given to the game decides what fits.

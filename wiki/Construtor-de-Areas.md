@@ -120,6 +120,15 @@ Clique uma área de uns 250 x 250 blocos. A cidade fica em um nível só, cada q
 - **Through The Towers**: desligado = os viadutos ficam sobre as ruas.
 - **Bridges Between Towers**, **Traffic**, **In The Air** (dirigíveis na steampunk, carros voadores na cyberpunk).
 
+### Ruas, pontes e fios
+
+* **Bridges Over The River**: pontes que abrem (folhas levantadas ou elevador) e deixam os navios grandes passar, ou pontes grandes fixas.
+* **Poles With Wires** e **Traffic Lights & Signs**: postes com fios ligados às casas, semáforos nos cruzamentos, placas de pare, velocidade e estacionamento, placas verdes sobre os viadutos.
+* As passarelas entre prédios vão de um andar de verdade a outro, cada cidade com o seu desenho, com escoras na parede ou um pilar quando o vão pede.
+* Os viadutos não passam mais dentro de museus, mercados, jardins e outros prédios públicos.
+
+![Ponte que sobe, postes e placas](images/features/city-streets.png)
+
 ## Ponte de margem a margem (Bridge Bank To Bank)
 
 ![Pontes entre dois lugares clicados](images/features/bank-bridges.png)
@@ -246,6 +255,10 @@ Clique em dois cantos sobre o mar (ou mais, para qualquer contorno). Tudo fica d
 - **Sight**: navio naufragado, cemitério de navios, ruínas, cidade submersa, ossada gigante, fontes quentes, conchas gigantes, arcos de rocha ou pilares de gelo, com **How Many**, **Ruin Level**, **Ships**, **Tilt** (inclinação) e **Masts Above The Water** (mastros fora d'água).
 - **Blocks**: seus próprios blocos de chão, rochas e construções.
 
+Em mundo superplano só há três blocos para cavar. O mar então sobe acima do terreno sozinho e ganha a própria margem: **Raise The Sea** (-1 = automático) e **Shore Of A Raised Sea** (areia, rocha ou tanque de vidro).
+
+![Mar elevado](images/features/sea-raised.png)
+
 ## Cena pronta (Ready Scene)
 
 ![As 20 cenas](images/features/scenes.png)
@@ -341,6 +354,12 @@ No **Furnish A Build** e no **Furnish Room**. Troca o bloco das paredes só por 
 - **Colours**: uma cor por andar, por cômodo ou para tudo.
 - Pinta divisórias e paredes de 2 blocos. Parede externa de 1 bloco também é a fachada, então fica como está; **Line Thin Outer Walls** coloca uma camada de papel de parede na frente dela, por dentro.
 - Postes, luzes e estantes na parede ficam.
+
+## Quartos atrás das janelas (Rooms Behind Windows)
+
+Faz um interior "falso": só uma faixa de cômodos logo atrás das janelas e portas, para a construção parecer habitada vista de fora. Clique dois cantos em volta dela, como no Furnish A Build. **How Deep** e **Rooms Wide** dão o tamanho dos cômodos, **Shut Curtains** fecha algumas janelas. O miolo da construção fica como está, ou é esvaziado.
+
+![Cômodos atrás das janelas](images/features/rooms-behind.png)
 
 ## Assentar no terreno (Settle Into The Land)
 

@@ -119,6 +119,15 @@ Click about 250 x 250 blocks. The city stands on one level, every block is fille
 - **Through The Towers**: off = the viaducts stay over the streets.
 - **Bridges Between Towers**, **Traffic**, **In The Air** (airships over the steampunk city, flying cars over the cyberpunk one).
 
+### Streets, bridges and wires
+
+* **Bridges Over The River**: bridges that open (raised leaves or a lift) and leave room for the great ships, or fixed great bridges.
+* **Poles With Wires** and **Traffic Lights & Signs**: electric poles joined to the houses, traffic lights at the crossings, stop, speed and parking signs, green boards over the viaducts.
+* Bridges between towers go from a real floor to a real floor, each city with its own design, held by struts in the wall or a pillar where the span needs it.
+* Viaducts no longer pass through museums, markets, gardens and other public buildings.
+
+![Lift bridge, poles and signs](images/features/city-streets.png)
+
 ## Bridge (Bank To Bank)
 
 ![Bridges between two clicked places](images/features/bank-bridges.png)
@@ -245,6 +254,10 @@ Click two corners over the sea (or more, for any outline). Everything is placed 
 - **Sight**: sunken ship, ship graveyard, drowned ruins, sunken city, giant bones, hot vents, giant shells, rock arches or ice pillars, with **How Many**, **Ruin Level**, **Ships**, **Tilt** and **Masts Above The Water**.
 - **Blocks**: your own floor, rocks and buildings.
 
+In a flat world there are only three blocks to dig. The sea then rises over the land by itself and gets its own shore: **Raise The Sea** (-1 = automatic) and **Shore Of A Raised Sea** (sand, rock or a glass tank).
+
+![A raised sea](images/features/sea-raised.png)
+
 ## Ready Scene
 
 ![The 20 scenes](images/features/scenes.png)
@@ -340,6 +353,12 @@ In **Furnish A Build** and in **Furnish Room**. Changes the blocks of the walls 
 - **Colours**: one for every floor, for every room, or for everything.
 - Walls between rooms and walls two blocks thick are painted. An outer wall one block thick is the front too, so it keeps its blocks; **Line Thin Outer Walls** puts a layer of wallpaper before it inside.
 - Posts, lamps and shelves in the wall stay.
+
+## Rooms Behind Windows
+
+Makes a fake interior: only a strip of rooms right behind the windows and doors, so that the build looks lived in from outside. Click two corners round it, like Furnish A Build. **How Deep** and **Rooms Wide** set the size of the rooms, **Shut Curtains** closes some of the windows. The middle of the build stays as it is, or is emptied.
+
+![Rooms behind the windows](images/features/rooms-behind.png)
 
 ## Settle Into The Land
 

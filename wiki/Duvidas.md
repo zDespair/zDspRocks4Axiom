@@ -39,3 +39,5 @@ Sim. **Blocks From**, no topo de todas as ferramentas, limita cores, listas de b
 ## O cobre muda de cor?
 
 Não. As ferramentas sempre colocam cobre waxed, mesmo se você escolher o normal.
+
+**Qual o tamanho máximo?** Não há mais limite fixo. Os controles crescem quando você puxa até o fim, Ctrl+clique digita qualquer número, e a memória dada ao jogo decide o que cabe.

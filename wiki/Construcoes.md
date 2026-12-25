@@ -519,3 +519,7 @@ Uma seção que todo tipo de construção tem, perto do fim das opções.
 | ![Lamp Post: Stone Lantern](images/buildings/268.png)<br>**9. Lamp Post: Stone Lantern** | ![Lamp Post: Gothic](images/buildings/269.png)<br>**10. Lamp Post: Gothic** | ![Lamp Post: Red Lanterns](images/buildings/270.png)<br>**11. Lamp Post: Red Lanterns** | ![Lamp Post: Desert](images/buildings/271.png)<br>**12. Lamp Post: Desert** |
 | ![Lamp Post: Highway Double](images/buildings/272.png)<br>**13. Lamp Post: Highway Double** | ![Lamp Posts: String Lights](images/buildings/273.png)<br>**14. Lamp Posts: String Lights** | ![Power Pole](images/buildings/274.png)<br>**15. Power Pole** | ![Power Pole with Street Light](images/buildings/275.png)<br>**16. Power Pole with Street Light** |
 | ![Power Line](images/buildings/276.png)<br>**17. Power Line** | ![High Voltage Tower](images/buildings/277.png)<br>**18. High Voltage Tower** | ![High Voltage Line](images/buildings/278.png)<br>**19. High Voltage Line** |  |
+
+## Paredes de dois blocos
+
+Casas, torres e castelos ganham uma segunda camada de parede por dentro; janelas e portas viram nichos. Desligue em **Walls Two Blocks Thick**. Castelos com interior agora têm cômodos de verdade: salas fechadas, portas, escadas ao longo das paredes e janelas onde ficaria escuro.
