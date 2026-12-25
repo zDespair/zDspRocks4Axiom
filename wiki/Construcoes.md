@@ -209,6 +209,8 @@ A caixa **Rooms Inside** aparece em toda construção com andares fechados. Ela 
 
 - **Kind Of Rooms**: *By The Building* escolhe o que combina: porão de carga, convés de canhões, beliches e cabine do capitão nos veleiros; casa de máquinas, enfermaria e sala de controle nos navios de aço; sala de torpedos nos submarinos; trono, salões, alojamento, prisão e adega nos castelos; escritórios nos arranha-céus. Dá para escolher qualquer outro conjunto.
 - **Great Halls And Corridors** (ligado): os andares enormes e vazios de palácios, castelos e casas grandes são divididos como plantas de palácios reais: corredores compridos, fileiras de cômodos ao longo das janelas num ritmo espelhado de grande e pequeno, e salões no eixo central. São 17 tipos de salão: banquete, biblioteca gigante, jardim interno, baile, trono, galeria de arte, banhos, cozinha grande, teatro, capela, sala de mapas, tesouro, pátio com fonte, sala de estar, arsenal, música e adega. Alguns ocupam dois ou três andares, outros são redondos, ovais ou de oito lados. O que não é sala fica maciço.
+- Castelos e palácios escolhidos na lista já vêm com **Rooms Inside** ligado. Se você desligar, a base grande do castelo fica maciça em vez de uma casca vazia.
+- **Clear Old Blocks Inside** (ligado): o que existe no mundo onde vai ficar o interior da construção é removido. **Keep Existing Blocks** desativa isso.
 - No fim o mod percorre a construção: cômodo isolado ganha uma porta, uma passagem entre os móveis ou uma escada.
 - **Room Length** (6 a 30): até que comprimento um cômodo vai antes de ganhar uma parede.
 - O lado de fora não muda. Castelos muito grandes levam alguns segundos a mais.

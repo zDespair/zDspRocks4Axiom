@@ -6,7 +6,7 @@ Clique nos cantos de uma área e ela é preenchida com uma floresta, vila, porto
 2. Espere o preview. **Reroll** dá outra versão com as mesmas opções.
 3. **Enter** coloca tudo, e um Ctrl+Z desfaz tudo. **Delete** remove o último canto.
 
-A área pode ter até 384 blocos de comprimento. Áreas grandes ou densas levam alguns segundos. O chão só é lido nos chunks que o jogo carregou.
+Não há limite fixo de tamanho: decide a memória dada ao jogo. Áreas grandes ou densas levam alguns segundos. O chão só é lido nos chunks que o jogo carregou.
 
 ## Floresta (Forest)
 

@@ -36,4 +36,4 @@ Em **Points** dá para mover qualquer ponto, também para o alto. Para uma colun
 - Dois blocos e seis padrões: liso, faixas, costelas, degradê, espiral e borda.
 - **Curved**, **Slabs**, **Lift** e **Keep Existing Blocks**.
 
-Os pontos podem ficar a até 300 blocos um do outro. Uma forma grande demais é recusada com um aviso.
+Os pontos podem ficar a qualquer distância um do outro. Uma forma grande demais é recusada com um aviso.
