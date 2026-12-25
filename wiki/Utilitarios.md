@@ -18,7 +18,7 @@ Escolha primeiro o **Type** (os títulos abaixo) e depois o preset: os números 
 
 ![Fumaça, explosões, nuvens e água](images/features/smoke.png)
 
-São três linhas do menu Type: **Smoke, Explosions & Fire**, **Clouds & Storms** e **Waves, Water, Lava & Gas**, com 37 presets. A lista de paredes vai do claro ao escuro em faixas limpas. As cores quentes do fogo são Edges, Roof, Accent e Dark.
+São seis linhas do menu Type: **Explosions**, **Smoke & Steam**, **Fire, Fireworks & Magic**, **Clouds**, **Storms & Sky** e **Waves, Water, Lava & Gas**, com 69 presets. A lista de paredes vai do claro ao escuro em faixas limpas. As cores quentes do fogo são Edges, Roof, Accent e Dark.
 
 | Opção | O que faz |
 |---|---|
@@ -28,6 +28,18 @@ São três linhas do menu Type: **Smoke, Explosions & Fire**, **Clouds & Storms*
 | Glass | Quanto é vidro colorido: gás fino em volta da fumaça, crista transparente nas ondas, ponta transparente nas chamas |
 | All Of Glass | Tudo em vidro |
 | Glowing Sparks | Luzes nos pontos mais quentes |
+
+### Explosões
+
+![Explosões de cinema](images/features/explosions.png)
+
+São 17 tipos. As de cinema brilham nas dobras e são escuras por cima: bola de fogo sobre fumaça preta, gasolina, projétil na terra, explosão no ar, explosão para um lado, explosões em sequência, parede de fogo, bomba atômica grande, no espaço, fumaça depois da explosão, carga de profundidade, congelada no tempo, plasma e vulcão.
+
+### Tipos de nuvem
+
+![Tipos de nuvem](images/features/clouds.png)
+
+Cumulus, cirrus, cirrocumulus, altocumulus, stratus, stratocumulus, nimbostratus com chuva, lenticular, mammatus, nuvem de prateleira, nuvem rolo, supercélula, nuvens de entardecer e aurora. Três são feitas para usar com outras construções: **Wreath For A Mountain** é aberta no meio, **Sea Of Clouds** fica em volta de picos e ilhas flutuantes, **Cloud To Build On** é plana em cima.
 
 ## Power Plants & Energy
 

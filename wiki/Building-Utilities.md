@@ -18,7 +18,7 @@ Pick the **Type** first (the titles below), then the preset: the numbers are the
 
 ![Smoke, explosions, clouds and water](images/features/smoke.png)
 
-Three entries of the Type menu: **Smoke, Explosions & Fire**, **Clouds & Storms** and **Waves, Water, Lava & Gas**, 37 presets in all. The wall list runs in clean bands from light to dark; the hot colours of fires are Edges, Roof, Accent and Dark.
+Six entries of the Type menu: **Explosions**, **Smoke & Steam**, **Fire, Fireworks & Magic**, **Clouds**, **Storms & Sky** and **Waves, Water, Lava & Gas**, 69 presets in all. The wall list runs in clean bands from light to dark; the hot colours of fires are Edges, Roof, Accent and Dark.
 
 | Option | What it does |
 |---|---|
@@ -28,6 +28,18 @@ Three entries of the Type menu: **Smoke, Explosions & Fire**, **Clouds & Storms*
 | Glass | How much of it is stained glass: thin gas round the smoke, clear crests on the waves, clear tips on the flames |
 | All Of Glass | Nothing solid at all |
 | Glowing Sparks | Lights in the hottest places |
+
+### Explosions
+
+![Explosions as in films](images/features/explosions.png)
+
+17 kinds. Those made like in films glow in the folds and are dark on the crowns: a fireball over black smoke, a petrol blast, a shell in the earth, an air burst, a blast to one side, a chain of explosions, a wall of fire, a great atomic blast, one in space, the smoke after the blast, a depth charge, one frozen in time, plasma and a volcano.
+
+### Kinds of clouds
+
+![Kinds of clouds](images/features/clouds.png)
+
+Cumulus, cirrus, cirrocumulus, altocumulus, stratus, stratocumulus, nimbostratus with rain, lenticular, mammatus, shelf cloud, roll cloud, supercell, evening clouds and northern lights. Three are made to be used with other builds: **Wreath For A Mountain** is open in the middle, **Sea Of Clouds** lies round peaks and floating islands, **Cloud To Build On** is flat on top.
 
 ## Power Plants & Energy
 
