@@ -29,6 +29,14 @@ Em **Points** dá para mover qualquer ponto bloco a bloco, até no ar. **Lift** 
 - **Wind** e **Blows To**: o vento e a direção. Sem vento, a bandeira fica caída no mastro.
 - **Length** (pano sobre blocos): até onde ele desce. Um número pequeno dá uma toalha de mesa.
 
+## Teias e asas
+
+![Teias e asas](images/features/webs-wings.png)
+
+**Spider Web**: com dois pontos a teia fica pendurada entre eles, com três ou mais eles são os cantos. Threads, Ring Distance, Sag e Torn mudam a forma, e Dew coloca gotas nos anéis.
+
+**Feather Wing** (asa de pássaro) e **Dragon Wing** (asa de dragão): clique onde a asa nasce no corpo e depois onde fica a ponta. **Both Wings** faz a outra espelhada, **Lies Flat** vai de caída a aberta em voo, **Depth** é o comprimento das penas ou da membrana.
+
 ## Cores e acabamento
 
 - Escolha os blocos clicando nos ícones. São 10 padrões, como listras, xadrez, raios, degradê e cruz, e a borda é opcional.

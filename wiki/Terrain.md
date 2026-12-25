@@ -151,6 +151,10 @@ North is the north of the world (towards smaller z). Rotation under Placement tu
 | ![Fallen Star Crater](images/terrain/land149.png)<br>**16. Fallen Star Crater**<br>A burnt bowl with a shard of light in the middle | ![Haunted Marsh](images/terrain/land147.png)<br>**17. Haunted Marsh**<br>Black water, dead trees and roots that lean over it | ![Broken Plate](images/terrain/land151.png)<br>**18. Broken Plate**<br>Flat land cracked into pieces that sank to different depths |
 | ![Alien Pools](images/terrain/land70.png)<br>**19. Alien Pools**<br>Stacked basins of blue water in purple rock | ![Moon Craters](images/terrain/land73.png)<br>**20. Moon Craters**<br>Dust, rims and long walls | ![Drained Sea Floor](images/terrain/land153.png)<br>**21. Drained Sea Floor**<br>Sand ripples, coral heads and stone tables where the sea was |
 
+![Spider Web Forest](images/features/spider-forest.png)
+
+**Spider Web Forest**: bare dead trees tied together with great webs, cocoons under the branches and sheets of web on the ground. **Cobwebs**, by the tree options, sets how many, and works on every land with trees.
+
 ## Nether & End Lands
 
 |  |  |  |

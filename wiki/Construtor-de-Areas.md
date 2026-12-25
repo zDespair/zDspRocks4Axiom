@@ -173,6 +173,8 @@ Clique a área e a água acha o próprio caminho: o mod calcula por onde a chuva
 
 ![Um rio no meio da floresta](images/features/river-forest.png)
 
+Árvores que já existem no caminho de um rio saem inteiras, por mais altas que sejam. Um galho que só passa por cima da água fica. Os rios do Rivers & Paths fazem o mesmo.
+
 ## Quarteirões (City Blocks, European Rows)
 
 ![Quarteirões fechados de casas europeias](images/features/city-blocks.png)
@@ -206,6 +208,25 @@ Precisa de pelo menos 36 blocos nas duas direções. Uns 100 x 100 ficam bons, e
 - Molhes de pedra com navios de 40 a 150 blocos, dois quebra-mares com farol, guindastes altos, armazéns e contêineres ou ferrovia.
 - **Shipyard**: uma doca seca no cais com um navio pela metade, entre andaimes e sob um guindaste grande. A terra precisa de uns 65 blocos atrás do cais.
 - **Rooms In The Ships**: conveses com beliches, porões e casa de máquinas.
+
+## Aeroporto (Airport)
+
+![Um aeroporto e uma fazenda eólica](images/features/airport-windfarm.png)
+
+O terreno da área é nivelado e se junta aos morros em volta. A partir de 75 x 120 blocos vem uma pista, um terminal pequeno, torre, hangar e aviões pequenos. A partir de uns 220 x 290 são duas pistas, aviões grandes com pontes de vidro e estacionamento.
+
+| Opção | O que faz |
+|---|---|
+| Runway Direction | O lado mais longo, ou um fixo |
+| Buildings | De que lado das pistas ficam terminal, torre e hangares |
+| Runways | De uma a três, ou o que couber |
+| Colour | Cor dos prédios e portas |
+| Parked Planes | Aviões nos portões, nos hangares e um pronto para decolar |
+| Higher Or Lower | Sobe ou desce o campo inteiro |
+
+## Tamanho e terreno distante (Size & Far Land)
+
+Todo tipo marcado por cantos tem o grupo **Size & Far Land**. **One Click Marks It All** cria uma área com a largura e o comprimento escolhidos em volta do seu próximo clique, até 2048 blocos. Depois disso os dois sliders mudam a área na hora. **Load Missing Chunks** carrega, ou gera, sozinho o terreno além da sua distância de renderização, sem precisar voar até lá. Funciona no seu próprio mundo. Um servidor só envia o que está perto de você, então nele ainda é preciso chegar mais perto. O Biome Land tem o mesmo grupo, e o Rivers & Paths tem a opção de carregar.
 
 ## Dungeon
 
@@ -274,6 +295,8 @@ Um lugar inteiro em dois cliques: um centro, caminhos, tudo que combina ao longo
 - **Ways From The Middle** (quantos caminhos), **Width Of The Ways**, **Entrance** (lado da entrada), **Gate**, **Lamps**, **Edge** (cerca, cerca viva, paliçada, muro baixo).
 - **Old Trees**: o que fazer com as árvores que já estão ali.
 - **Colours And Blocks**: madeira, duas cores de tecido, blocos dos caminhos e do chão.
+
+**Wind Farm Fields** cobre o terreno com plantações, celeiros e fileiras de turbinas grandes, todas viradas para o mesmo vento. **Energy Park** liga por ruas uma subestação, campos solares, baterias, um reator e mais.
 
 ## Ilhas flutuantes (Floating Islands)
 

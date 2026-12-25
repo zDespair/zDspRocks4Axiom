@@ -14,6 +14,33 @@ Pick the **Type** first (the titles below), then the preset: the numbers are the
 
 **Types:** [Ship](#ship) · [Great Ship](#great-ship) · [Airship](#airship) · [Steampunk Airship](#steampunk-airship) · [Submarine](#submarine) · [Great Submarine](#great-submarine) · [Spaceship](#spaceship) · [Road Vehicle](#road-vehicle) · [Harbor & Village Parts](#harbor--village-parts) · [Fair, Camp & Farm Pieces](#fair-camp--farm-pieces) · [Sea Floor Pieces](#sea-floor-pieces) · [Bridge](#bridge) · [Billboard / Sign](#billboard--sign) · [Maze](#maze)
 
+## Smoke, Clouds & Liquids
+
+![Smoke, explosions, clouds and water](images/features/smoke.png)
+
+Three entries of the Type menu: **Smoke, Explosions & Fire**, **Clouds & Storms** and **Waves, Water, Lava & Gas**, 37 presets in all. The wall list runs in clean bands from light to dark; the hot colours of fires are Edges, Roof, Accent and Dark.
+
+| Option | What it does |
+|---|---|
+| Size % / Height % | 25 to 400 |
+| Wind | How far smoke, flames, rain and jets lean over |
+| Puffs | How many small puffs sit on the big ones |
+| Glass | How much of it is stained glass: thin gas round the smoke, clear crests on the waves, clear tips on the flames |
+| All Of Glass | Nothing solid at all |
+| Glowing Sparks | Lights in the hottest places |
+
+## Power Plants & Energy
+
+![Power plants](images/features/energy.png)
+
+Wind turbines, on land, at sea and upright ones, a farm wind pump, two dams, a water mill, a nuclear plant with its cooling towers and reactors, coal and gas power stations, solar fields, a solar tower with mirrors, geothermal and tidal power, a substation, a pump jack, a refinery, an oil rig, a biogas plant, batteries, gas tanks, and three of the future: a fusion reactor, a Tesla tower and a crystal reactor. **Steam, Smoke And Sparks** switches off what comes out of the chimneys.
+
+## Aeroplanes & Airport
+
+![Aeroplanes](images/features/planes.png)
+
+19 aircraft, from a jumbo jet to a biplane, a glider, helicopters and an old wreck, and the pieces of an airport: control tower, hangars, radar, a gate, and two whole airports for flat ground. For an airport that fits your land, see **Airport** in the [Area Builder](Area-Builder).
+
 ## Ship
 
 |  |  |  |  |

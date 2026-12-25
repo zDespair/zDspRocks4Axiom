@@ -29,6 +29,14 @@ Under **Points** you can move any point block by block, also up into the air. **
 - **Wind** and **Blows To**: a flag with no wind hangs limp on its pole.
 - **Length** (drape): how far it hangs down. A small number gives a tablecloth.
 
+## Webs and wings
+
+![Webs and wings](images/features/webs-wings.png)
+
+**Spider Web**: two points hang a web between them, three and more are its corners. Threads, Ring Distance, Sag and Torn shape it; Dew puts drops on the rings.
+
+**Feather Wing** and **Dragon Wing**: click where the wing grows from the body, then where its tip should be. **Both Wings** makes the mirror, **Lies Flat** goes from hanging down to spread for flight, **Depth** is the length of the feathers or the skin.
+
 ## Colours and finish
 
 - Choose the blocks by clicking their icons. There are 10 patterns, such as stripes, checks, rays, fade and cross, and an optional border.

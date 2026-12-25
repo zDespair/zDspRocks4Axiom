@@ -172,6 +172,8 @@ Click the area and the water finds its own way: it is calculated where rain runs
 
 ![A river through a wood](images/features/river-forest.png)
 
+Old trees in the way of a river go as a whole, however tall they are. A branch that only hangs over the water stays. The rivers of Rivers & Paths do the same.
+
 ## City Blocks (European Rows)
 
 ![Closed blocks of European row houses](images/features/city-blocks.png)
@@ -205,6 +207,25 @@ It needs at least 36 blocks in both directions. About 100 x 100 looks right, and
 - Stone moles with ships of 40 to 150 blocks, two breakwaters with a lighthouse, tall cranes, warehouses, and containers or a railway.
 - **Shipyard**: a dry dock in the quay with a ship half built between scaffolds, under a big crane. The land needs about 65 blocks behind the quay.
 - **Rooms In The Ships**: decks with bunks, holds and engine rooms.
+
+## Airport
+
+![An airport and a wind farm](images/features/airport-windfarm.png)
+
+The land of the area is levelled and runs softly into the hills round it. From 75 x 120 blocks you get a runway, a small hall, a tower, a hangar and little planes. From about 220 x 290 there are two runways, airliners at glass bridges and a car park.
+
+| Option | What it does |
+|---|---|
+| Runway Direction | The longer side, or a fixed one |
+| Buildings | On which side of the runways the hall, the tower and the hangars stand |
+| Runways | One to three, or what fits |
+| Colour | Of the buildings and doors |
+| Parked Planes | At the gates, in the hangars and one ready for take-off |
+| Higher Or Lower | Moves the level of the whole field |
+
+## Size & Far Land
+
+Every kind that is marked with corners has a header **Size & Far Land**. **One Click Marks It All** makes an area of the width and length you set round your next click, up to 2048 blocks; after that the two sliders change it at once. **Load Missing Chunks** loads, or generates, land beyond your render distance by itself, so you need not fly there. It works in your own world. A server sends only what is near you, so there you still have to fly closer. Biome Land has the same header, and Rivers & Paths has the switch.
 
 ## Dungeon
 
@@ -273,6 +294,8 @@ A whole place in two clicks: a middle, ways, everything that belongs there along
 - **Ways From The Middle**, **Width Of The Ways**, **Entrance**, **Gate**, **Lamps**, **Edge** (fence, hedge, palisade, low wall).
 - **Old Trees**: what happens to trees that already grow there.
 - **Colours And Blocks**: wood, two cloth colours, the blocks of the ways and of the ground.
+
+**Wind Farm Fields** covers the land with crops, barns and rows of great wind turbines that all face the same wind. **Energy Park** joins a substation, solar fields, batteries, a reactor and more by roads.
 
 ## Floating Islands
 

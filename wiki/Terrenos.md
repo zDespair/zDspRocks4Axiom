@@ -151,6 +151,10 @@ North é o norte do mundo (z menor). A Rotation em Placement gira a peça pronta
 | ![Fallen Star Crater](images/terrain/land149.png)<br>**16. Fallen Star Crater**<br>A burnt bowl with a shard of light in the middle | ![Haunted Marsh](images/terrain/land147.png)<br>**17. Haunted Marsh**<br>Black water, dead trees and roots that lean over it | ![Broken Plate](images/terrain/land151.png)<br>**18. Broken Plate**<br>Flat land cracked into pieces that sank to different depths |
 | ![Alien Pools](images/terrain/land70.png)<br>**19. Alien Pools**<br>Stacked basins of blue water in purple rock | ![Moon Craters](images/terrain/land73.png)<br>**20. Moon Craters**<br>Dust, rims and long walls | ![Drained Sea Floor](images/terrain/land153.png)<br>**21. Drained Sea Floor**<br>Sand ripples, coral heads and stone tables where the sea was |
 
+![Spider Web Forest](images/features/spider-forest.png)
+
+**Spider Web Forest**: árvores mortas ligadas por teias grandes, casulos embaixo dos galhos e teia pelo chão. **Cobwebs**, junto das opções de árvores, define a quantidade e funciona em qualquer terreno com árvores.
+
 ## Nether & End Lands
 
 |  |  |  |

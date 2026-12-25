@@ -14,6 +14,33 @@ Escolha primeiro o **Type** (os títulos abaixo) e depois o preset: os números 
 
 **Tipos:** [Ship](#ship) · [Great Ship](#great-ship) · [Airship](#airship) · [Steampunk Airship](#steampunk-airship) · [Submarine](#submarine) · [Great Submarine](#great-submarine) · [Spaceship](#spaceship) · [Road Vehicle](#road-vehicle) · [Harbor & Village Parts](#harbor--village-parts) · [Fair, Camp & Farm Pieces](#fair-camp--farm-pieces) · [Sea Floor Pieces](#sea-floor-pieces) · [Bridge](#bridge) · [Billboard / Sign](#billboard--sign) · [Maze](#maze)
 
+## Smoke, Clouds & Liquids
+
+![Fumaça, explosões, nuvens e água](images/features/smoke.png)
+
+São três linhas do menu Type: **Smoke, Explosions & Fire**, **Clouds & Storms** e **Waves, Water, Lava & Gas**, com 37 presets. A lista de paredes vai do claro ao escuro em faixas limpas. As cores quentes do fogo são Edges, Roof, Accent e Dark.
+
+| Opção | O que faz |
+|---|---|
+| Size % / Height % | De 25 a 400 |
+| Wind | Quanto a fumaça, as chamas, a chuva e os jatos se inclinam |
+| Puffs | Quantos tufos pequenos ficam sobre os grandes |
+| Glass | Quanto é vidro colorido: gás fino em volta da fumaça, crista transparente nas ondas, ponta transparente nas chamas |
+| All Of Glass | Tudo em vidro |
+| Glowing Sparks | Luzes nos pontos mais quentes |
+
+## Power Plants & Energy
+
+![Usinas](images/features/energy.png)
+
+Turbinas eólicas em terra, no mar e de eixo vertical, cata-vento de fazenda, duas hidrelétricas, moinho de água, usina nuclear com torres e reatores, usinas a carvão e a gás, campo solar, torre solar com espelhos, geotérmica e de maré, subestação, bomba de petróleo, refinaria, plataforma, biogás, baterias, tanques de gás e três do futuro: reator de fusão, torre de Tesla e reator de cristal. **Steam, Smoke And Sparks** desliga o que sai das chaminés.
+
+## Aeroplanes & Airport
+
+![Aviões](images/features/planes.png)
+
+19 aeronaves, do jumbo ao biplano, planador, helicópteros e um avião caído, e as peças de aeroporto: torre de controle, hangares, radar, portão de embarque e dois aeroportos inteiros para terreno plano. Para um aeroporto que se ajusta ao seu terreno, veja **Airport** no [Construtor de Áreas](Construtor-de-Areas).
+
 ## Ship
 
 |  |  |  |  |
