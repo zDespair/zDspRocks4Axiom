@@ -203,6 +203,8 @@ Valem para Great Castles, Great Steampunk e Cyberpunk Buildings (só **Variety**
 
 ![O térreo de um castelo gigante](images/features/great-rooms.png)
 
+![Padrões de tapetes](images/features/rugs.png)
+
 **No Interior** é o contrário: nada é feito por dentro, só um bloco à sua escolha logo atrás de cada janela e porta.
 
 A caixa **Rooms Inside** aparece em toda construção com andares fechados. Ela põe paredes ou anteparas com portas, escadas entre os andares, uma escotilha para o convés dos navios e os móveis.
@@ -211,6 +213,7 @@ A caixa **Rooms Inside** aparece em toda construção com andares fechados. Ela 
 - **Great Halls And Corridors** (ligado): os andares enormes e vazios de palácios, castelos e casas grandes são divididos como plantas de palácios reais: corredores compridos, fileiras de cômodos ao longo das janelas num ritmo espelhado de grande e pequeno, e salões no eixo central. São 17 tipos de salão, além de quartos grandes, escritórios e dormitórios: banquete, biblioteca gigante, jardim interno, baile, trono, galeria de arte, banhos, cozinha grande, teatro, capela, sala de mapas, tesouro, pátio com fonte, sala de estar, arsenal, música e adega. Alguns ocupam dois ou três andares, outros são redondos, ovais ou de oito lados. O que não é sala fica maciço.
   - **Entrada:** atrás do portão principal do castelo fica um portão menor, com uma escada de cada lado quando o castelo está sobre um terraço. O corredor principal atrás dele é mais alto que o portão, e a sala do trono fica no fim. Num castelo pequeno, a sala do trono é o primeiro salão atrás da fachada. Nenhuma torre ou salão fica em cima de escada.
   - **Passagens:** salões e corredores se ligam por arcos redondos e largos. Quartos, escritórios e dormitórios ficam atrás de um arco, uma camada de madeira com porta simples ou dupla e outro arco.
+  - **Tapetes:** seis padrões para tapetes largos (medalhão, losangos, canteiros, faixas, estrela, oval), com borda em várias faixas, e quatro para passadeiras, com franja nas pontas. Cores, padrão e tamanho mudam a cada sala.
   - **Chão e teto:** cada sala tem chão de tábuas, parquet ou piso, no térreo também, e um teto de bloco diferente do chão do andar de cima. Janelas entre duas salas são fechadas com parede.
 - Castelos e palácios escolhidos na lista já vêm com **Rooms Inside** ligado. Se você desligar, a base grande do castelo fica maciça em vez de uma casca vazia.
 - **Clear Old Blocks Inside** (ligado): o que existe no mundo onde vai ficar o interior da construção é removido. **Keep Existing Blocks** desativa isso.

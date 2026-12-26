@@ -203,6 +203,8 @@ For Great Castles, Great Steampunk and Cyberpunk Buildings (only **Variety** for
 
 ![The ground floor of a great castle](images/features/great-rooms.png)
 
+![Patterns of rugs](images/features/rugs.png)
+
 **No Interior** is the opposite: nothing is built inside, only one block of your choice right behind every window and door.
 
 The checkbox **Rooms Inside** is there for every build with closed floors. It adds walls or bulkheads with doors, ladders between the floors, a hatch to the open deck of a ship, and furniture.
@@ -211,6 +213,7 @@ The checkbox **Rooms Inside** is there for every build with closed floors. It ad
 - **Great Halls And Corridors** (on): great empty floors of palaces, castles and big houses are laid out like real palace plans: long corridors, rows of rooms along the windows in a mirrored rhythm of big and small, and halls on the middle axis. There are 17 kinds of hall, and grand bedrooms, studies and dormitories: banquet hall, great library, indoor garden, ballroom, throne hall, gallery of art, baths, great kitchen, theatre, chapel, map room, treasury, fountain court, salon, armoury, music hall and wine hall. Some go through two or three floors, some are round, oval or have eight sides. What is no room is solid.
   - **Entrance:** behind the great gate of a castle stands a lesser gate, with a flight of stairs on either side where the castle stands on a terrace. The main corridor behind it is higher than the gate, and the throne room lies at its end. A small castle gets its throne room in the first great hall behind the front. No tower, turret or hall stands on a stair.
   - **Ways between rooms:** halls and corridors open into each other through wide round arches. Bedrooms, studies and dormitories lie behind an arch, a layer of wood with a single or double door, and an arch again.
+  - **Rugs:** six patterns for broad rugs (medallion, diamonds, garden beds, bands, star, oval) with borders of several bands, and four for runners with a fringe at both ends. Colours, pattern and size change with every room.
   - **Floors and ceilings:** every room has a floor of boards, parquet or tiles, on the ground too, and a ceiling of another block than the floor above it. Windows between two rooms are walled up.
 - Castles and palaces chosen from the list get **Rooms Inside** by themselves. If you turn it off, the great base of a castle is solid instead of an empty shell.
 - **Clear Old Blocks Inside** (on): what stands in the world where the inside of the build will be is taken away. **Keep Existing Blocks** turns this off.
