@@ -629,7 +629,7 @@ All but Simple use block states of the debug stick, such as doors as chair backs
 - **Build The Room Too**: a new room round the block you click, with **Width**, **Depth**, **Height**, **Far Wall**, **Windows** and **Ceiling**.
 - **New Floor And Beams**: for a room that is there: a floor of the style and beams under the ceiling.
 - **Walls And Floor**: three sets of blocks for every style, or by the seed.
-- **Rug Made Of**: *Blocks In The Floor* weaves the rug from wool, blocks and stairs, so no chair cuts a hole into it. *Carpet On The Floor* lays carpets, with wool under everything that stands on them. Where the floor is the ceiling of another room, carpet is used.
+- **Rug Made Of**: *Blocks In The Floor* lays a patterned rug of concrete, terracotta, stone, copper and wood into the floor, without wool, so no chair cuts a hole into it. Over another room a wooden panel hides it from below; where that room is too low there is no rug. *Carpet On The Floor* lays carpets, with wool under everything that stands on them.
 - **Wall Panels**: panels at the foot of the walls and a cornice under the ceiling.
 - **Loft Floor**: a second floor over a part of the room, with stairs and a railing. **Upstairs** chooses what it is for. The room has to be 7 blocks high or more.
 

@@ -630,7 +630,7 @@ Todos menos o Simple usam estados de bloco do debug stick, como portas de encost
 - **Build The Room Too**: um cômodo novo em volta do bloco clicado, com **Width**, **Depth**, **Height**, **Far Wall**, **Windows** e **Ceiling**.
 - **New Floor And Beams**: num cômodo que já existe, troca o piso pelo do estilo e põe vigas no teto.
 - **Walls And Floor**: três conjuntos de blocos por estilo, ou pela seed.
-- **Rug Made Of**: *Blocks In The Floor* faz o tapete no próprio piso com lã, blocos e escadas, então nenhuma cadeira abre buraco nele. *Carpet On The Floor* usa carpete, com lã embaixo do que fica em cima. Onde o piso é o teto de outro cômodo, usa carpete.
+- **Rug Made Of**: *Blocks In The Floor* põe no chão um tapete com desenho, feito de concreto, terracota, pedra, cobre e madeira, sem lã, então nenhuma cadeira abre um buraco nele. Sobre outro cômodo, um painel de madeira esconde o tapete por baixo; se esse cômodo for muito baixo, não há tapete. *Carpet On The Floor* usa os carpetes do jogo, com lã debaixo de tudo o que fica em cima deles.
 - **Wall Panels**: painéis no pé das paredes e moldura no teto.
 - **Loft Floor**: um mezanino em parte do cômodo, com escada e guarda-corpo. **Upstairs** escolhe para que ele serve. O cômodo precisa ter 7 blocos de altura ou mais.
 
