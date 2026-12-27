@@ -9,6 +9,7 @@
 - [Rocks: Advanced Mode](Advanced-Mode)
 - [Presets](Presets)
 - [FAQ](FAQ)
+- [Review Notes](Review-Notes)
 
 **Português**
 - [Instalação](Instalacao)
@@ -19,6 +20,7 @@
 - [Rochas: Modo Avançado](Modo-Avancado)
 - [Galeria de Presets](Galeria-de-Presets)
 - [Dúvidas](Duvidas)
+- [Notas da Revisão](Notas-da-Revisao)
 
 
 **Other tools**

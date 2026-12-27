@@ -1,0 +1,28 @@
+# Notas da Revisão
+
+O que uma revisão do mod inteiro encontrou e o que foi feito. Tudo foi testado fora do jogo: cerca de 1.270 predefinições de construções, 410 de áreas, árvores, terrenos, caminhos, rochas, tecidos e loft, a maioria também com valores aleatórios nas opções.
+
+## 3.78.0
+
+### Erros corrigidos
+
+- **Blocos que sumiam em versões mais antigas.** Lajes, escadas e muros de concreto e lã só existem a partir do Minecraft 26.3. Em todas as versões anteriores eles deixavam buracos, quase sempre em construções com Decay. Agora entra o bloco mais parecido que a versão tem. O mesmo vale para tijolos de neve, de gelo compactado e de calcita polida.
+- **Nomes de blocos que não existem**, como tronco carmesim ou vidro vermelho-claro, e venezianas que saíam como tábuas inteiras (Railway Station, casas de cogumelo e outras).
+- **Coisas soltas:** lanternas sem onde pendurar, portas pela metade, escadas de mão sem parede, metade de planta alta, pó de concreto na copa das árvores de doce, que cairia. As âncoras dos navios eram bigornas e também cairiam.
+- **Vidraças, grades, cercas e muros** que não se juntavam ao que está ao lado.
+- **Rooms Inside deixava casas vazias** quando o piso tinha terracota esmaltada ou tapete, ou quando havia porta ou janela aberta.
+- **Cômodos sem caminho.** As portas agora também atravessam vidro e paredes com moldura, e as escadas de mão atravessam pisos com vão no meio. Naves altas contam como caminho, mas não recebem móveis.
+- **Ferramenta que esperava para sempre** quando falhava ao girar uma construção ou planejar um caminho. Agora ela avisa.
+- **Valores digitados fora da faixa do controle** (57 opções); um deles podia parar o gerador.
+
+### Melhorias
+
+- **Velocidade:** os maiores castelos levam cerca de metade do tempo; cidadelas voadoras, ilhas flutuantes e cidades, cerca de um terço a menos.
+- **Mudar uma opção** interrompe a construção antiga em cerca de um segundo. Com cômodos num castelo grande, ela seguia por até meio minuto.
+- **Casas:** toda casa com cômodos suficientes tem cozinha e quarto. Villas modernas não recebem mais salão de banquete nem sala do trono.
+
+### Ainda em aberto
+
+- Os maiores castelos precisam de cerca de 30 segundos.
+- Alguns cantos no alto das torres, torres que voam sozinhas e beirais externos não têm caminho a pé.
+- Tapetes pequenos continuam em camas, cadeiras e mesas.

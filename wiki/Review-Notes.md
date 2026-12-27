@@ -1,0 +1,28 @@
+# Review Notes
+
+What a look through the whole mod found, and what was done about it. Everything was tested outside the game: about 1,270 building presets, 410 area presets, trees, terrain, paths, rocks, cloth and loft, most of them also with random values in the options.
+
+## 3.78.0
+
+### Errors that are fixed
+
+- **Blocks that were missing in older versions.** Slabs, stairs and walls of concrete and wool exist from Minecraft 26.3 on. In every version before it they left holes, mostly in builds with Decay. Now the nearest block that the version has takes their place. The same goes for snow bricks, packed ice bricks and polished calcite bricks.
+- **Names of blocks that do not exist**, such as a crimson log or light red glass, and shutters that came out as whole planks (Railway Station, mushroom houses and others).
+- **Things that hung loose:** lanterns without anything to hang from, half doors, ladders without a wall, half a tall plant, powder in the crowns of candy trees that would fall. The anchors of the ships were anvils and would fall too.
+- **Panes, bars, fences and walls** that did not join what stands beside them.
+- **Rooms Inside left houses empty** when their floor had glazed terracotta or a rug in it, or when a door or window stood open.
+- **Rooms without a way to them.** Doors now also go through glass and moulded walls, and ladders through floors with a hollow between them. High naves count as a way, but get no furniture.
+- **A tool that waited for ever** when turning a build or planning a way failed. It now says so.
+- **Values typed outside the range of a slider** (57 options), one of which could stop the generator.
+
+### Improvements
+
+- **Speed:** the biggest castles take about half the time, flying citadels, sky islands and cities about a third less.
+- **Changing an option** stops the old build within about a second. With rooms in a great castle it went on for up to half a minute before.
+- **Homes:** a house gets a kitchen and a bedroom whenever there are rooms enough. Modern villas no longer get a banquet hall or a throne room.
+
+### Still open
+
+- The biggest castles need about 30 seconds.
+- A few nooks high up in towers, towers that fly on their own, and ledges outside have no way on foot.
+- Small carpets stay on beds, chairs and tables.
