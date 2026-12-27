@@ -2,6 +2,12 @@
 
 O que uma revisão do mod inteiro encontrou e o que foi feito. Tudo foi testado fora do jogo: cerca de 1.270 predefinições de construções, 410 de áreas, árvores, terrenos, caminhos, rochas, tecidos e loft, a maioria também com valores aleatórios nas opções.
 
+## 3.82.0
+
+- **Mais 75 redesenhadas, de volta ao menu:** 12 casas, 59 peças para vilas, jardins, portos e fundo do mar, e 4 efeitos (fumaça de chaminé, anéis de fumaça, neblina e explosão com onda de choque).
+- **Cor nova a cada seed** nas tendas, guarda-sóis, casinhas de praia, lanternas, bolo, barcos, dirigíveis, submarino, corais, vila, padaria e floricultura.
+- **Continuam fora: 14.** Seis lembram bicho ou gente (tubarão de ferro, nave-colmeia, leviatã de osso, estrela-do-mar, espantalho, totem) e oito têm uma melhor em outra parte do menu: duas casas de Amsterdã, o navio de contêineres antigo, a bomba de vento, o portal vermelho e três pontes.
+
 ## 3.81.0
 
 - **30 casas redesenhadas, de volta ao menu.** 19 dos World Styles (balinesa, newari, poço em degraus, yurts, riad, palácio renascentista, trulli, broch, tijolo de barro, Sahel, Brasil colonial, inca, asteca, maloca, tumbas na rocha, duas casas japonesas) e 11 dos Fantasy Styles (orc, goblin, Atlântida, solarpunk, abelhas, ossos, relojoeiro, alienígena, posto de gasolina, duas casas de escadas).

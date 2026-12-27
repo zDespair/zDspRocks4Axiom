@@ -12,7 +12,7 @@ Pick the **Type** first (the titles below), then the preset: the numbers are the
 
 **Sea Floor Pieces** has 26 things of the [Sea Floor](Area-Builder#sea-floor), with **Size** and colours. **Under Water** on: the blocks hold water. Off: for land, with concrete instead of corals.
 
-**Types:** [Ship](#ship) · [Great Ship](#great-ship) · [Airship](#airship) · [Steampunk Airship](#steampunk-airship) · [Submarine](#submarine) · [Great Submarine](#great-submarine) · [Spaceship](#spaceship) · [Road Vehicle](#road-vehicle) · [Harbor & Village Parts](#harbor--village-parts) · [Fair, Camp & Farm Pieces](#fair-camp--farm-pieces) · [Sea Floor Pieces](#sea-floor-pieces) · [Bridge](#bridge) · [Billboard / Sign](#billboard--sign) · [Maze](#maze)
+**Types:** [Ship](#ship) · [Great Ship](#great-ship) · [Airship](#airship) · [Steampunk Airship](#steampunk-airship) · [Submarine](#submarine) · [Great Submarine](#great-submarine) · [Spaceship](#spaceship) · [Road Vehicle](#road-vehicle) · [Village & Farm Pieces](#village--farm-pieces) · [Garden & Sea Pieces](#garden--sea-pieces) · [Harbor & Village Parts](#harbor--village-parts) · [Fair, Camp & Farm Pieces](#fair-camp--farm-pieces) · [Sea Floor Pieces](#sea-floor-pieces) · [Bridge](#bridge) · [Billboard / Sign](#billboard--sign) · [Maze](#maze)
 
 ## Smoke, Clouds & Liquids
 
@@ -132,6 +132,18 @@ Sixteen kinds of ship: freighters, cruisers, fighters, saucers, battleships, cor
 | ![Delivery Van](images/utilities/57.png)<br>**20. Delivery Van** | ![Ambulance](images/utilities/58.png)<br>**21. Ambulance** | ![City Bus](images/utilities/59.png)<br>**22. City Bus** | ![School Bus](images/utilities/60.png)<br>**23. School Bus** |
 | ![Fire Truck](images/utilities/61.png)<br>**24. Fire Truck** | ![Box Truck](images/utilities/62.png)<br>**25. Box Truck** | ![Tanker Truck](images/utilities/63.png)<br>**26. Tanker Truck** | ![Dump Truck](images/utilities/64.png)<br>**27. Dump Truck** |
 | ![Tram](images/utilities/65.png)<br>**28. Tram** | ![Tractor](images/utilities/66.png)<br>**29. Tractor** |  |  |
+
+## Village & Farm Pieces
+
+![Tents, carts, fires, mill, boats and airships](images/features/village-pieces.png)
+
+They come first in **Harbor, Village & Farm Pieces**; the boats, airships and submarines close their own lists, the desert lamp that of the lamp posts. Tents, parasols, beach huts, lanterns, the cake, the wagon and the vessels get other colours with every seed (**New Paint With Every Seed**).
+
+## Garden & Sea Pieces
+
+![Little bridges, fences, palisades and the sea floor](images/features/garden-sea-pieces.png)
+
+Little bridges, the rose tunnel, palisades and fences are in **Walls, Arches & Pillars**, the rope bridge in **Bridges**, the corals, the chest and the ruins in **Sea Floor Pieces**. The corals are made of concrete, so they keep their colours on land too.
 
 ## Harbor & Village Parts
 

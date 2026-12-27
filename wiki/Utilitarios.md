@@ -12,7 +12,7 @@ Escolha primeiro o **Type** (os títulos abaixo) e depois o preset: os números 
 
 **Sea Floor Pieces** tem 26 peças do [fundo do mar](Construtor-de-Areas), com **Size** e cores. **Under Water** ligado: os blocos seguram água. Desligado: para terra, com concreto no lugar dos corais.
 
-**Tipos:** [Ship](#ship) · [Great Ship](#great-ship) · [Airship](#airship) · [Steampunk Airship](#steampunk-airship) · [Submarine](#submarine) · [Great Submarine](#great-submarine) · [Spaceship](#spaceship) · [Road Vehicle](#road-vehicle) · [Harbor & Village Parts](#harbor--village-parts) · [Fair, Camp & Farm Pieces](#fair-camp--farm-pieces) · [Sea Floor Pieces](#sea-floor-pieces) · [Bridge](#bridge) · [Billboard / Sign](#billboard--sign) · [Maze](#maze)
+**Tipos:** [Ship](#ship) · [Great Ship](#great-ship) · [Airship](#airship) · [Steampunk Airship](#steampunk-airship) · [Submarine](#submarine) · [Great Submarine](#great-submarine) · [Spaceship](#spaceship) · [Road Vehicle](#road-vehicle) · [Village & Farm Pieces](#village--farm-pieces) · [Garden & Sea Pieces](#garden--sea-pieces) · [Harbor & Village Parts](#harbor--village-parts) · [Fair, Camp & Farm Pieces](#fair-camp--farm-pieces) · [Sea Floor Pieces](#sea-floor-pieces) · [Bridge](#bridge) · [Billboard / Sign](#billboard--sign) · [Maze](#maze)
 
 ## Smoke, Clouds & Liquids
 
@@ -132,6 +132,18 @@ Dezesseis tipos de nave: cargueiros, cruzadores, caças, discos, encouraçados, 
 | ![Delivery Van](images/utilities/57.png)<br>**20. Delivery Van** | ![Ambulance](images/utilities/58.png)<br>**21. Ambulance** | ![City Bus](images/utilities/59.png)<br>**22. City Bus** | ![School Bus](images/utilities/60.png)<br>**23. School Bus** |
 | ![Fire Truck](images/utilities/61.png)<br>**24. Fire Truck** | ![Box Truck](images/utilities/62.png)<br>**25. Box Truck** | ![Tanker Truck](images/utilities/63.png)<br>**26. Tanker Truck** | ![Dump Truck](images/utilities/64.png)<br>**27. Dump Truck** |
 | ![Tram](images/utilities/65.png)<br>**28. Tram** | ![Tractor](images/utilities/66.png)<br>**29. Tractor** |  |  |
+
+## Village & Farm Pieces
+
+![Tendas, carroças, fogueiras, moinho, barcos e dirigíveis](images/features/village-pieces.png)
+
+Vêm primeiro em **Harbor, Village & Farm Pieces**; os barcos, dirigíveis e submarinos fecham as próprias listas, e o poste do deserto fecha a dos postes. Tendas, guarda-sóis, casinhas de praia, lanternas, o bolo, a carroça coberta e as embarcações mudam de cor a cada seed (**New Paint With Every Seed**).
+
+## Garden & Sea Pieces
+
+![Pontezinhas, cercas, paliçadas e fundo do mar](images/features/garden-sea-pieces.png)
+
+As pontezinhas, o túnel de rosas, as paliçadas e as cercas ficam em **Walls, Arches & Pillars**; a ponte de corda, em **Bridges**; os corais, o baú e as ruínas, em **Sea Floor Pieces**. Os corais são de concreto, então mantêm a cor também em terra.
 
 ## Harbor & Village Parts
 

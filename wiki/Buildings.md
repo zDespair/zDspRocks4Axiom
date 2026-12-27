@@ -23,7 +23,7 @@ Apartment towers, twin towers, hospital and hotel have a real inside: a stairwel
 
 The **Type** menu shows its kinds with a picture each. The first simple houses, and presets that were only another colour of one in the list, are gone from it. The headings below still go by the finer groups.
 
-**Types:** [Storybook Houses](#storybook-houses) · [Grand Town Houses](#grand-town-houses) · [Stacked Cities](#stacked-cities) · [Great Castles](#great-castles) · [Great Monuments](#great-monuments) · [Rooms Inside](#rooms-inside) · [Big Vehicles](#big-vehicles) · [Great Bridges](#great-bridges) · [Public Buildings](#public-buildings) · [Skyscrapers](#skyscrapers) · [Modern Villas](#modern-villas) · [Houses Of The World](#houses-of-the-world) · [Churches, Palaces & Lighthouses](#churches-palaces--lighthouses) · [Great Steampunk](#great-steampunk) · [Cyberpunk Buildings](#cyberpunk-buildings) · [Walls, Arches & Pillars](#walls-arches--pillars) · [Layout & Flying](#layout--flying) · [Detailed Houses](#detailed-houses) · [Timber Houses](#timber-houses) · [Fairy House](#fairy-house) · [Mushroom House](#mushroom-house) · [Haunted House](#haunted-house) · [Pirate House](#pirate-house) · [Ship House](#ship-house) · [City Buildings](#city-buildings) · [Public Buildings](#public-buildings) · [Steampunk Buildings](#steampunk-buildings) · [Airship Platform](#airship-platform) · [Apartments & Towers](#apartments--towers) · [Town Houses (Row)](#town-houses-row) · [Corner Buildings](#corner-buildings) · [Lamp Posts & Power Lines](#lamp-posts--power-lines)
+**Types:** [Storybook Houses](#storybook-houses) · [Grand Town Houses](#grand-town-houses) · [Stacked Cities](#stacked-cities) · [Lodge, Shops & Town Houses](#lodge-shops--town-houses) · [Great Castles](#great-castles) · [Great Monuments](#great-monuments) · [Rooms Inside](#rooms-inside) · [Big Vehicles](#big-vehicles) · [Great Bridges](#great-bridges) · [Public Buildings](#public-buildings) · [Skyscrapers](#skyscrapers) · [Modern Villas](#modern-villas) · [Houses Of The World](#houses-of-the-world) · [Churches, Palaces & Lighthouses](#churches-palaces--lighthouses) · [Great Steampunk](#great-steampunk) · [Cyberpunk Buildings](#cyberpunk-buildings) · [Walls, Arches & Pillars](#walls-arches--pillars) · [Layout & Flying](#layout--flying) · [Detailed Houses](#detailed-houses) · [Timber Houses](#timber-houses) · [Fairy House](#fairy-house) · [Mushroom House](#mushroom-house) · [Haunted House](#haunted-house) · [Pirate House](#pirate-house) · [Ship House](#ship-house) · [City Buildings](#city-buildings) · [Public Buildings](#public-buildings) · [Steampunk Buildings](#steampunk-buildings) · [Airship Platform](#airship-platform) · [Apartments & Towers](#apartments--towers) · [Town Houses (Row)](#town-houses-row) · [Corner Buildings](#corner-buildings) · [Lamp Posts & Power Lines](#lamp-posts--power-lines)
 
 ### Every click another house
 
@@ -108,6 +108,12 @@ Simple, middle and high standard, from old wooden flats to a concrete house and 
 Orcs, goblins, hobbits, dwarves, Atlantis, solarpunk, dieselpunk, sweets, sky and underworld, hives, living flesh, necropolis, vampires, clockwork, books, aliens, after the end, impossible stairs and great ribs.
 
 **Size %** and **Height %** change the scale and keep the details. **Furnished Inside** furnishes the houses, and **Weathering** mixes the blocks in patches. The smaller houses also stand in the villages of the Area Builder.
+
+## Lodge, Shops & Town Houses
+
+![Lodge, shops and town houses](images/features/town-houses.png)
+
+Drawn anew in 3.82.0. They stand at the end of the lists **Storybook & Timber Houses** (lodge, flower shop, manor), **European Town Houses** (guild house, villa, mansion, bakery), **Skyscrapers & Apartments** (courtyards, shopfront), **Fantasy Styles** (crystal shrine) and **Steampunk** (observatory). The villa, the bakery and the flower shop get other colours with every seed.
 
 ## Great Castles
 

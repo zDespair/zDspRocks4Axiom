@@ -2,6 +2,12 @@
 
 What a look through the whole mod found, and what was done about it. Everything was tested outside the game: about 1,270 building presets, 410 area presets, trees, terrain, paths, rocks, cloth and loft, most of them also with random values in the options.
 
+## 3.82.0
+
+- **75 more drawn anew and back in the menu:** 12 houses, 59 pieces for villages, gardens, harbours and the sea floor, and 4 effects (chimney smoke, smoke rings, ground fog, blast with a shock wave).
+- **Colours with every seed** for tents, parasols, beach huts, lanterns, the wedding cake, boats, airships, the submarine, corals, the villa, the bakery and the flower shop.
+- **Still out: 14.** Six look like animals or people (iron shark, hive ship, bone leviathan, starfish, scarecrow, totem), and eight have a better one elsewhere: two Amsterdam houses, the old container ship, wind pump and red gate, and three bridges.
+
 ## 3.81.0
 
 - **30 houses drawn anew and back in the menu.** 19 of the World Styles (Balinese, Newari, stepwell, yurts, riad, Renaissance palace, trulli, broch, mud brick, Sahel, colonial Brazil, Inca, Aztec, maloca, rock tombs, two Japanese houses) and 11 of the Fantasy Styles (orc, goblin, Atlantis, solarpunk, bees, bone, clockwork, alien, filling station, two houses of stairs).
