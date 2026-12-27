@@ -6,7 +6,7 @@ Rocks, Terrain, Trees, Structures e Utilities.
 
 | Tecla / ação | O que faz |
 |---|---|
-| Botão direito | Cria o preview onde você clicou. Se já existir um, ele vai para lá. |
+| Botão direito | Cria o preview onde você clicou. Cada clique faz outro, com seed nova. Com **Hold This One** marcado, o clique só move o que já está na tela. |
 | Enter | Coloca o preview. |
 | Delete | Cancela o preview. |
 | Ctrl+Z | Desfaz, como qualquer edição do Axiom. |

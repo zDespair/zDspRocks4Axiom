@@ -31,7 +31,7 @@ Rivers & Paths and Area Builder are the exceptions: each click adds a point or a
 
 - **Blocks From** (top of the window) limits all blocks to one Minecraft version.
 - **Reset** in a section puts only that section back to the preset.
-- **Seed**: same seed and same settings give the same result.
+- **Seed**: every click rolls a new one, so every click gives another result. Found one you like? Tick **Hold This One** and clicks only move it. The same seed with the same settings gives the same result.
 - **Block Noise / Noise** is off at the start, so each part uses one block. Turn it on to mix the blocks of a list.
 - Fronts of buildings face north. Turn them with the rotation.
 
@@ -52,7 +52,7 @@ Once the preview is there you can move it and turn it as much as you want. Nothi
 
 - Drag the **gizmo** arrows and rings with the left mouse button, the same way as Axiom's Shape and Stamp tools.
 - Or use the keyboard: arrow keys and Page Up / Page Down to move, **R**, **T** and **Y** to rotate (hold Shift to go the other way).
-- Right-clicking somewhere else moves the preview there.
+- Right-clicking somewhere else makes another one there. The gizmo and the arrow keys move the one you have.
 
 All the keys are listed on the [Controls](Controls) page.
 

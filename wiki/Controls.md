@@ -6,7 +6,7 @@ Rocks, Terrain, Trees, Structures and Utilities.
 
 | Key / action | What it does |
 |---|---|
-| Right-click | Create the preview where you click. If there's already one, it moves there. |
+| Right-click | Create the preview where you click. Every click makes another one, with a new seed. With **Hold This One** ticked a click only moves the one you have. |
 | Enter | Place the preview. |
 | Delete | Cancel the preview. |
 | Ctrl+Z | Undo, like any Axiom edit. |

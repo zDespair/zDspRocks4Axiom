@@ -31,7 +31,7 @@ As exceções são Rivers & Paths e Area Builder: cada clique adiciona um ponto 
 
 - **Blocks From** (topo da janela) limita os blocos a uma versão do Minecraft.
 - **Reset** numa seção volta só aquela seção ao preset.
-- **Seed**: mesma seed e mesmas opções dão o mesmo resultado.
+- **Seed**: cada clique sorteia uma nova, então cada clique dá outro resultado. Gostou de um? Marque **Hold This One** e os cliques só movem ele. A mesma seed com as mesmas opções dá o mesmo resultado.
 - **Block Noise / Noise** começa desligado, então cada parte usa um bloco só. Ligue para misturar os blocos da lista.
 - A frente das construções aponta para o norte. Gire com a rotação.
 
@@ -52,7 +52,7 @@ Com o preview na tela você pode mover e girar quanto quiser. Nada é colocado a
 
 - Arraste as setas e os anéis do **gizmo** com o botão esquerdo, igual às ferramentas Shape e Stamp do Axiom.
 - Ou use o teclado: setas e Page Up / Page Down para mover, **R**, **T** e **Y** para girar (segure Shift para girar ao contrário).
-- Clicar com o direito em outro lugar leva o preview para lá.
+- Clicar com o direito em outro lugar faz outro lá. Para mover o que você tem, use o gizmo, as setas ou marque **Hold This One**.
 
 Todas as teclas estão na página [Controles](Controles).
 

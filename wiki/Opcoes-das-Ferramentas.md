@@ -10,9 +10,13 @@ Só o Rocks tem [Modo Fácil](Modo-Facil) e [Modo Avançado](Modo-Avancado). As 
 |---|---|
 | Blocks | Trocar qualquer bloco. As listas aceitam vários, cada um com uma porcentagem. |
 | Placement | **Clicked Block Is** (qual parte da construção fica no bloco clicado), **Front Looks At Me** (a frente vira para você), girar, mudar o Move Step, manter blocos existentes e a opacidade do preview. |
-| Seed | Repetir um resultado, ou ter um novo a cada clique. |
+| Seed | **New Seed On Every Click** começa ligado. Uma seed digitada por você desliga essa opção, então ela fica. |
 
 Terrain, Structures e Utilities também têm **Extend To Ground**, que preenche o vão embaixo da construção em chão irregular.
+
+As ferramentas de pontos (Rivers & Paths, Area Builder, Biome Land, Cloth) sorteiam uma seed no **primeiro** ponto e ficam com ela enquanto você marca os outros. **Reroll** sorteia outra a qualquer momento.
+
+**Hold This One**, embaixo do botão Place em Structures, Utilities, Trees e Terrain: os cliques só movem o preview, até você colocar ou cancelar.
 
 Toda ferramenta também tem **Favorites & My Presets**:
 

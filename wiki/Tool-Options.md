@@ -10,9 +10,13 @@ Only Rocks has an [Easy](Easy-Mode) and an [Advanced](Advanced-Mode) mode. The o
 |---|---|
 | Blocks | Swap any block. Lists take several blocks, each with a percentage. |
 | Placement | **Clicked Block Is** (which part of the build stands on the clicked block), **Front Looks At Me**, turn, change the Move Step, keep existing blocks and set the preview opacity. |
-| Seed | Repeat a result, or get a new one with every click. |
+| Seed | **New Seed On Every Click** is on at the start. A seed you type yourself turns it off, so it stays. |
 
 Terrain, Structures and Utilities also have **Extend To Ground**, which fills the gap under the build on uneven ground.
+
+Tools that work with points (Rivers & Paths, Area Builder, Biome Land, Cloth) roll a new seed with the **first** point and keep it while you add the others. **Reroll** gives another one at any time.
+
+**Hold This One**, under the Place button of Structures, Utilities, Trees and Terrain: clicks only move the preview, until you place or cancel it.
 
 Every tool also has **Favorites & My Presets**:
 
