@@ -2,6 +2,13 @@
 
 What a look through the whole mod found, and what was done about it. Everything was tested outside the game: about 1,270 building presets, 410 area presets, trees, terrain, paths, rocks, cloth and loft, most of them also with random values in the options.
 
+## 3.80.0
+
+- **119 presets less in the menu.** All 952 were looked at one by one. Plain boxes, lumps and loose scraps are gone from it, 833 are left. Villages and saved builds that use one of them still work.
+- **Signs stood with their back to you.** With Front Looks At Me on, the text could only be read mirrored.
+- **Storybook houses:** the ridge of some roofs floated a block over the tiles, and half a block over others.
+- **Lens Cloud, Magic Burst and Supercell:** their rings no longer drift away from the body.
+
 ## 3.78.0
 
 ### Errors that are fixed

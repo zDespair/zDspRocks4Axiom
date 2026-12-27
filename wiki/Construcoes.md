@@ -23,13 +23,13 @@ Os prédios, o hospital e o hotel têm interior de verdade: escada até o terra�
 
 O menu **Type** mostra os tipos, cada um com sua miniatura. As primeiras casas, simples, e os presets que eram só outra cor de um da lista saíram. Os títulos abaixo ainda seguem os grupos mais detalhados.
 
-**Tipos:** [Storybook Houses](#storybook-houses) · [Grand Town Houses](#grand-town-houses) · [Stacked Cities](#stacked-cities) · [Great Castles](#great-castles) · [Great Monuments](#great-monuments) · [Cômodos por dentro (Rooms Inside)](#cômodos-por-dentro-rooms-inside) · [Veículos grandes (Big Vehicles)](#veículos-grandes-big-vehicles) · [Pontes grandes (Great Bridges)](#pontes-grandes-great-bridges) · [Prédios públicos (Public Buildings)](#prédios-públicos-public-buildings) · [Arranha-céus (Skyscrapers)](#arranha-céus-skyscrapers) · [Vilas modernas (Modern Villas)](#vilas-modernas-modern-villas) · [Casas do mundo (Houses Of The World)](#casas-do-mundo-houses-of-the-world) · [Igrejas, palácios e faróis (Churches, Palaces & Lighthouses)](#igrejas-palácios-e-faróis-churches-palaces--lighthouses) · [Great Steampunk](#great-steampunk) · [Cyberpunk Buildings](#cyberpunk-buildings) · [Walls, Arches & Pillars](#walls-arches--pillars) · [Layout & Flying](#layout--flying) · [Detailed Houses](#detailed-houses) · [Timber Houses](#timber-houses) · [European House](#european-house) · [Fairy House](#fairy-house) · [Mushroom House](#mushroom-house) · [Haunted House](#haunted-house) · [Pirate House](#pirate-house) · [Ship House](#ship-house) · [Magic Shrine](#magic-shrine) · [City Buildings](#city-buildings) · [Public Buildings](#public-buildings) · [Steampunk Buildings](#steampunk-buildings) · [Airship Platform](#airship-platform) · [Apartments & Towers](#apartments--towers) · [Town Houses (Row)](#town-houses-row) · [Corner Buildings](#corner-buildings) · [Lamp Posts & Power Lines](#lamp-posts--power-lines)
+**Tipos:** [Storybook Houses](#storybook-houses) · [Grand Town Houses](#grand-town-houses) · [Stacked Cities](#stacked-cities) · [Great Castles](#great-castles) · [Great Monuments](#great-monuments) · [Cômodos por dentro (Rooms Inside)](#cômodos-por-dentro-rooms-inside) · [Veículos grandes (Big Vehicles)](#veículos-grandes-big-vehicles) · [Pontes grandes (Great Bridges)](#pontes-grandes-great-bridges) · [Prédios públicos (Public Buildings)](#prédios-públicos-public-buildings) · [Arranha-céus (Skyscrapers)](#arranha-céus-skyscrapers) · [Vilas modernas (Modern Villas)](#vilas-modernas-modern-villas) · [Casas do mundo (Houses Of The World)](#casas-do-mundo-houses-of-the-world) · [Igrejas, palácios e faróis (Churches, Palaces & Lighthouses)](#igrejas-palácios-e-faróis-churches-palaces--lighthouses) · [Great Steampunk](#great-steampunk) · [Cyberpunk Buildings](#cyberpunk-buildings) · [Walls, Arches & Pillars](#walls-arches--pillars) · [Layout & Flying](#layout--flying) · [Detailed Houses](#detailed-houses) · [Timber Houses](#timber-houses) · [Fairy House](#fairy-house) · [Mushroom House](#mushroom-house) · [Haunted House](#haunted-house) · [Pirate House](#pirate-house) · [Ship House](#ship-house) · [City Buildings](#city-buildings) · [Public Buildings](#public-buildings) · [Steampunk Buildings](#steampunk-buildings) · [Airship Platform](#airship-platform) · [Apartments & Towers](#apartments--towers) · [Town Houses (Row)](#town-houses-row) · [Corner Buildings](#corner-buildings) · [Lamp Posts & Power Lines](#lamp-posts--power-lines)
 
 ### Cada clique, outra casa
 
 ![Seis sementes de seis presets de casas](images/features/variety-houses.png)
 
-**Variety** fica no topo das opções de todos os tipos de casa, apartamento, navio e estrutura. Cada semente muda os tamanhos e troca esquerda e direita; com **Random Shapes** ligado, também sorteia planta, andares, telhado, varanda, torres e janelas do telhado. Ponha Variety em 0 (e Build Variation em 0) para ter a casa exata, ou desligue Random Shapes para manter a forma que você escolheu. Pontes, muros e arcos mantêm o comprimento que você dá, e as placas o texto; labirintos só mudam os caminhos, e postes, veículos e brinquedos ficam como são.
+**Variety** fica no topo das opções de todos os tipos de casa, apartamento, navio e estrutura. Cada semente muda os tamanhos e troca esquerda e direita; com **Random Shapes** ligado, também sorteia planta, andares, telhado, varanda, torres e janelas do telhado. Ponha Variety em 0 (e Build Variation em 0) para ter a casa exata, ou desligue Random Shapes para manter a forma que você escolheu. Pontes, muros e arcos mantêm o comprimento que você dá, e as placas o texto; labirintos só mudam os caminhos, veículos mudam de cor, e postes e brinquedos ficam como são.
 
 
 ## Cores
@@ -47,7 +47,7 @@ O menu **Type** mostra os tipos, cada um com sua miniatura. As primeiras casas, 
 
 ## Storybook Houses
 
-![As 19 casas de conto](images/features/storybook.png)
+![As 17 casas de conto](images/features/storybook.png)
 
 Vários corpos encaixados, cada um com um telhado curvo próprio. Os andares de cima avançam sobre mãos-francesas, e as vigas ficam um bloco à frente do reboco.
 
@@ -195,6 +195,10 @@ Valem para Great Castles, Great Steampunk e Cyberpunk Buildings (só **Variety**
 
 11 presets em 9 modelos, no menu **Vehicles & Cranes**. **Length** escala o veículo inteiro: o mesmo carro pode ser um detalhe de rua ou um gigante. O trem tem **Cars And Engine**; o guindaste, **Arm** e **Height**.
 
+**New Paint With Every Seed** (ligado): cada clique dá outra cor, nunca a anterior. Desliga sozinho quando você muda uma lista de blocos. Táxi, polícia, bombeiros, ambulância, ônibus escolar, tanque, guindaste e aviões de guerra mantêm as cores. Os [veículos pequenos](Utilitarios#road-vehicle) e os aviões também têm.
+
+![Cinco cliques em seis veículos](images/features/livery.png)
+
 ## Cômodos por dentro (Rooms Inside)
 
 ![Navios, dirigíveis e submarinos cortados](images/features/rooms-ships.png)
@@ -296,20 +300,14 @@ Uma seção que todo tipo de construção tem, perto do fim das opções.
 
 |  |  |  |  |
 |:-:|:-:|:-:|:-:|
-| ![Medieval Manor](images/buildings/6.png)<br>**20. Medieval Manor** |  |  |  |
+| ![Medieval Manor](images/buildings/6.png)<br>**18. Medieval Manor** |  |  |  |
 
 ## Timber Houses
 
 |  |  |  |  |
 |:-:|:-:|:-:|:-:|
-| ![Rambling Manor](images/buildings/23.png)<br>**21. Rambling Manor** | ![Tall Corner Tower House](images/buildings/26.png)<br>**22. Tall Corner Tower House** | ![Grand Timber Hall](images/buildings/27.png)<br>**23. Grand Timber Hall** | ![Great U Courtyard House](images/buildings/29.png)<br>**24. Great U Courtyard House** |
-| ![Stone Keep Manor](images/buildings/30.png)<br>**25. Stone Keep Manor** | ![Huge Rambling Manor](images/buildings/31.png)<br>**26. Huge Rambling Manor** |  |  |
-
-## European House
-
-|  |  |  |  |
-|:-:|:-:|:-:|:-:|
-| ![Amsterdam Canal House](images/buildings/82.png)<br>**11. Amsterdam Canal House** | ![Flemish Guild House](images/buildings/83.png)<br>**12. Flemish Guild House** | ![Victorian Villa](images/buildings/84.png)<br>**13. Victorian Villa** | ![Parisian Hotel Particulier](images/buildings/86.png)<br>**14. Parisian Hotel Particulier** |
+| ![Rambling Manor](images/buildings/23.png)<br>**19. Rambling Manor** | ![Tall Corner Tower House](images/buildings/26.png)<br>**20. Tall Corner Tower House** | ![Grand Timber Hall](images/buildings/27.png)<br>**21. Grand Timber Hall** | ![Great U Courtyard House](images/buildings/29.png)<br>**22. Great U Courtyard House** |
+| ![Huge Rambling Manor](images/buildings/31.png)<br>**23. Huge Rambling Manor** |  |  |  |
 
 ## Fairy House
 
@@ -333,19 +331,13 @@ Uma seção que todo tipo de construção tem, perto do fim das opções.
 
 |  |  |  |  |
 |:-:|:-:|:-:|:-:|
-| ![Pirate Hideout (Hull Roof)](images/buildings/127.png)<br>**6. Pirate Hideout (Hull Roof)** | ![Pirate Tavern](images/buildings/128.png)<br>**7. Pirate Tavern** |  |  |
+| ![Pirate Hideout (Hull Roof)](images/buildings/127.png)<br>**5. Pirate Hideout (Hull Roof)** | ![Pirate Tavern](images/buildings/128.png)<br>**6. Pirate Tavern** |  |  |
 
 ## Ship House
 
 |  |  |  |  |
 |:-:|:-:|:-:|:-:|
-| ![Ship House](images/buildings/130.png)<br>**8. Ship House** |  |  |  |
-
-## Magic Shrine
-
-|  |  |  |  |
-|:-:|:-:|:-:|:-:|
-| ![Magic Crystal Shrine](images/buildings/131.png)<br>**5. Magic Crystal Shrine** |  |  |  |
+| ![Ship House](images/buildings/130.png)<br>**7. Ship House** |  |  |  |
 
 ## City Buildings
 
@@ -363,34 +355,33 @@ Uma seção que todo tipo de construção tem, perto do fim das opções.
 
 |  |  |  |  |
 |:-:|:-:|:-:|:-:|
-| ![Steam Factory](images/buildings/144.png)<br>**32. Steam Factory** | ![Airship Hangar](images/buildings/145.png)<br>**33. Airship Hangar** | ![Copper Observatory](images/buildings/146.png)<br>**34. Copper Observatory** | ![Tesla Power Station](images/buildings/148.png)<br>**35. Tesla Power Station** |
+| ![Steam Factory](images/buildings/144.png)<br>**32. Steam Factory** | ![Airship Hangar](images/buildings/145.png)<br>**33. Airship Hangar** | ![Tesla Power Station](images/buildings/148.png)<br>**34. Tesla Power Station** |  |
 
 ## Airship Platform
 
 |  |  |  |  |
 |:-:|:-:|:-:|:-:|
-| ![Propeller Platform](images/utilities/vessel_81.png)<br>**36. Propeller Platform** | ![Balloon Platform](images/utilities/vessel_82.png)<br>**37. Balloon Platform** | ![Propeller Dock (Four Arms)](images/utilities/vessel_83.png)<br>**38. Propeller Dock (Four Arms)** | ![Square Balloon Platform](images/utilities/vessel_84.png)<br>**39. Square Balloon Platform** |
-| ![Zeppelin Platform](images/utilities/vessel_85.png)<br>**40. Zeppelin Platform** | ![Great Rotor Platform](images/utilities/vessel_170.png)<br>**41. Great Rotor Platform** | ![Long Sky Pier](images/utilities/vessel_171.png)<br>**42. Long Sky Pier** |  |
+| ![Propeller Platform](images/utilities/vessel_81.png)<br>**35. Propeller Platform** | ![Balloon Platform](images/utilities/vessel_82.png)<br>**36. Balloon Platform** | ![Propeller Dock (Four Arms)](images/utilities/vessel_83.png)<br>**37. Propeller Dock (Four Arms)** | ![Square Balloon Platform](images/utilities/vessel_84.png)<br>**38. Square Balloon Platform** |
+| ![Zeppelin Platform](images/utilities/vessel_85.png)<br>**39. Zeppelin Platform** | ![Great Rotor Platform](images/utilities/vessel_170.png)<br>**40. Great Rotor Platform** | ![Long Sky Pier](images/utilities/vessel_171.png)<br>**41. Long Sky Pier** |  |
 
 ## Apartments & Towers
 
 |  |  |  |  |
 |:-:|:-:|:-:|:-:|
-| ![Sand & Birch Courtyard](images/buildings/169.png)<br>**21. Sand & Birch Courtyard** | ![Terracotta Courtyard](images/buildings/197.png)<br>**22. Terracotta Courtyard** | ![Deepslate Palace Tower](images/buildings/212.png)<br>**23. Deepslate Palace Tower** | ![Classical Shopfront](images/buildings/214.png)<br>**24. Classical Shopfront** |
+| ![Deepslate Palace Tower](images/buildings/212.png)<br>**21. Deepslate Palace Tower** |  |  |  |
 
 ## Town Houses (Row)
 
 |  |  |  |  |
 |:-:|:-:|:-:|:-:|
-| ![Naples Vicolo](images/buildings/215.png)<br>**15. Naples Vicolo** | ![Naples Hillside Stack](images/buildings/216.png)<br>**16. Naples Hillside Stack** | ![Amsterdam Canal Houses](images/buildings/217.png)<br>**17. Amsterdam Canal Houses** | ![Flemish Stepped Gables](images/buildings/218.png)<br>**18. Flemish Stepped Gables** |
-| ![Victorian Street](images/buildings/219.png)<br>**19. Victorian Street** | ![Parisian Boulevard](images/buildings/220.png)<br>**20. Parisian Boulevard** | ![London Terrace](images/buildings/221.png)<br>**21. London Terrace** | ![Mixed European Street](images/buildings/222.png)<br>**22. Mixed European Street** |
+| ![Naples Vicolo](images/buildings/215.png)<br>**11. Naples Vicolo** | ![Naples Hillside Stack](images/buildings/216.png)<br>**12. Naples Hillside Stack** | ![Amsterdam Canal Houses](images/buildings/217.png)<br>**13. Amsterdam Canal Houses** | ![Flemish Stepped Gables](images/buildings/218.png)<br>**14. Flemish Stepped Gables** |
+| ![Victorian Street](images/buildings/219.png)<br>**15. Victorian Street** | ![Parisian Boulevard](images/buildings/220.png)<br>**16. Parisian Boulevard** | ![London Terrace](images/buildings/221.png)<br>**17. London Terrace** | ![Mixed European Street](images/buildings/222.png)<br>**18. Mixed European Street** |
 
 ## Corner Buildings
 
 |  |  |  |  |
 |:-:|:-:|:-:|:-:|
-| ![Corner Bakery](images/buildings/223.png)<br>**23. Corner Bakery** | ![Victorian Corner Turret](images/buildings/224.png)<br>**24. Victorian Corner Turret** | ![Parisian Corner Cafe](images/buildings/225.png)<br>**25. Parisian Corner Cafe** | ![Naples Crowded Corner](images/buildings/226.png)<br>**26. Naples Crowded Corner** |
-| ![Amsterdam Corner](images/buildings/227.png)<br>**27. Amsterdam Corner** | ![London Corner Pub](images/buildings/228.png)<br>**28. London Corner Pub** |  |  |
+| ![Victorian Corner Turret](images/buildings/224.png)<br>**19. Victorian Corner Turret** | ![Parisian Corner Cafe](images/buildings/225.png)<br>**20. Parisian Corner Cafe** | ![Naples Crowded Corner](images/buildings/226.png)<br>**21. Naples Crowded Corner** | ![London Corner Pub](images/buildings/228.png)<br>**22. London Corner Pub** |
 
 ## Lamp Posts & Power Lines
 
@@ -398,9 +389,9 @@ Uma seção que todo tipo de construção tem, perto do fim das opções.
 |:-:|:-:|:-:|:-:|
 | ![Lamp Post: Medieval](images/buildings/260.png)<br>**1. Lamp Post: Medieval** | ![Lamp Post: Victorian](images/buildings/261.png)<br>**2. Lamp Post: Victorian** | ![Lamp Post: Rustic](images/buildings/262.png)<br>**3. Lamp Post: Rustic** | ![Lamp Post: Modern](images/buildings/263.png)<br>**4. Lamp Post: Modern** |
 | ![Lamp Post: Steampunk](images/buildings/264.png)<br>**5. Lamp Post: Steampunk** | ![Lamp Post: Cyberpunk](images/buildings/265.png)<br>**6. Lamp Post: Cyberpunk** | ![Lamp Post: Victorian Lantern](images/buildings/267.png)<br>**7. Lamp Post: Victorian Lantern** | ![Lamp Post: Stone Lantern](images/buildings/268.png)<br>**8. Lamp Post: Stone Lantern** |
-| ![Lamp Post: Gothic](images/buildings/269.png)<br>**9. Lamp Post: Gothic** | ![Lamp Post: Red Lanterns](images/buildings/270.png)<br>**10. Lamp Post: Red Lanterns** | ![Lamp Post: Desert](images/buildings/271.png)<br>**11. Lamp Post: Desert** | ![Lamp Post: Highway Double](images/buildings/272.png)<br>**12. Lamp Post: Highway Double** |
-| ![Lamp Posts: String Lights](images/buildings/273.png)<br>**13. Lamp Posts: String Lights** | ![Power Pole](images/buildings/274.png)<br>**14. Power Pole** | ![Power Pole with Street Light](images/buildings/275.png)<br>**15. Power Pole with Street Light** | ![Power Line](images/buildings/276.png)<br>**16. Power Line** |
-| ![High Voltage Tower](images/buildings/277.png)<br>**17. High Voltage Tower** | ![High Voltage Line](images/buildings/278.png)<br>**18. High Voltage Line** |  |  |
+| ![Lamp Post: Gothic](images/buildings/269.png)<br>**9. Lamp Post: Gothic** | ![Lamp Post: Red Lanterns](images/buildings/270.png)<br>**10. Lamp Post: Red Lanterns** | ![Lamp Post: Highway Double](images/buildings/272.png)<br>**11. Lamp Post: Highway Double** | ![Lamp Posts: String Lights](images/buildings/273.png)<br>**12. Lamp Posts: String Lights** |
+| ![Power Pole](images/buildings/274.png)<br>**13. Power Pole** | ![Power Pole with Street Light](images/buildings/275.png)<br>**14. Power Pole with Street Light** | ![Power Line](images/buildings/276.png)<br>**15. Power Line** | ![High Voltage Tower](images/buildings/277.png)<br>**16. High Voltage Tower** |
+| ![High Voltage Line](images/buildings/278.png)<br>**17. High Voltage Line** |  |  |  |
 
 ## Paredes de dois blocos
 

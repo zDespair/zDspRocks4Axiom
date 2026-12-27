@@ -2,6 +2,13 @@
 
 O que uma revisão do mod inteiro encontrou e o que foi feito. Tudo foi testado fora do jogo: cerca de 1.270 predefinições de construções, 410 de áreas, árvores, terrenos, caminhos, rochas, tecidos e loft, a maioria também com valores aleatórios nas opções.
 
+## 3.80.0
+
+- **119 predefinições a menos no menu.** As 952 foram vistas uma por uma. Saíram caixas lisas, blocos disformes e retalhos soltos; ficaram 833. Vilas e construções salvas que usam alguma delas continuam funcionando.
+- **Letreiros ficavam de costas para você.** Com Front Looks At Me ligado, o texto só podia ser lido espelhado.
+- **Casas de conto:** a cumeeira de alguns telhados flutuava um bloco acima das telhas e, em outros, meio bloco.
+- **Lens Cloud, Magic Burst e Supercell:** os anéis não se afastam mais do corpo.
+
 ## 3.78.0
 
 ### Erros corrigidos
