@@ -2,6 +2,12 @@
 
 What a look through the whole mod found, and what was done about it. Everything was tested outside the game: about 1,270 building presets, 410 area presets, trees, terrain, paths, rocks, cloth and loft, most of them also with random values in the options.
 
+## 3.81.0
+
+- **30 houses drawn anew and back in the menu.** 19 of the World Styles (Balinese, Newari, stepwell, yurts, riad, Renaissance palace, trulli, broch, mud brick, Sahel, colonial Brazil, Inca, Aztec, maloca, rock tombs, two Japanese houses) and 11 of the Fantasy Styles (orc, goblin, Atlantis, solarpunk, bees, bone, clockwork, alien, filling station, two houses of stairs).
+- **Their villages have them too.** The houses are bigger than before, so the blocks of 14 villages grew with them.
+- **No bookcase behind a door** in the small houses of these styles.
+
 ## 3.80.0
 
 - **119 presets less in the menu.** All 952 were looked at one by one. Plain boxes, lumps and loose scraps are gone from it, 833 are left. Villages and saved builds that use one of them still work.

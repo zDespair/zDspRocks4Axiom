@@ -2,6 +2,12 @@
 
 O que uma revisão do mod inteiro encontrou e o que foi feito. Tudo foi testado fora do jogo: cerca de 1.270 predefinições de construções, 410 de áreas, árvores, terrenos, caminhos, rochas, tecidos e loft, a maioria também com valores aleatórios nas opções.
 
+## 3.81.0
+
+- **30 casas redesenhadas, de volta ao menu.** 19 dos World Styles (balinesa, newari, poço em degraus, yurts, riad, palácio renascentista, trulli, broch, tijolo de barro, Sahel, Brasil colonial, inca, asteca, maloca, tumbas na rocha, duas casas japonesas) e 11 dos Fantasy Styles (orc, goblin, Atlântida, solarpunk, abelhas, ossos, relojoeiro, alienígena, posto de gasolina, duas casas de escadas).
+- **As vilas também usam as novas.** As casas ficaram maiores, então os quarteirões de 14 vilas cresceram junto.
+- **Sem estante atrás de porta** nas casas pequenas desses estilos.
+
 ## 3.80.0
 
 - **119 predefinições a menos no menu.** As 952 foram vistas uma por uma. Saíram caixas lisas, blocos disformes e retalhos soltos; ficaram 833. Vilas e construções salvas que usam alguma delas continuam funcionando.
