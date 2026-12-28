@@ -546,11 +546,12 @@ With **Giant Thing** in the middle you choose any of the 83 [giant things](Build
 
 ![Pieces for the middle and portal frames](images/features/lobby-parts.jpg)
 
-![The 13 kinds of letters](images/features/letter-fonts.png)
+![Names over the portals](images/features/lobby-letters.jpg)
 
-**Letters Of** chooses what the names are made of: blocks, stairs, slabs, fences, walls, posts and gates, trapdoors, log beams, light, or **Serif Of Wood** and **Serif Of Stone**: book letters with feet, whose thick strokes are blocks, stairs and slabs and whose thin strokes are trapdoors and fence posts, or walls and slabs in stone. Thin letters are read better with **Board Behind The Letters**. The same letters are in the Building tool under **Billboard / Sign**.
+**Font** has the 47 fonts of [Letters & Words](Building-Utilities#letters--words); **Of The Theme** picks one that fits: gothic for the Medieval Town, saloon for the Wild West, horror for the Haunted Manor. The names rest on a beam over the portal, and names that would hide each other hang at two heights.
 
-![The serif letters](images/features/letter-serif.png)
+- **Letters Look**: straight, made with stairs, slabs and trapdoors, or turned to the middle in whole blocks.
+- **Letter Blocks**: any of the 44 families of blocks. **Beam Under The Letters** and **Board Behind The Letters** can be switched.
 
 ## Game Maps
 

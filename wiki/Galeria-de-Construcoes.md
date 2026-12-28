@@ -1,6 +1,6 @@
 # Galeria de Todas as Construções
 
-Os 1.021 presets de **Structures** e **Utilities**, na ordem e com os números dos menus: primeiro o **Type**, depois o **Preset**. Cada imagem mostra uma seed; cores, tamanhos e plantas mudam a cada seed nova.
+Os 1.076 presets de **Structures** e **Utilities**, na ordem e com os números dos menus: primeiro o **Type**, depois o **Preset**. Cada imagem mostra uma seed; cores, tamanhos e plantas mudam a cada seed nova.
 
 ## Structures (Estruturas)
 
@@ -175,6 +175,10 @@ Os 1.021 presets de **Structures** e **Utilities**, na ordem e com os números d
 ### Bridges
 
 ![Todos os presets do tipo Bridges](images/gallery/bridges.jpg)
+
+### Letters & Words
+
+![Todos os presets do tipo Letters & Words](images/gallery/letters-words.jpg)
 
 ### Billboards & Signs
 

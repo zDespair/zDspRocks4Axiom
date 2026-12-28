@@ -2,7 +2,7 @@
 
 Todos os presets com imagem: [Galeria de Todas as Construções](Galeria-de-Construcoes).
 
-Navios, dirigíveis, submarinos, naves espaciais, veículos de rua, brinquedos de parque, peças de porto e vila, pontes, placas e labirintos. As pontes estaiadas e suspensas têm **Cable Thickness** (espessura do cabo).
+Navios, dirigíveis, submarinos, naves espaciais, veículos de rua, brinquedos de parque, peças de porto e vila, pontes, placas, letras e labirintos. As pontes estaiadas e suspensas têm **Cable Thickness** (espessura do cabo).
 
 Escolha primeiro o **Type** (os títulos abaixo) e depois o preset: os números são os mesmos do menu. As imagens usam uma seed fixa; no jogo, cada clique dá um resultado um pouco diferente. Os nomes ficam em inglês porque é assim que aparecem no mod.
 
@@ -14,7 +14,7 @@ Escolha primeiro o **Type** (os títulos abaixo) e depois o preset: os números 
 
 **Sea Floor Pieces** tem 26 peças do [fundo do mar](Construtor-de-Areas), com **Size** e cores. **Under Water** ligado: os blocos seguram água. Desligado: para terra, com concreto no lugar dos corais.
 
-**Tipos:** [Ship](#ship) · [Great Ship](#great-ship) · [Airship](#airship) · [Steampunk Airship](#steampunk-airship) · [Submarine](#submarine) · [Great Submarine](#great-submarine) · [Spaceship](#spaceship) · [Road Vehicle](#road-vehicle) · [Village & Farm Pieces](#village--farm-pieces) · [Garden & Sea Pieces](#garden--sea-pieces) · [Harbor & Village Parts](#harbor--village-parts) · [Fair, Camp & Farm Pieces](#fair-camp--farm-pieces) · [Sea Floor Pieces](#sea-floor-pieces) · [Bridge](#bridge) · [Billboard / Sign](#billboard--sign) · [Maze](#maze)
+**Tipos:** [Ship](#ship) · [Great Ship](#great-ship) · [Airship](#airship) · [Steampunk Airship](#steampunk-airship) · [Submarine](#submarine) · [Great Submarine](#great-submarine) · [Spaceship](#spaceship) · [Road Vehicle](#road-vehicle) · [Village & Farm Pieces](#village--farm-pieces) · [Garden & Sea Pieces](#garden--sea-pieces) · [Harbor & Village Parts](#harbor--village-parts) · [Fair, Camp & Farm Pieces](#fair-camp--farm-pieces) · [Sea Floor Pieces](#sea-floor-pieces) · [Bridge](#bridge) · [Letters & Words](#letters--words) · [Billboard / Sign](#billboard--sign) · [Maze](#maze)
 
 ## Smoke, Clouds & Liquids
 
@@ -184,6 +184,40 @@ As pontezinhas, o túnel de rosas, as paliçadas e as cercas ficam em **Walls, A
 | ![City Through-Arch Bridge](images/utilities/120.png)<br>**21. City Through-Arch Bridge** | ![Golden Gate Suspension](images/utilities/121.png)<br>**22. Golden Gate Suspension** | ![Metropolis Suspension](images/utilities/122.png)<br>**23. Metropolis Suspension** | ![Futuristic Single Mast](images/utilities/125.png)<br>**24. Futuristic Single Mast** |
 | ![Futuristic Glass Arch](images/utilities/126.png)<br>**25. Futuristic Glass Arch** | ![Neon Truss Bridge](images/utilities/127.png)<br>**26. Neon Truss Bridge** |  |  |
 
+## Letters & Words
+
+![Os 67 presets de Letters & Words](images/gallery/letters-words.jpg)
+
+Placas, portais de entrada, nomes de lugares e palavras soltas, em 47 fontes. Escreva o **Text**, escolha a **Font** e a altura; o resto fica como no preset. A placa vira para você na hora de colocar.
+
+![As 47 fontes](images/features/letter-fonts.png)
+
+- **34 fontes de verdade**, de saloon, gótica, pirata e celta a manuscritas, quadrinhos, art déco, espacial, estêncil e terror. Cada letra é encaixada nos blocos com escadas, lajes, alçapões e postes, em qualquer altura.
+- **13 fontes para um jeito de construir**: blocos quadrados e altos, arredondada com escadas, pequena de 3 blocos, cercas, muros, postes e portões, alçapões, troncos, tubos de luz, serifa pequena de madeira ou pedra.
+- **Letras com acento** funcionam: São João, Açaí. `|` começa a próxima linha.
+- **Far East**: 75 palavras de lojas, cidades e estações do Japão, China e Coreia, de Ramen a Dragon. O menu coloca a palavra no texto, onde ela aparece como `{Ramen}` ou `{Tea House}`.
+
+**Que altura usar?** As fontes simples (Clean, Retro, Space, City Sign) dão para ler a partir de 5 blocos, as com serifa e de saloon a partir de 7, Blackletter, Swash Serif e as manuscritas a partir de 9, e as palavras do Far East a partir de 10.
+
+### Placas, suportes, luz e cores
+
+![Placas, suportes, luz e cores](images/features/letter-options.png)
+
+| Opção | O que faz |
+|---|---|
+| Next Lines % | Altura das linhas depois da primeira |
+| Written Downwards, Arched, Hopping | Uma letra embaixo da outra; em arco; uma letra sim, outra não, mais alta |
+| Colours | Um tipo de bloco, dois alternados, arco-íris, ou faixas de fogo, pôr do sol, mar, floresta, ouro ou gelo |
+| Letters Of | 44 famílias de blocos, cada uma com escadas, lajes, alçapões e postes, do branco ao preto |
+| Other Whole Blocks | Sua própria lista para as partes cheias: concreto, vidro, folhas, ouro |
+| Made With | O que combina com a fonte, só escadas e lajes, tudo, ou só blocos inteiros |
+| Behind Them | Nada, o contorno, a sombra ou uma placa em 11 formatos |
+| Letters Lie In The Board | Como se fossem encaixadas na pedra |
+| Stands | Na parede, em postes, em armação de telhado, como portal ou arco sobre a rua, num pedestal, apoiada num morro, deitada no chão ou saindo da parede |
+| Light | Lâmpadas em braços, luz atrás das letras, lampadazinhas |
+
+As fontes foram traçadas a partir de fontes livres: Cinzel, Playfair Display, Alfa Slab One, Rye, Sancreek, Special Elite, UnifrakturCook, Pirata One, Grenze Gotisch, Almendra, Uncial Antiqua, Metamorphous, Lobster, Pacifico, Kaushan Script, Berkshire Swash, Bangers, Luckiest Guy, Fredoka One, Righteous, Limelight, Orbitron, Audiowide, Bebas Neue, Black Ops One, Creepster, Jolly Lodger, Josefin Sans, Caesar Dressing, Press Start 2P, New Rocker, Bungee e Noto Sans.
+
 ## Billboard / Sign
 
 |  |  |  |  |
@@ -192,10 +226,7 @@ As pontezinhas, o túnel de rosas, as paliçadas e as cercas ficam em **Walls, A
 | ![Rainbow Letters](images/utilities/136.png)<br>**5. Rainbow Letters** | ![Vertical Neon Banner (Flower)](images/utilities/137.png)<br>**6. Vertical Neon Banner (Flower)** | ![Vertical Neon Banner (Text)](images/utilities/138.png)<br>**7. Vertical Neon Banner (Text)** | ![Neon Light Box](images/utilities/139.png)<br>**8. Neon Light Box** |
 | ![Neon Light Box (Heart)](images/utilities/140.png)<br>**9. Neon Light Box (Heart)** | ![Gradient Screen](images/utilities/141.png)<br>**10. Gradient Screen** | ![LED Screen](images/utilities/145.png)<br>**11. LED Screen** | ![Shop Sign with LED Strips](images/utilities/146.png)<br>**12. Shop Sign with LED Strips** |
 | ![Cyber LED Billboard](images/utilities/147.png)<br>**13. Cyber LED Billboard** | ![Glass Tube Shop Sign](images/utilities/152.png)<br>**14. Glass Tube Shop Sign** | ![Channel Letter Sign](images/utilities/153.png)<br>**15. Channel Letter Sign** | ![Wooden Shop Sign](images/utilities/154.png)<br>**16. Wooden Shop Sign** |
-| ![Retro Diner Sign](images/utilities/157.png)<br>**17. Retro Diner Sign** | ![Stair-Rounded Letters](images/utilities/letters-1.png)<br>**18. Stair-Rounded Letters** | ![Tall Letters](images/utilities/letters-2.png)<br>**19. Tall Letters** | ![Small Slab Letters](images/utilities/letters-3.png)<br>**20. Small Slab Letters** |
-| ![Fence Letters](images/utilities/letters-4.png)<br>**21. Fence Letters** | ![Wall Letters](images/utilities/letters-5.png)<br>**22. Wall Letters** | ![Post & Gate Letters](images/utilities/letters-6.png)<br>**23. Post & Gate Letters** | ![Trapdoor Board Letters](images/utilities/letters-7.png)<br>**24. Trapdoor Board Letters** |
-| ![Trapdoor-Framed Letters](images/utilities/letters-8.png)<br>**25. Trapdoor-Framed Letters** | ![Log Beam Letters](images/utilities/letters-9.png)<br>**26. Log Beam Letters** | ![Light Tube Letters](images/utilities/letters-10.png)<br>**27. Light Tube Letters** | ![Wooden Serif Letters](images/utilities/letters-11.png)<br>**28. Wooden Serif Letters** |
-| ![Stone Serif Letters](images/utilities/letters-12.png)<br>**29. Stone Serif Letters** |  |  |  |
+| ![Retro Diner Sign](images/utilities/157.png)<br>**17. Retro Diner Sign** |  |  |  |
 
 ## Maze
 

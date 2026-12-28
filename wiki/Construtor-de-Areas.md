@@ -547,11 +547,12 @@ Com **Giant Thing** no meio você escolhe qualquer uma das 83 [coisas gigantes](
 
 ![Peças do meio e molduras de portal](images/features/lobby-parts.jpg)
 
-![Os 13 tipos de letra](images/features/letter-fonts.png)
+![Nomes sobre os portais](images/features/lobby-letters.jpg)
 
-**Letters Of** escolhe do que as letras são feitas: blocos, escadas, lajes, cercas, muros, postes com portões, alçapões, vigas de tronco, luz, ou **Serif Of Wood** e **Serif Of Stone**: letras com serifa em que o traço grosso é de blocos, escadas e lajes e o traço fino é de alçapões e cercas, ou de muros e lajes na pedra. Letra fina se lê melhor com **Board Behind The Letters**. As mesmas letras estão na ferramenta de construção, em **Billboard / Sign**.
+**Font** tem as 47 fontes de [Letters & Words](Utilitarios#letters--words); **Of The Theme** escolhe uma que combina: gótica na Medieval Town, saloon no Wild West, terror na Haunted Manor. Os nomes ficam apoiados numa viga sobre o portal, e nomes que se esconderiam ficam em duas alturas.
 
-![As letras com serifa](images/features/letter-serif.png)
+- **Letters Look**: retas, feitas com escadas, lajes e alçapões, ou viradas para o meio em blocos inteiros.
+- **Letter Blocks**: qualquer uma das 44 famílias de blocos. **Beam Under The Letters** e **Board Behind The Letters** podem ser ligadas ou desligadas.
 
 ## Mapas de minigame (Game Maps)
 

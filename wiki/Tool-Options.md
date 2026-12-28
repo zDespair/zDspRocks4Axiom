@@ -139,5 +139,6 @@ Both stay on when you pick another preset.
 | Road Vehicle | Vehicle, and Side by Side to park several in a row |
 | Harbor & Village Parts | Piece |
 | Bridge | Shape & Size, Structure, Deck & Details, Underside & Details |
+| Letters & Words | Text, Blocks Of The Letters, Behind The Letters, How It Stands, Light |
 | Billboard / Sign | Content & Neon, Shape & Size, LED Rows |
 | Maze | Shape & Size, Layout, Details |

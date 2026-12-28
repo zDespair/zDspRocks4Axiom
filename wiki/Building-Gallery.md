@@ -1,6 +1,6 @@
 # Gallery of All Builds
 
-All 1,021 presets of **Structures** and **Utilities**, in the order and with the numbers of the menus: first the **Type**, then the **Preset**. Each picture shows one seed; colours, sizes and plans change with every new one.
+All 1,076 presets of **Structures** and **Utilities**, in the order and with the numbers of the menus: first the **Type**, then the **Preset**. Each picture shows one seed; colours, sizes and plans change with every new one.
 
 ## Structures
 
@@ -175,6 +175,10 @@ All 1,021 presets of **Structures** and **Utilities**, in the order and with the
 ### Bridges
 
 ![All presets of the type Bridges](images/gallery/bridges.jpg)
+
+### Letters & Words
+
+![All presets of the type Letters & Words](images/gallery/letters-words.jpg)
 
 ### Billboards & Signs
 

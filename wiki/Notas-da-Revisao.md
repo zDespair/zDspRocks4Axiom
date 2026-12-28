@@ -2,6 +2,14 @@
 
 O que uma revisão do mod inteiro encontrou e o que foi feito. Tudo foi testado fora do jogo: cerca de 1.270 predefinições de construções, 410 de áreas, árvores, terrenos, caminhos, rochas, tecidos e loft, a maioria também com valores aleatórios nas opções.
 
+## 3.88.0
+
+- **Todas as letras olhadas uma a uma,** e refeitas onde estavam difíceis de ler. Antes eram desenhos pequenos de pontos; agora 34 fontes de verdade são encaixadas nos blocos com escadas, lajes, alçapões e postes, em qualquer altura.
+- **Tipo novo na ferramenta de construção: Letters & Words,** 67 presets: placas de loja, letreiros de hotel e cinema, portais e arcos sobre a rua, letras em morros, telhados e pedestais, pedra com runas, placas do Oriente. Veja [Utilitários](Utilitarios#letters--words).
+- **Erros encontrados no caminho:** letras de cerca e de muro grudavam nas vizinhas, os cantos delas eram caroços, os tubos de luz não tinham M, N, V e W de verdade, as letras pequenas misturavam duas alturas, a antena dos letreiros de telhado ficava solta no ar.
+- **Nomes dos portais do lobby** usam a fonte do tema, ficam apoiados numa viga e não se escondem mais.
+- **Conferido fora do jogo:** as 47 fontes de A a Z com números e acentos, cerca de 2.200 placas e 185 lobbys com valores aleatórios sem nenhum erro.
+
 ## 3.87.0
 
 - **Tipo novo no Area Builder: Game Maps.** 17 jogos nos 26 temas dos lobbys: BedWars, SkyWars, The Bridge, arenas, spleef, TNT run, parkour, dropper, pista de barco no gelo, anéis de elytra, survival games, king of the hill, capture the flag, terrenos de build battle, skyblock e pista de dança. Veja [Construtor de Áreas](Construtor-de-Areas).

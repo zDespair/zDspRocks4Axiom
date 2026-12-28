@@ -2,6 +2,14 @@
 
 What a look through the whole mod found, and what was done about it. Everything was tested outside the game: about 1,270 building presets, 410 area presets, trees, terrain, paths, rocks, cloth and loft, most of them also with random values in the options.
 
+## 3.88.0
+
+- **All letters looked at one by one,** and made anew where they were hard to read. Before, letters were a few small drawings of dots; now 34 real typefaces are fitted to the blocks with stairs, slabs, trapdoors and posts, at any height.
+- **New type in the Building tool: Letters & Words,** 67 presets: shop boards, hotel and cinema signs, gates and arches over roads, letters on hills, roofs and plinths, a rune stone, signs of the Far East. See [Utilities](Building-Utilities#letters--words).
+- **Mistakes found on the way:** letters of fences and walls grew together with their neighbours, their corners were lumps, tubes of light had no real M, N, V and W, small letters mixed two heights, the aerial on rooftop letters hung in the air.
+- **Names of the lobby portals** have the font of the theme, stand on a beam and no longer hide each other.
+- **Checked outside the game:** all 47 fonts from A to Z with numbers and accents, about 2,200 signs and 185 lobbies with random values without an error.
+
 ## 3.87.0
 
 - **New type in the Area Builder: Game Maps.** 17 games in the 26 themes of the lobbies: BedWars, SkyWars, The Bridge, arenas, spleef, TNT run, parkour, dropper, ice boat track, elytra rings, survival games, king of the hill, capture the flag, plots, skyblock and a dance floor. See [Area Builder](Area-Builder#game-maps).
