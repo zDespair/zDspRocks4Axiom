@@ -2,6 +2,14 @@
 
 O que uma revisão do mod inteiro encontrou e o que foi feito. Tudo foi testado fora do jogo: cerca de 1.270 predefinições de construções, 410 de áreas, árvores, terrenos, caminhos, rochas, tecidos e loft, a maioria também com valores aleatórios nas opções.
 
+## 3.84.0
+
+- **As construções assentam no chão.** Os 938 presets foram colocados em terreno plano para testar a entrada. Antes, umas 240 construções tinham o piso um bloco ou mais acima do terreno, e só dava para entrar pulando. Agora o piso ou o quintal fica no nível do chão, ou há degraus até a porta.
+- **Sem placa de grama** embaixo das villas, moinhos, mausoléus, usinas, aeroporto e outros.
+- **As escadas continuam descendo** em terreno inclinado, até encostar no chão.
+- Opção nova **Settle Into The Ground** em Placement, ligada por padrão. Veja [Opções de Cada Ferramenta](Opcoes-das-Ferramentas).
+- As imagens pequenas dos menus ainda mostram alguns presets com a grama antiga.
+
 ## 3.83.0
 
 - **Uma ordem só para todas as janelas.** Botões, Type, Preset, favoritos, tamanho, cores e blocos, estilo, posicionamento, seed, e **Technical** bem no fim. Veja [Opções de Cada Ferramenta](Opcoes-das-Ferramentas). Nenhuma opção sumiu: 138 janelas foram comparadas com as antigas, também com valores aleatórios.

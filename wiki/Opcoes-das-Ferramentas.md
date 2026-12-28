@@ -32,6 +32,14 @@ Dentro de cada seção vale o mesmo: tamanhos e quantidades primeiro, depois as 
 | Seed | **New Seed On Every Click** começa ligado. Uma seed digitada por você desliga essa opção, então ela fica. **Variety**, **Random Shapes** e **Build Variation** também estão aqui. |
 | Technical | Opacidade do preview, Move Step, Rotation Step, Block Noise, Blocks From, Reset All. |
 
+**Settle Into The Ground** (Structures e Utilities, começa ligado):
+
+- O piso ou o quintal fica no nível do chão clicado, e dá para entrar sem pular.
+- Grama, terra e cascalho que vinham com o preset não são colocados. Caminhos, piscinas e calçadas ficam.
+- Quando o piso é mais alto, a construção ganha degraus na frente da porta, com os blocos dela.
+- Em terreno inclinado, esses degraus continuam descendo até encostar no chão. Precisa do **Extend To Ground** ligado e de giro em ângulo reto.
+- Desligado: a construção fica em cima do chão, como no preset.
+
 Terrain, Structures e Utilities também têm **Extend To Ground**, que preenche o vão embaixo da construção em chão irregular.
 
 As ferramentas de pontos (Rivers & Paths, Area Builder, Biome Land, Cloth) sorteiam uma seed no **primeiro** ponto e ficam com ela enquanto você marca os outros. **Reroll** sorteia outra a qualquer momento.

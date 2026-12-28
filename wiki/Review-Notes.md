@@ -2,6 +2,14 @@
 
 What a look through the whole mod found, and what was done about it. Everything was tested outside the game: about 1,270 building presets, 410 area presets, trees, terrain, paths, rocks, cloth and loft, most of them also with random values in the options.
 
+## 3.84.0
+
+- **Builds sit in the ground.** 938 presets were placed on flat land and walked into. Before, about 240 buildings had their floor one block or more above the land, with no way in but a jump. Now their floor or yard is level with it, or steps lead up to the door.
+- **No more plates of grass** under villas, windmills, mausoleums, power plants, the airport and others.
+- **Steps go on down a slope** until they touch the land.
+- New option **Settle Into The Ground** under Placement, on at the start. See [Options of Each Tool](Tool-Options).
+- The small pictures in the menus still show some presets with their old grass.
+
 ## 3.83.0
 
 - **One order for every window.** Buttons, Type, Preset, favorites, size, colours and blocks, style, placement, seed, and **Technical** at the very end. See [Options of Each Tool](Tool-Options). All options are still there; 138 windows were compared with the old ones, also with random values.

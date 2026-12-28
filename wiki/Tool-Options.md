@@ -32,6 +32,14 @@ Inside a section it is the same: sizes and numbers first, then the choices, then
 | Seed | **New Seed On Every Click** is on at the start. A seed you type yourself turns it off, so it stays. **Variety**, **Random Shapes** and **Build Variation** are here too. |
 | Technical | Preview opacity, Move Step, Rotation Step, Block Noise, Blocks From, Reset All. |
 
+**Settle Into The Ground** (Structures and Utilities, on at the start):
+
+- The floor or the yard lies level with the ground you click, so you walk in without a jump.
+- Grass, earth and gravel that came with a preset are left away. Paths, pools and paving stay.
+- Where the floor is higher, steps are laid before the door, in the blocks of the build.
+- On a slope those steps go on down until they reach the land. This needs **Extend To Ground** and a quarter turn.
+- Off: the build stands on top of the ground, as the preset has it.
+
 Terrain, Structures and Utilities also have **Extend To Ground**, which fills the gap under the build on uneven ground.
 
 Tools that work with points (Rivers & Paths, Area Builder, Biome Land, Cloth) roll a new seed with the **first** point and keep it while you add the others. **Reroll** gives another one at any time.
