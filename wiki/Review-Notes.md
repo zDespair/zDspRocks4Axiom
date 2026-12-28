@@ -2,6 +2,11 @@
 
 What a look through the whole mod found, and what was done about it. Everything was tested outside the game: about 1,270 building presets, 410 area presets, trees, terrain, paths, rocks, cloth and loft, most of them also with random values in the options.
 
+## 3.87.0
+
+- **New type in the Area Builder: Game Maps.** 17 games in the 26 themes of the lobbies: BedWars, SkyWars, The Bridge, arenas, spleef, TNT run, parkour, dropper, ice boat track, elytra rings, survival games, king of the hill, capture the flag, plots, skyblock and a dance floor. See [Area Builder](Area-Builder#game-maps).
+- **Checked outside the game:** 1,000 maps with random values without an error; 216 parkour courses measured jump by jump, all can be finished; seats, galleries, forts and hilltops walked to on foot.
+
 ## 3.86.0
 
 - **Floating Islands made anew.** 42 presets instead of 17, 15 forms, 6 ways for the little ones, 11 shapes of rock, lakes, streams, waterfalls with spray, clouds, airships, crystals, great chains and roots. See [Area Builder](Area-Builder).

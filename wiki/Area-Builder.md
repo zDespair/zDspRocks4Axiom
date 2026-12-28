@@ -1,6 +1,6 @@
 # Area Builder
 
-Click the corners of an area and it is filled with a whole forest, village, harbor, dungeon or theme park. It also makes server lobbies, streets with houses, ground details and islands, furnishes rooms and changes the blocks of finished builds. Choose which one with **Type**.
+Click the corners of an area and it is filled with a whole forest, village, harbor, dungeon or theme park. It also makes server lobbies, maps for minigames, streets with houses, ground details and islands, furnishes rooms and changes the blocks of finished builds. Choose which one with **Type**.
 
 1. Right-click two opposite corners for a rectangle, or three and more corners for any outline.
 2. Wait for the preview. **Reroll** gives another version with the same options.
@@ -551,6 +551,40 @@ With **Giant Thing** in the middle you choose any of the 83 [giant things](Build
 **Letters Of** chooses what the names are made of: blocks, stairs, slabs, fences, walls, posts and gates, trapdoors, log beams, light, or **Serif Of Wood** and **Serif Of Stone**: book letters with feet, whose thick strokes are blocks, stairs and slabs and whose thin strokes are trapdoors and fence posts, or walls and slabs in stone. Thin letters are read better with **Board Behind The Letters**. The same letters are in the Building tool under **Billboard / Sign**.
 
 ![The serif letters](images/features/letter-serif.png)
+
+## Game Maps
+
+![The 17 games](images/features/game-maps.jpg)
+
+Maps for the games servers play, with one click where the middle goes. **Game** chooses which, **Theme** the blocks, trees, houses and gates: the 26 themes of the lobbies, so map and lobby go together.
+
+| Game | What you get |
+| --- | --- |
+| **BedWars** | 2 to 8 islands with bed, hearth for iron and gold, two stalls, team and ender chest, flags; diamond islands between them, four emerald places in the middle |
+| **SkyWars** | 4 to 24 islands with chests and glass cages, small islands on the way, a middle with 8 chests, enchanting table and anvil |
+| **The Bridge** | two islands with a goal pit, cages, and a bridge one block wide in both colours |
+| **Duel Arena** | round, oval, eight-sided or square ring with 1 to 14 rows of seats, arches, a covered walk, two gates and boxes |
+| **Sumo** | a raised ring over the void or over water, with seats and two gates |
+| **Spleef**, **TNT Run** | a glass drum with 1 to 8 floors, water below, a stair outside and a gallery for who looks on |
+| **Parkour** | 10 to 400 jumps round an island, of blocks, slabs, posts, little islands or glass, a pressure plate every 12, a cup at the end |
+| **Dropper** | a shaft with beams, discs, blades and nets, water at the end, a pipe with bubbles that carries up again |
+| **Ice Boat Track** | a closed track of blue or packed ice with kerbs, tyres, start line, seats and a middle to look at |
+| **Elytra Rings** | a start island, 4 to 80 rings that lead down, a target to land on |
+| **Survival Games** | a golden horn, 4 to 40 places in a ring, supplies, a pond, hills and houses |
+| **King Of The Hill** | a stepped hill with four stairs, a marked place on top, 2 to 4 gates |
+| **Capture The Flag** | two forts with a flag on steps, a river with three bridges, low walls |
+| **Build Battle Plots** | 1 to 40 plots with numbers and borders round a stage |
+| **Skyblock Start** | 1 to 40 islands: the old one, with a pond, a hut or a ruin, each with its island of sand |
+| **Dance Floor** | patches, stripes, rings, checks, pixels or waves, with beams, loudspeakers and a mirror ball |
+
+![What else can be chosen](images/features/game-map-forms.jpg)
+
+- **The same for everybody:** what a team gets is built once and set down turned for each of them.
+- **The line at the top** says where spawns, beds, diamonds, goals and flags are, for the settings of your plugin.
+- **Size**, **Distance Of The Islands**, number of teams, players, floors or jumps, **Difficulty**. 0 in a number means as usual.
+- **Stands**: every game knows whether it hangs in the air; you can change it.
+- **In The Middle**: for BedWars, SkyWars and Parkour, also any giant thing.
+- Chests are empty, stalls have no villagers and goals hold no portal: that is what your plugin fills.
 
 ## Tree Village
 

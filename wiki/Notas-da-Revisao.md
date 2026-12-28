@@ -2,6 +2,11 @@
 
 O que uma revisão do mod inteiro encontrou e o que foi feito. Tudo foi testado fora do jogo: cerca de 1.270 predefinições de construções, 410 de áreas, árvores, terrenos, caminhos, rochas, tecidos e loft, a maioria também com valores aleatórios nas opções.
 
+## 3.87.0
+
+- **Tipo novo no Area Builder: Game Maps.** 17 jogos nos 26 temas dos lobbys: BedWars, SkyWars, The Bridge, arenas, spleef, TNT run, parkour, dropper, pista de barco no gelo, anéis de elytra, survival games, king of the hill, capture the flag, terrenos de build battle, skyblock e pista de dança. Veja [Construtor de Áreas](Construtor-de-Areas).
+- **Conferido fora do jogo:** 1.000 mapas com valores aleatórios sem nenhum erro; 216 percursos de parkour medidos pulo a pulo, e todos dão para terminar; dá para ir a pé até arquibancadas, galerias, fortes e topos.
+
 ## 3.86.0
 
 - **Ilhas flutuantes refeitas.** 42 presets no lugar de 17, 15 formas, 6 jeitos para as pequenas, 11 formatos de rocha, lagos, riachos, cachoeiras com respingo, nuvens, dirigíveis, cristais, correntes e raízes gigantes. Veja [Construtor de Áreas](Construtor-de-Areas).

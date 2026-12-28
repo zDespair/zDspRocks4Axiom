@@ -553,6 +553,40 @@ Com **Giant Thing** no meio você escolhe qualquer uma das 83 [coisas gigantes](
 
 ![As letras com serifa](images/features/letter-serif.png)
 
+## Mapas de minigame (Game Maps)
+
+![Os 17 jogos](images/features/game-maps.jpg)
+
+Mapas para os jogos de servidor, com um clique onde fica o meio. **Game** escolhe o jogo e **Theme** define blocos, árvores, casas e portões: são os 26 temas dos lobbys, então mapa e lobby combinam.
+
+| Jogo | O que vem |
+| --- | --- |
+| **BedWars** | de 2 a 8 ilhas com cama, gerador de ferro e ouro, duas lojas, baú do time e do Ender, bandeiras; ilhas de diamante entre elas e quatro pontos de esmeralda no meio |
+| **SkyWars** | de 4 a 24 ilhas com baús e gaiolas de vidro, ilhotas no caminho, meio com 8 baús, mesa de encantamento e bigorna |
+| **The Bridge** | duas ilhas com poço de gol, gaiolas e uma ponte de um bloco nas cores dos dois times |
+| **Duel Arena** | arena redonda, oval, de oito lados ou quadrada, com 1 a 14 fileiras, arcos, galeria coberta, dois portões e camarotes |
+| **Sumo** | ringue elevado sobre o vazio ou sobre água, com arquibancada e dois portões |
+| **Spleef**, **TNT Run** | tambor de vidro com 1 a 8 andares, água embaixo, escada por fora e galeria para assistir |
+| **Parkour** | de 10 a 400 pulos em volta de uma ilha, em blocos, lajes, postes, ilhotas ou vidro, placa de pressão a cada 12 e troféu no fim |
+| **Dropper** | poço com vigas, discos, lâminas e grades, água no fim e um tubo de bolhas que leva de volta para cima |
+| **Ice Boat Track** | pista fechada de gelo azul ou compactado, com zebras, pneus, largada, arquibancadas e algo grande no meio |
+| **Elytra Rings** | ilha de partida, de 4 a 80 anéis descendo e um alvo para pousar |
+| **Survival Games** | cornucópia de ouro, de 4 a 40 lugares em círculo, suprimentos, lagoa, morros e casas |
+| **King Of The Hill** | morro em degraus com quatro escadas, área marcada no topo e de 2 a 4 portões |
+| **Capture The Flag** | dois fortes com bandeira, rio com três pontes e muretas para se proteger |
+| **Build Battle Plots** | de 1 a 40 terrenos numerados com borda, em volta de um palco |
+| **Skyblock Start** | de 1 a 40 ilhas: a clássica, com lagoa, com cabana ou com ruína, cada uma com sua ilha de areia |
+| **Dance Floor** | manchas, listras, anéis, xadrez, pixels ou ondas, com estrutura de luz, caixas de som e globo espelhado |
+
+![O que mais dá para escolher](images/features/game-map-forms.jpg)
+
+- **Igual para todos:** o que cada time recebe é feito uma vez e colocado girado para cada um.
+- **A linha no topo** diz onde ficam spawns, camas, diamantes, gols e bandeiras, para configurar o seu plugin.
+- **Size** (tamanho), **Distance Of The Islands** (distância), número de times, jogadores, andares ou pulos, **Difficulty** (dificuldade). 0 num número significa o normal do jogo.
+- **Stands**: cada jogo já sabe se fica no ar ou no chão; dá para trocar.
+- **In The Middle**: no BedWars, no SkyWars e no Parkour, também qualquer coisa gigante.
+- Os baús vêm vazios, as lojas sem aldeão e os gols sem portal: isso é com o seu plugin.
+
 ## Vila nas árvores (Tree Village)
 
 ![As 9 vilas nas árvores](images/features/tree-village.png)
