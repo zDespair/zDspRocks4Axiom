@@ -29,7 +29,7 @@ The **Type** menu shows its kinds with a picture each. The first simple houses, 
 
 ![Six seeds of six house presets](images/features/variety-houses.png)
 
-**Variety** stands at the top of the options of every house, apartment, ship and structure type. Each seed changes the sizes and swaps left and right; with **Random Shapes** on it also draws the plan, floors, roof, porch, towers and dormers anew. Set Variety to 0 (and Build Variation to 0) for the exact house, or turn Random Shapes off to keep the shape you set. Bridges, walls and arches keep the length you give, signs their text; mazes only change their paths, vehicles change their colour, and lamps and rides stay as they are.
+**Variety** stands under **Seed & Variation** in every house, apartment, ship and structure type. Each seed changes the sizes and swaps left and right; with **Random Shapes** on it also draws the plan, floors, roof, porch, towers and dormers anew. Set Variety to 0 (and Build Variation to 0) for the exact house, or turn Random Shapes off to keep the shape you set. Bridges, walls and arches keep the length you give, signs their text; mazes only change their paths, vehicles change their colour, and lamps and rides stay as they are.
 
 
 ## Colours
@@ -51,7 +51,7 @@ The **Type** menu shows its kinds with a picture each. The first simple houses, 
 
 Several bodies set into each other, each under a curved roof of its own. Upper floors reach out on brackets, and the timbers stand one block before the plaster.
 
-- **Bodies**: seven plans, size, floors, foundation or stilts, and a round, square or lookout tower.
+- **Shape & Size**: seven plans, size, floors, foundation or stilts, and a round, square or lookout tower.
 - **Roof**: gable, hip, upturned eaves or flat; steepness, curve, dormers, curled ridge ends and crest. The block list runs from the eaves to the ridge, and **Colour Patches** tears its borders.
 - **Walls & Windows**: timber frame, braces, stone ground floor, shutters, flower boxes, small roofs over the windows, a round gable window.
 - **Entrance & Surroundings**: gabled porch, veranda, wrap-around veranda or awning; plants and barrels.
@@ -62,7 +62,7 @@ Several bodies set into each other, each under a curved roof of its own. Upper f
 
 Tall European houses: striped pilasters, windows in panels, cornices on brackets, mansard roofs with dormers, turrets with copper domes, ornate gables and a clock tower.
 
-- **Size** goes by bays: windows side by side on the front and on the sides.
+- **Shape & Size** goes by bays: windows side by side on the front and on the sides.
 - **Decorated Sides** is for houses on a corner or standing alone. Off, they fit wall to wall.
 - **Corner**: cut with balconies, or one or two round turrets. **Top**: mansard, mansard with ornate gables, stepped gable or balustrade.
 

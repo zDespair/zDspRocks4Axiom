@@ -2,6 +2,15 @@
 
 What a look through the whole mod found, and what was done about it. Everything was tested outside the game: about 1,270 building presets, 410 area presets, trees, terrain, paths, rocks, cloth and loft, most of them also with random values in the options.
 
+## 3.83.0
+
+- **One order for every window.** Buttons, Type, Preset, favorites, size, colours and blocks, style, placement, seed, and **Technical** at the very end. See [Options of Each Tool](Tool-Options). All options are still there; 138 windows were compared with the old ones, also with random values.
+- **Colours come right after the size** in every building and area: palette, ruins, single blocks, then the full lists.
+- **Long loose lists of options have headers now,** mostly in the Area Builder.
+- **Things that stood in the wrong place** moved: plinth, arched windows and outside stairs were among the blocks, the patch size of ships under Water.
+- **Load Missing Chunks turned itself off** as soon as its section was opened. It stays on now.
+- **The Reset button of Favorites** also put back options that did not belong to it.
+
 ## 3.82.0
 
 - **75 more drawn anew and back in the menu:** 12 houses, 59 pieces for villages, gardens, harbours and the sea floor, and 4 effects (chimney smoke, smoke rings, ground fog, blast with a shock wave).

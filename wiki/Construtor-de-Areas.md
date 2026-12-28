@@ -224,9 +224,9 @@ O terreno da área é nivelado e se junta aos morros em volta. A partir de 75 x 
 | Parked Planes | Aviões nos portões, nos hangares e um pronto para decolar |
 | Higher Or Lower | Sobe ou desce o campo inteiro |
 
-## Tamanho e terreno distante (Size & Far Land)
+## Tamanho da área (Area Size)
 
-Todo tipo marcado por cantos tem o grupo **Size & Far Land**. **One Click Marks It All** cria uma área com a largura e o comprimento escolhidos em volta do seu próximo clique, até 2048 blocos. Depois disso os dois sliders mudam a área na hora. **Load Missing Chunks** carrega, ou gera, sozinho o terreno além da sua distância de renderização, sem precisar voar até lá. Funciona no seu próprio mundo.
+Todo tipo marcado por cantos tem o grupo **Area Size** logo embaixo do preset. Nos tipos que mexem numa construção pronta, ele também tem **Height Above** e **Depth Below**. **One Click Marks It All** cria uma área com a largura e o comprimento escolhidos em volta do seu próximo clique, até 2048 blocos. Depois disso os dois sliders mudam a área na hora. **Load Missing Chunks** (seção Technical) carrega, ou gera, sozinho o terreno além da sua distância de renderização, sem precisar voar até lá. Funciona no seu próprio mundo.
 
 **Em servidor** só o próprio servidor carrega terreno. Quando falta parte da área, a janela diz quantos chunks faltam, e o botão **Teleport There And Load Them** leva você até eles, parada por parada, guarda o que leu e traz você de volta para onde estava. **Stop And Bring Me Back** encerra na hora. É preciso estar no criativo ou espectador, e o servidor precisa permitir o teleporte do Axiom ou o `/tp`.
 

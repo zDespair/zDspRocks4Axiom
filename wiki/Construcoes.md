@@ -29,7 +29,7 @@ O menu **Type** mostra os tipos, cada um com sua miniatura. As primeiras casas, 
 
 ![Seis sementes de seis presets de casas](images/features/variety-houses.png)
 
-**Variety** fica no topo das opções de todos os tipos de casa, apartamento, navio e estrutura. Cada semente muda os tamanhos e troca esquerda e direita; com **Random Shapes** ligado, também sorteia planta, andares, telhado, varanda, torres e janelas do telhado. Ponha Variety em 0 (e Build Variation em 0) para ter a casa exata, ou desligue Random Shapes para manter a forma que você escolheu. Pontes, muros e arcos mantêm o comprimento que você dá, e as placas o texto; labirintos só mudam os caminhos, veículos mudam de cor, e postes e brinquedos ficam como são.
+**Variety** fica em **Seed & Variation**, em todos os tipos de casa, apartamento, navio e estrutura. Cada semente muda os tamanhos e troca esquerda e direita; com **Random Shapes** ligado, também sorteia planta, andares, telhado, varanda, torres e janelas do telhado. Ponha Variety em 0 (e Build Variation em 0) para ter a casa exata, ou desligue Random Shapes para manter a forma que você escolheu. Pontes, muros e arcos mantêm o comprimento que você dá, e as placas o texto; labirintos só mudam os caminhos, veículos mudam de cor, e postes e brinquedos ficam como são.
 
 
 ## Cores
@@ -51,7 +51,7 @@ O menu **Type** mostra os tipos, cada um com sua miniatura. As primeiras casas, 
 
 Vários corpos encaixados, cada um com um telhado curvo próprio. Os andares de cima avançam sobre mãos-francesas, e as vigas ficam um bloco à frente do reboco.
 
-- **Bodies**: sete plantas, tamanho, andares, base de pedra ou estacas, e torre redonda, quadrada ou mirante.
+- **Shape & Size**: sete plantas, tamanho, andares, base de pedra ou estacas, e torre redonda, quadrada ou mirante.
 - **Roof**: duas águas, quatro águas, beiral virado para cima ou plano; inclinação, curva, lucarnas, pontas enroladas e crista. A lista de blocos vai do beiral até a cumeeira, e **Colour Patches** deixa as bordas entre as cores irregulares.
 - **Walls & Windows**: enxaimel, escoras, térreo de pedra, venezianas, floreiras, telhadinho nas janelas e janela redonda na empena.
 - **Entrance & Surroundings**: alpendre, varanda, varanda em volta da casa ou toldo; plantas e barris.

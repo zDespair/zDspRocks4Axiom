@@ -223,9 +223,9 @@ The land of the area is levelled and runs softly into the hills round it. From 7
 | Parked Planes | At the gates, in the hangars and one ready for take-off |
 | Higher Or Lower | Moves the level of the whole field |
 
-## Size & Far Land
+## Area Size
 
-Every kind that is marked with corners has a header **Size & Far Land**. **One Click Marks It All** makes an area of the width and length you set round your next click, up to 2048 blocks; after that the two sliders change it at once. **Load Missing Chunks** loads, or generates, land beyond your render distance by itself, so you need not fly there. It works in your own world.
+Every kind that is marked with corners has a header **Area Size** right under the preset. For the kinds that work on a build it also has **Height Above** and **Depth Below**. **One Click Marks It All** makes an area of the width and length you set round your next click, up to 2048 blocks; after that the two sliders change it at once. **Load Missing Chunks** (section Technical) loads, or generates, land beyond your render distance by itself, so you need not fly there. It works in your own world.
 
 **On a server** nobody but the server can load land. When part of the area is missing, the window says how many chunks, and the button **Teleport There And Load Them** takes you to them stop after stop, keeps what it reads and brings you back to where you stood. **Stop And Bring Me Back** ends the trip at once. You need creative or spectator mode, and the server has to allow Axiom's teleport or `/tp`.
 

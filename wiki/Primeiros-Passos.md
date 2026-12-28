@@ -29,7 +29,8 @@ As exceções são Rivers & Paths e Area Builder: cada clique adiciona um ponto 
 
 ## Útil em todas as ferramentas
 
-- **Blocks From** (topo da janela) limita os blocos a uma versão do Minecraft.
+- Toda janela tem a mesma ordem: em cima o que mais se muda, **Technical** bem no fim. Veja [Opções de Cada Ferramenta](Opcoes-das-Ferramentas).
+- **Blocks From** (seção Technical) limita os blocos a uma versão do Minecraft.
 - **Reset** numa seção volta só aquela seção ao preset.
 - **Seed**: cada clique sorteia uma nova, então cada clique dá outro resultado. Gostou de um? Marque **Hold This One** e os cliques só movem ele. A mesma seed com as mesmas opções dá o mesmo resultado.
 - **Block Noise / Noise** começa desligado, então cada parte usa um bloco só. Ligue para misturar os blocos da lista.
@@ -58,12 +59,12 @@ Todas as teclas estão na página [Controles](Controles).
 
 ## Fácil ou Avançado?
 
-A ferramenta abre no **Modo Fácil**, com as opções que você mais vai usar: preset, escala, tamanho, quantidade de rochas, camadas, rachaduras, erosão, grama, sombra e posicionamento. Marque **Advanced Mode** no topo quando quiser montar formas do zero.
+A ferramenta abre no **Modo Fácil**, com as opções que você mais vai usar: preset, escala, tamanho, quantidade de rochas, camadas, rachaduras, erosão, grama, sombra e posicionamento. Marque **Advanced Mode** embaixo do preset quando quiser montar formas do zero.
 
 - [Modo Fácil](Modo-Facil)
 - [Modo Avançado](Modo-Avancado)
 
-O botão **Reset All** (ao lado do Advanced Mode) volta tudo para o padrão se você se perder.
+O botão **Reset All** (seção Technical, no fim) volta tudo para o padrão se você se perder.
 
 ## Maior ou menor
 

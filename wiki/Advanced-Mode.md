@@ -2,7 +2,7 @@
 
 This page is only about Rocks. For the others, see [Options of Each Tool](Tool-Options).
 
-Tick **Advanced Mode** at the top of the tool window. Everything from [Easy Mode](Easy-Mode) is still there; this page only covers what's added. Presets are a good starting point here too: apply one, then see which sliders it uses.
+Tick **Advanced Mode** under the preset. Everything from [Easy Mode](Easy-Mode) is still there; this page only covers what's added. Presets are a good starting point here too: apply one, then see which sliders it uses.
 
 In Advanced Mode picking a preset doesn't apply it until you press **Apply**, so you can't wipe your settings by accident.
 
@@ -89,7 +89,7 @@ Patch Size and Edge Noise, for when Coverage is below 1.
 | Bottom-to-Top | Adds a vertical gradient, darker at the bottom. |
 | Shadow Noise | Breaks up the edges of the shadow. |
 
-## Placement (extra)
+## Placement and Technical (extra)
 
 | Option | What it does |
 |---|---|

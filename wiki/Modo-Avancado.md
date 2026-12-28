@@ -2,7 +2,7 @@
 
 Esta página é só do Rocks. Para as outras, veja [Opções de Cada Ferramenta](Opcoes-das-Ferramentas).
 
-Marque **Advanced Mode** no topo da janela. Tudo do [Modo Fácil](Modo-Facil) continua lá; esta página só fala do que é adicionado. Os presets também são um bom ponto de partida aqui: aplique um e veja quais sliders ele usa.
+Marque **Advanced Mode** embaixo do preset. Tudo do [Modo Fácil](Modo-Facil) continua lá; esta página só fala do que é adicionado. Os presets também são um bom ponto de partida aqui: aplique um e veja quais sliders ele usa.
 
 No Modo Avançado escolher um preset não aplica nada até você apertar **Apply**, para não apagar suas configurações sem querer.
 
@@ -89,7 +89,7 @@ Patch Size e Edge Noise, para quando o Coverage está abaixo de 1.
 | Bottom-to-Top | Gradiente vertical, mais escuro embaixo. |
 | Shadow Noise | Deixa a borda da sombra irregular. |
 
-## Placement (extra)
+## Placement e Technical (extra)
 
 | Opção | O que faz |
 |---|---|

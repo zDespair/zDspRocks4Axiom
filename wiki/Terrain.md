@@ -29,7 +29,7 @@ Under Placement: **Fixed Base Height** builds the terrain on the Y you set (**Fi
 
 ## Directions
 
-- **Runs To** (section Shape): the compass direction of the canyon, valley, river or ridge. It is there for all Great Lands and for the reliefs Canyon, Mountains and Dunes. By Seed = another direction with every seed.
+- **Runs To** (section Shape & Size): the compass direction of the canyon, valley, river or ridge. It is there for all Great Lands and for the reliefs Canyon, Mountains and Dunes. By Seed = another direction with every seed.
 - **Stand In The** (section Landmarks): the side of the terrain where the landmarks stand.
 - **Look To** (section Landmarks): where slabs rise to, horns lean to and arches open to.
 

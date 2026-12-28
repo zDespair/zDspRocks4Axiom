@@ -65,7 +65,7 @@ Pick the **Type** first (the titles below), then the preset: the numbers are the
 Trees as a builder makes them: a twisted trunk of two materials with ridges and dark hollows, curved limbs with separate clouds, and unusual blocks (wool, concrete, glass, ore, glazed terracotta) for colour and texture.
 
 - The block lists go from shade to light: the first block lies below, the last on top. **Light And Shade** sets how strongly.
-- **Trunk & Roots**: height, lean, bends, twist, ridges, wide foot, hollows and roots. **Limbs**: how many, how long, rise, curl, splits and bare twigs.
+- **Shape & Size**: height, lean, bends, twist, ridges, wide foot, hollows and roots. **Limbs**: how many, how long, rise, curl, splits and bare twigs.
 - **Crown**: clouds, flat plates, umbrella, drooping limbs or no leaves; ragged edges, loose leaves, hanging strands, plants on top.
 - **Stems** (2 to 5) makes the trunk a braid of stems that wind round each other, with air between them. **Form** has two whole crowns more: **One Dome** and **Storeys**.
 - They come without any ground. **Stands On** can add a boulder or a hill.

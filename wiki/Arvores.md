@@ -68,7 +68,7 @@ Escolha primeiro o **Type** (os títulos abaixo) e depois o preset: os números 
 Árvores como um builder faz: tronco torcido de dois materiais, com sulcos e ocos escuros, galhos curvos com nuvens separadas e blocos incomuns (lã, concreto, vidro, minério, terracota esmaltada) para dar cor e textura.
 
 - As listas de blocos vão da sombra para a luz: o primeiro bloco fica embaixo, o último em cima. **Light And Shade** ajusta a força.
-- **Trunk & Roots**: altura, inclinação, curvas, torção, sulcos, base larga, ocos e raízes. **Limbs**: quantidade, comprimento, subida, curva, divisões e gravetos.
+- **Shape & Size**: altura, inclinação, curvas, torção, sulcos, base larga, ocos e raízes. **Limbs**: quantidade, comprimento, subida, curva, divisões e gravetos.
 - **Crown**: nuvens, pratos, guarda-chuva, galhos caídos ou sem folhas; borda irregular, folhas soltas, coisas penduradas, plantas em cima.
 - Elas vêm sem terreno. **Stands On** pode colocar uma pedra ou um morro.
 

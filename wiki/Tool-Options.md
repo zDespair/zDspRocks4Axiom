@@ -4,13 +4,33 @@ What each section of the window is for. Names are the ones in the mod. Every sec
 
 Only Rocks has an [Easy](Easy-Mode) and an [Advanced](Advanced-Mode) mode. The other tools show only the options that the chosen Type uses.
 
+## The same order everywhere
+
+Since 3.83.0 every window goes the same way down: what you change all the time is on top, what you set once is at the end.
+
+| | What is there |
+|---|---|
+| 1. Buttons | Place, Cancel or Remove Last Point, Reroll, Hold This One |
+| 2. **Type**, then **Preset** | With the blocks of the build, **Reset Colors** and **Show 4 Versions** right under them |
+| 3. **Favorites & My Presets** | Closed at first |
+| 4. **Points**, **Area Size** | Only in tools with points or corners |
+| 5. **Shape & Size** | Plan, length, width, floors, height |
+| 6. Colours and blocks | **Palette & Ruins**, **Change Single Blocks**, then the full lists under **Blocks** |
+| 7. Style | Roof, walls, facade, trees, water, details: whatever the Type has |
+| 8. **Placement** | Rotation, height, ground, existing blocks |
+| 9. **Seed & Variation** | The seed, and how much a new one changes |
+| 10. **Technical** | Preview opacity, move and rotation step, block noise, **Blocks From**, pictures, loading of chunks, blacklist, wiki, **Reset All** |
+
+Inside a section it is the same: sizes and numbers first, then the choices, then what is on or off, fine tuning last.
+
 ## In every tool with a preview
 
 | Section | Use it to |
 |---|---|
 | Blocks | Swap any block. Lists take several blocks, each with a percentage. |
-| Placement | **Clicked Block Is** (which part of the build stands on the clicked block), **Front Looks At Me**, turn, change the Move Step, keep existing blocks and set the preview opacity. |
-| Seed | **New Seed On Every Click** is on at the start. A seed you type yourself turns it off, so it stays. |
+| Placement | **Clicked Block Is** (which part of the build stands on the clicked block), **Front Looks At Me**, turn, keep existing blocks. |
+| Seed | **New Seed On Every Click** is on at the start. A seed you type yourself turns it off, so it stays. **Variety**, **Random Shapes** and **Build Variation** are here too. |
+| Technical | Preview opacity, Move Step, Rotation Step, Block Noise, Blocks From, Reset All. |
 
 Terrain, Structures and Utilities also have **Extend To Ground**, which fills the gap under the build on uneven ground.
 
@@ -22,31 +42,31 @@ Every tool also has **Favorites & My Presets**:
 
 - **Favorites**: press **+** beside a preset in the menu. Favorites come first in the menu, and this section lists the ones of every Type.
 - **My presets**: type a name and press **Save These Options** to keep every option, blocks and seed included. Press the name to load it. The files are in `config/zdsp4axiom/presets`, so you can copy them to another computer. In Rocks, the shadow and cover block lists are not saved.
-- **Show Pictures**: the preset menu shows a small picture of each preset, and a bigger one when you hover. Untick it for a plain list.
+
+**Show Pictures** (Technical): the preset menu shows a small picture of each preset, and a bigger one when you hover. Untick it for a plain list.
 
 ## Terrain
 
 | Section | Use it to |
 |---|---|
-| Shape | Choose the relief, size, height, roughness, erosion and edge. |
+| Shape & Size | Choose the relief, size, height, erosion, roughness and edge. |
+| Colours Of The Land, Blocks | New colours for rock, ground and soil together, or block by block. |
 | Squares, Glitch & Walking | Make it blocky, broken or walkable, or cut out square chunks. |
 | Relief Details | Change what is special about that relief (volcano, dunes, terraces, arena...). |
 | Landmarks | Add big natural features, such as tilted slabs and arches. |
 | Rocks, Caves & Snow | Rock count and size, caves, snow line. |
 | Surface | Strata, cracks, grass and rock on slopes. |
-| Paint With | **Blocks** uses blocks you pick. **Colors** picks blocks close to your colours. |
 | Meadow (Plants) | Grass and flowers. |
 | Decay | Pieces falling apart, in levels 1 to 5. |
-| Blacklist Blocks | Blocks it should never use. |
 | Light | Shadows painted with darker blocks. |
+| Technical > Blacklist Blocks | Blocks it should never use. |
 
 ## Rivers & Paths
 
 | Section | Use it to |
 |---|---|
 | Type | River, stream, road, street, railway, trail, power line, or wall and fence. |
-| Route | Straight, following the ground, or a natural curve. |
-| Shape | Width, depth, curves and slopes. For a power line: height, distance, cables and sag. |
+| Shape & Size | Width, depth, **Route** (straight, following the ground, or a natural curve), bends and slopes. For a power line: height, distance, cables and sag. |
 | River | Flowing water, waterfalls, rocks, plants and banks. |
 | Details | Markings, sidewalks, lamps, worn roads and desire paths. |
 
@@ -56,12 +76,12 @@ See [Area Builder](Area-Builder), [Cloth](Cloth-Builder) and [Loft](Loft) for th
 
 | Section | Use it to |
 |---|---|
-| Mode | One tree at a time, or **Brush** for many. Brush can mix several presets. |
-| Shape & Trunk | Height, trunk, crown start, lean and roots. |
+| Mode | Under the preset. One tree at a time, or **Brush** for many. Brush can mix several presets. |
+| Shape & Size | Shape, height, trunk, crown start, lean and roots. For bushes and mushrooms their own sizes. |
+| Colours | Ready colours for the whole plant. |
 | Branches | Number, angle, length and levels. **Tiers** for pines, **Crown Form** for cartoon trees. |
 | Crown | Width, clumps, density and hanging leaves. |
 | Details | Slab and stair trim, ground around the base. |
-| Bush Shape, Mushroom Shape | The same idea for bushes and mushrooms. |
 
 ## Palette & Ruins (Structures and Utilities)
 
@@ -89,14 +109,14 @@ Both stay on when you pick another preset.
 
 | Section | Use it to |
 |---|---|
-| House Shape, Footprint | Plan (square, L, T, U...), length, width and wings. |
-| Floors & Walls, Floors | Floors, height, jetty, windows and timber. |
+| Shape & Size | Plan (square, L, T, U...), length, width, wings, floors and their height. |
+| Walls & Windows | Windows, timber, shutters, jetty, plinth, arched windows, outside stairs. |
 | Roof | Shape, pitch, eaves, ends and chimneys. |
 | Additions | Stair tower, porch, bay windows and sheds. |
 | Facade, Balconies | Windows, pilasters, bands and balconies of tall buildings. |
-| Interior | Stairs, rooms and furniture. |
+| Inside | Rooms, empty rooms behind the windows, thicker walls. |
 | Depth & Relief | Deep windows, wall blocks on corners and columns, ledges. |
-| Seed > Build Variation | Small size changes with every click. |
+| Seed & Variation | How much every new seed changes: sizes, plan, roof, porch, towers. |
 
 **Recessed Panels** (Timber Houses with a Jetty) sets the walls one block back between the beams, so the frame stands out. It's on at the start.
 
@@ -104,11 +124,11 @@ Both stay on when you pick another preset.
 
 | Type | Main sections |
 |---|---|
-| Ship | Hull, Masts & Sails, Water |
+| Ship | Shape & Size, Masts & Sails, Water |
 | Airship | Balloon, Ship |
-| Submarine | Hull, Tower & Deck, Fins & Propeller, Inside & Water |
+| Submarine | Shape & Size, Tower & Deck, Fins & Propeller, Inside & Water |
 | Road Vehicle | Vehicle, and Side by Side to park several in a row |
 | Harbor & Village Parts | Piece |
-| Bridge | Bridge, Structure, Deck & Details, Underside & Details |
-| Billboard / Sign | Sign, Content & Neon, LED Rows |
-| Maze | Maze Size, Layout, Details |
+| Bridge | Shape & Size, Structure, Deck & Details, Underside & Details |
+| Billboard / Sign | Content & Neon, Shape & Size, LED Rows |
+| Maze | Shape & Size, Layout, Details |

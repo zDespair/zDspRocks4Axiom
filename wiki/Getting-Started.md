@@ -29,7 +29,8 @@ Rivers & Paths and Area Builder are the exceptions: each click adds a point or a
 
 ## Useful in every tool
 
-- **Blocks From** (top of the window) limits all blocks to one Minecraft version.
+- Every window has the same order: what you change most on top, **Technical** at the very end. See [Options of Each Tool](Tool-Options).
+- **Blocks From** (section Technical) limits all blocks to one Minecraft version.
 - **Reset** in a section puts only that section back to the preset.
 - **Seed**: every click rolls a new one, so every click gives another result. Found one you like? Tick **Hold This One** and clicks only move it. The same seed with the same settings gives the same result.
 - **Block Noise / Noise** is off at the start, so each part uses one block. Turn it on to mix the blocks of a list.
@@ -58,12 +59,12 @@ All the keys are listed on the [Controls](Controls) page.
 
 ## Rocks: Easy or Advanced?
 
-The tool opens in **Easy Mode**. It shows the options you'll actually use most of the time: preset, scale, size, rock count, layers, cracks, erosion, top cover, shadows and placement. Tick **Advanced Mode** at the top when you want to build your own shapes from scratch.
+The tool opens in **Easy Mode**. It shows the options you'll actually use most of the time: preset, scale, size, rock count, layers, cracks, erosion, top cover, shadows and placement. Tick **Advanced Mode** under the preset when you want to build your own shapes from scratch.
 
 - [Easy Mode](Easy-Mode)
 - [Advanced Mode](Advanced-Mode)
 
-**Reset All** (next to the Advanced Mode checkbox) puts every option back to default if you get lost.
+**Reset All** (section Technical, at the end) puts every option back to default if you get lost.
 
 ## Rocks: bigger or smaller
 

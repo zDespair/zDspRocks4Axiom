@@ -9,14 +9,49 @@ No jogo, passe o mouse em qualquer opção para ver uma dica rápida (em inglês
 ## Topo da janela
 
 - **Place / Cancel / Reroll**: o mesmo que Enter, Delete e uma seed nova. Só aparecem com um preview na tela.
-- **Reset All**: volta tudo para o padrão. As listas de blocos de sombra e de cobertura continuam.
-- **Advanced Mode**: mostra todas as opções. Veja [Modo Avançado](Modo-Avancado).
 - **Preset**: numerado igual à [Galeria de Presets](Galeria-de-Presets). No Modo Fácil ele é aplicado assim que você escolhe.
+- **Advanced Mode**: embaixo do preset, mostra todas as opções. Veja [Modo Avançado](Modo-Avancado).
+
+## Size (tamanho)
+
 - **Scale**: aumenta ou diminui a formação inteira. O botão **1.0** volta ao normal.
-
-## Rochas
-
 - **Rock Count**: quantas rochas por clique. Alguns presets vêm com uma rocha só (Badlands, Yardangs, Slanted Rocks...). Aumente para fazer uma fileira ou um campo.
+- Height (altura), Width (largura) e Length (comprimento), cada um com Min e Max. Cada rocha sai com um tamanho aleatório entre os dois. São os valores com Scale 1.0, em blocos.
+
+## Shadow Gradient (sombra)
+
+Troca as partes mais escuras da rocha por outros blocos. O teste clássico é lã vermelha → laranja → amarela, mas na prática é algo como tuff → andesite → stone.
+
+- **Use Shadow Blocks**: liga / desliga.
+- Lista de blocos: funciona igual aos Blocks do Noise Painter do Axiom. O primeiro da lista vai nas partes mais escuras.
+- **Shadow Amount**: quanto da rocha fica sombreado.
+- **Gradient Dither**: mistura os blocos na divisa entre dois tons. 0 deixa faixas bem marcadas.
+- **Light Direction**:
+  - *Top-down*: partes de baixo e saliências ficam escuras.
+  - *Sun: world direction*: luz vinda de uma direção da bússola (0 = sul, 90 = leste). **Sun Angle**, **Sun Height**, **Cast Shadows**.
+  - *Sun: relative to player*: igual, mas o ângulo é medido a partir de para onde você olhava no clique (0 = sol atrás de você). **Recalculate From View** pega a direção atual sem precisar clicar de novo.
+  - *Geometry (ambient occlusion)*: sem sol, só o formato. Buracos, rachaduras e frestas entre rochas ficam escuros. **Occlusion Radius** diz até onde ele olha.
+
+![Modos de sombra](images/features/shadow-modes.png)
+
+![Ângulo do sol](images/gifs/sun-angle.gif)
+
+## Top Cover (grama)
+
+Coloca um bloco nas partes planas viradas para cima. Grama é o óbvio, mas musgo, neve, podzol ou qualquer outro bloco funciona.
+
+- **Use Top Cover**: liga / desliga.
+- Lista de blocos: clique em **+** para adicionar, clique num bloco para trocar e defina a porcentagem de cada um. Eles são misturados aleatoriamente. **Add Active Block** adiciona o bloco do seu Active Block.
+- **Protect From Cracks**: o mesmo da seção Cracks.
+- **Cover Mode**: *Replace surface* troca os blocos do topo da rocha pela cobertura (grass block). *Add layer on top* coloca um bloco acima (moss carpet, snow layer).
+- **Cover Depth**: quantos blocos de profundidade (1 = só a grama).
+- **Max Slope**: partes mais inclinadas que isso ficam pedra.
+- **Coverage**: abaixo de 1 a grama sai em manchas em vez de cobrir tudo.
+
+![Cobertura](images/features/top-cover.png)
+
+## Formation (formação)
+
 - **Surface Noise**: o quanto a superfície é áspera, em blocos. 0 é liso.
 
 ![Surface Noise](images/gifs/noise-strength.gif)
@@ -30,16 +65,6 @@ No jogo, passe o mouse em qualquer opção para ver uma dica rápida (em inglês
 ![Metaballs](images/features/metaballs.png)
 
 ![Metaball Radius](images/gifs/metaball-radius.gif)
-
-## Size (tamanho em blocos)
-
-Height (altura), Width (largura) e Length (comprimento), cada um com Min e Max. Cada rocha sai com um tamanho aleatório entre os dois. São os valores com Scale 1.0.
-
-## Transform (preview)
-
-- **Face Player Direction**: ligado por padrão. O preview vira para onde você está olhando no clique.
-- **Rotate Yaw / Pitch / Roll**: gira a formação inteira. É o mesmo que os anéis do gizmo e as teclas R / T / Y.
-- **Reset Rotation**: volta para 0 / 0 / 0.
 
 ## Layers (camadas)
 
@@ -73,37 +98,11 @@ Tudo desligado por padrão. Cada uma deixa a geração mais lenta, principalment
 
 ![Erosão térmica](images/gifs/thermal-erosion.gif)
 
-## Top Cover (grama)
+## Transform (preview)
 
-Coloca um bloco nas partes planas viradas para cima. Grama é o óbvio, mas musgo, neve, podzol ou qualquer outro bloco funciona.
-
-- **Use Top Cover**: liga / desliga.
-- Lista de blocos: clique em **+** para adicionar, clique num bloco para trocar e defina a porcentagem de cada um. Eles são misturados aleatoriamente. **Add Active Block** adiciona o bloco do seu Active Block.
-- **Protect From Cracks**: o mesmo da seção Cracks.
-- **Cover Mode**: *Replace surface* troca os blocos do topo da rocha pela cobertura (grass block). *Add layer on top* coloca um bloco acima (moss carpet, snow layer).
-- **Cover Depth**: quantos blocos de profundidade (1 = só a grama).
-- **Max Slope**: partes mais inclinadas que isso ficam pedra.
-- **Coverage**: abaixo de 1 a grama sai em manchas em vez de cobrir tudo.
-
-![Cobertura](images/features/top-cover.png)
-
-## Shadow Gradient (sombra)
-
-Troca as partes mais escuras da rocha por outros blocos. O teste clássico é lã vermelha → laranja → amarela, mas na prática é algo como tuff → andesite → stone.
-
-- **Use Shadow Blocks**: liga / desliga.
-- Lista de blocos: funciona igual aos Blocks do Noise Painter do Axiom. O primeiro da lista vai nas partes mais escuras.
-- **Shadow Amount**: quanto da rocha fica sombreado.
-- **Gradient Dither**: mistura os blocos na divisa entre dois tons. 0 deixa faixas bem marcadas.
-- **Light Direction**:
-  - *Top-down*: partes de baixo e saliências ficam escuras.
-  - *Sun: world direction*: luz vinda de uma direção da bússola (0 = sul, 90 = leste). **Sun Angle**, **Sun Height**, **Cast Shadows**.
-  - *Sun: relative to player*: igual, mas o ângulo é medido a partir de para onde você olhava no clique (0 = sol atrás de você). **Recalculate From View** pega a direção atual sem precisar clicar de novo.
-  - *Geometry (ambient occlusion)*: sem sol, só o formato. Buracos, rachaduras e frestas entre rochas ficam escuros. **Occlusion Radius** diz até onde ele olha.
-
-![Modos de sombra](images/features/shadow-modes.png)
-
-![Ângulo do sol](images/gifs/sun-angle.gif)
+- **Face Player Direction**: ligado por padrão. O preview vira para onde você está olhando no clique.
+- **Rotate Yaw / Pitch / Roll**: gira a formação inteira. É o mesmo que os anéis do gizmo e as teclas R / T / Y.
+- **Reset Rotation**: volta para 0 / 0 / 0.
 
 ## Placement (posicionamento)
 
@@ -112,7 +111,6 @@ Troca as partes mais escuras da rocha por outros blocos. O teste clássico é l�
 - **Follow Terrain**: cada rocha assenta no chão embaixo dela. Desligue para coisas flutuando.
 - **Extend To Ground**: preenche o vão embaixo da formação até o terreno, como a opção do próprio Axiom. **Extend Max Depth** limita até onde desce.
 - **Height Offset**: coloca a formação tantos blocos acima do clique (ilhas flutuantes).
-- **Preview Opacity**: o quanto o preview fica sólido.
 - **Replace**: o que as rochas podem substituir: *Air only*, *Air + replaceable* (plantas, água, neve) ou *Everything*.
 
 ## Seed
@@ -120,3 +118,12 @@ Troca as partes mais escuras da rocha por outros blocos. O teste clássico é l�
 - **Seed**: mesma seed + mesmas opções = mesma rocha.
 - **New**: sorteia uma seed nova.
 - **New Seed On Every Click**: cada clique e cada colocação ganham uma seed nova.
+
+## Technical (ajustes técnicos)
+
+- **Preview Opacity**: o quanto o preview fica sólido.
+- **Move Step**, **Rotate Step**: quanto cada toque numa tecla move ou gira o preview.
+- **Blocks From**: só blocos que existem nessa versão do Minecraft, em todas as ferramentas.
+- **Show Pictures**: imagens pequenas nos menus.
+- **Wiki**: abre esta wiki.
+- **Reset All**: volta tudo para o padrão. As listas de blocos de sombra e de cobertura continuam.

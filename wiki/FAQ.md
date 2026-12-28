@@ -34,7 +34,7 @@ The numbers start again in every Type. The [Presets](Presets) page always matche
 
 ## Can I limit the blocks to one Minecraft version?
 
-Yes. **Blocks From**, at the top of every tool, limits colours, block lists, searches and presets to the blocks of one version (1.16.5 to 26.4.1). Newer blocks are replaced by the closest older one of the same shape; a few small plants and candles have none and are left out. The choice is shared by all tools and remembered.
+Yes. **Blocks From**, under **Technical** at the end of every tool, limits colours, block lists, searches and presets to the blocks of one version (1.16.5 to 26.4.1). Newer blocks are replaced by the closest older one of the same shape; a few small plants and candles have none and are left out. The choice is shared by all tools and remembered.
 
 ## Does the copper change colour?
 

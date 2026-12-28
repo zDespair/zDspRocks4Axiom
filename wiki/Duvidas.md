@@ -34,7 +34,7 @@ A numeração recomeça em cada Type. A [Galeria de Presets](Galeria-de-Presets)
 
 ## Dá para limitar os blocos a uma versão do Minecraft?
 
-Sim. **Blocks From**, no topo de todas as ferramentas, limita cores, listas de blocos, buscas e presets aos blocos de uma versão (1.16.5 até 26.4.1). Blocos mais novos são trocados pelo mais parecido com o mesmo formato; algumas plantas pequenas e velas não têm equivalente e ficam de fora. A escolha vale para todas as ferramentas e fica salva.
+Sim. **Blocks From**, em **Technical**, no fim de todas as ferramentas, limita cores, listas de blocos, buscas e presets aos blocos de uma versão (1.16.5 até 26.4.1). Blocos mais novos são trocados pelo mais parecido com o mesmo formato; algumas plantas pequenas e velas não têm equivalente e ficam de fora. A escolha vale para todas as ferramentas e fica salva.
 
 ## O cobre muda de cor?
 

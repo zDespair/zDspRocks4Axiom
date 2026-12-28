@@ -4,13 +4,33 @@ Para que serve cada seção da janela. Os nomes são os do mod, em inglês. Toda
 
 Só o Rocks tem [Modo Fácil](Modo-Facil) e [Modo Avançado](Modo-Avancado). As outras mostram apenas as opções que o Type escolhido usa.
 
+## A mesma ordem em todas
+
+Desde a 3.83.0 toda janela desce do mesmo jeito: em cima o que você muda o tempo todo, no fim o que se ajusta uma vez só.
+
+| | O que fica ali |
+|---|---|
+| 1. Botões | Place, Cancel ou Remove Last Point, Reroll, Hold This One |
+| 2. **Type**, depois **Preset** | Com os blocos da construção, **Reset Colors** e **Show 4 Versions** logo embaixo |
+| 3. **Favorites & My Presets** | Começa fechado |
+| 4. **Points**, **Area Size** | Só nas ferramentas de pontos ou cantos |
+| 5. **Shape & Size** | Planta, comprimento, largura, andares, altura |
+| 6. Cores e blocos | **Palette & Ruins**, **Change Single Blocks** e depois as listas completas em **Blocks** |
+| 7. Estilo | Telhado, paredes, fachada, árvores, água, detalhes: o que o Type tiver |
+| 8. **Placement** | Rotação, altura, chão, blocos existentes |
+| 9. **Seed & Variation** | A seed e o quanto uma nova muda |
+| 10. **Technical** | Opacidade do preview, passo de mover e girar, Block Noise, **Blocks From**, imagens, carregar chunks, blacklist, wiki, **Reset All** |
+
+Dentro de cada seção vale o mesmo: tamanhos e quantidades primeiro, depois as escolhas, depois o que liga e desliga, e o ajuste fino por último.
+
 ## Em todas as ferramentas com preview
 
 | Seção | Serve para |
 |---|---|
 | Blocks | Trocar qualquer bloco. As listas aceitam vários, cada um com uma porcentagem. |
-| Placement | **Clicked Block Is** (qual parte da construção fica no bloco clicado), **Front Looks At Me** (a frente vira para você), girar, mudar o Move Step, manter blocos existentes e a opacidade do preview. |
-| Seed | **New Seed On Every Click** começa ligado. Uma seed digitada por você desliga essa opção, então ela fica. |
+| Placement | **Clicked Block Is** (qual parte da construção fica no bloco clicado), **Front Looks At Me** (a frente vira para você), girar, manter blocos existentes. |
+| Seed | **New Seed On Every Click** começa ligado. Uma seed digitada por você desliga essa opção, então ela fica. **Variety**, **Random Shapes** e **Build Variation** também estão aqui. |
+| Technical | Opacidade do preview, Move Step, Rotation Step, Block Noise, Blocks From, Reset All. |
 
 Terrain, Structures e Utilities também têm **Extend To Ground**, que preenche o vão embaixo da construção em chão irregular.
 
@@ -22,31 +42,31 @@ Toda ferramenta também tem **Favorites & My Presets**:
 
 - **Favoritos**: aperte **+** ao lado de um preset no menu. Os favoritos aparecem primeiro, e esta seção lista os de todos os Types.
 - **Seus presets**: digite um nome e aperte **Save These Options** para guardar todas as opções, com blocos e seed. Clique no nome para carregar. Os arquivos ficam em `config/zdsp4axiom/presets`, então dá para copiar para outro computador. No Rocks, as listas de blocos de sombra e cobertura não são salvas.
-- **Show Pictures**: o menu de presets mostra uma imagem pequena de cada um, e uma maior ao passar o mouse. Desmarque para ter só a lista.
+
+**Show Pictures** (em Technical): o menu de presets mostra uma imagem pequena de cada um, e uma maior ao passar o mouse. Desmarque para ter só a lista.
 
 ## Terrain
 
 | Seção | Serve para |
 |---|---|
-| Shape | Escolher relevo, tamanho, altura, rugosidade, erosão e borda. |
+| Shape & Size | Escolher relevo, tamanho, altura, erosão, rugosidade e borda. |
+| Colours Of The Land, Blocks | Cores novas para rocha, chão e terra juntos, ou bloco por bloco. |
 | Squares, Glitch & Walking | Deixar quadrado, quebrado ou fácil de andar, ou apagar chunks quadrados. |
 | Relief Details | Mudar o que é próprio daquele relevo (vulcão, dunas, terraços, arena...). |
 | Landmarks | Adicionar formações grandes, como lajes inclinadas e arcos. |
 | Rocks, Caves & Snow | Quantidade e tamanho das rochas, cavernas, linha da neve. |
 | Surface | Camadas, rachaduras, grama e rocha nas encostas. |
-| Paint With | **Blocks** usa os blocos que você escolhe. **Colors** procura blocos parecidos com as suas cores. |
 | Meadow (Plants) | Grama e flores. |
 | Decay | Pedaços se desfazendo, em níveis de 1 a 5. |
-| Blacklist Blocks | Blocos que ele nunca deve usar. |
 | Light | Sombras pintadas com blocos mais escuros. |
+| Technical > Blacklist Blocks | Blocos que ele nunca deve usar. |
 
 ## Rivers & Paths
 
 | Seção | Serve para |
 |---|---|
 | Type | Rio, riacho, estrada, rua, ferrovia, trilha, linha de energia, ou muro e cerca. |
-| Route | Reta, seguindo o chão ou com curva natural. |
-| Shape | Largura, profundidade, curvas e inclinação. Na linha de energia: altura, distância, fios e curva dos fios. |
+| Shape & Size | Largura, profundidade, **Route** (reta, seguindo o chão ou com curva natural), curvas e inclinação. Na linha de energia: altura, distância, fios e curva dos fios. |
 | River | Água corrente, cachoeiras, pedras, plantas e margens. |
 | Details | Faixas, calçadas, postes, estrada gasta e atalhos na grama. |
 
@@ -56,12 +76,12 @@ Veja [Construtor de Áreas](Construtor-de-Areas) e [Construtor de Tecidos](Const
 
 | Seção | Serve para |
 |---|---|
-| Mode | Uma árvore por vez, ou **Brush** para várias. O Brush pode misturar presets. |
-| Shape & Trunk | Altura, tronco, começo da copa, inclinação e raízes. |
+| Mode | Embaixo do preset. Uma árvore por vez, ou **Brush** para várias. O Brush pode misturar presets. |
+| Shape & Size | Forma, altura, tronco, começo da copa, inclinação e raízes. Arbustos e cogumelos têm as medidas deles. |
+| Colours | Cores prontas para a planta inteira. |
 | Branches | Quantidade, ângulo, comprimento e níveis. **Tiers** nos pinheiros, **Crown Form** nas cartoon. |
 | Crown | Largura, tufos, densidade e folhas penduradas. |
 | Details | Acabamento com slabs e escadas, chão em volta da base. |
-| Bush Shape, Mushroom Shape | A mesma ideia para arbustos e cogumelos. |
 
 ## Palette & Ruins (Structures e Utilities)
 
@@ -89,14 +109,14 @@ Os dois continuam ligados quando você escolhe outro preset.
 
 | Seção | Serve para |
 |---|---|
-| House Shape, Footprint | Planta (quadrada, L, T, U...), comprimento, largura e alas. |
-| Floors & Walls, Floors | Andares, altura, jetty (andar saliente), janelas e madeira. |
+| Shape & Size | Planta (quadrada, L, T, U...), comprimento, largura, alas, andares e a altura deles. |
+| Walls & Windows | Janelas, madeira, venezianas, jetty (andar saliente), base, janelas em arco, escada externa. |
 | Roof | Forma, inclinação, beiral, pontas e chaminés. |
 | Additions | Torre de escada, varanda, janelas salientes e anexos. |
 | Facade, Balconies | Janelas, pilastras, faixas e sacadas dos prédios. |
-| Interior | Escadas, quartos e móveis. |
+| Inside | Cômodos, vazio atrás das janelas, paredes mais grossas. |
 | Depth & Relief | Janelas fundas, walls nas quinas e colunas, rodapés. |
-| Seed > Build Variation | Pequenas mudanças de tamanho a cada clique. |
+| Seed & Variation | O quanto cada seed nova muda: tamanhos, planta, telhado, varanda, torres. |
 
 **Recessed Panels** (Timber Houses com Jetty) recua as paredes um bloco entre as vigas, e a madeira fica saliente. Começa ligado.
 
@@ -104,11 +124,11 @@ Os dois continuam ligados quando você escolhe outro preset.
 
 | Type | Seções principais |
 |---|---|
-| Ship | Hull, Masts & Sails, Water |
+| Ship | Shape & Size, Masts & Sails, Water |
 | Airship | Balloon, Ship |
-| Submarine | Hull, Tower & Deck, Fins & Propeller, Inside & Water |
+| Submarine | Shape & Size, Tower & Deck, Fins & Propeller, Inside & Water |
 | Road Vehicle | Vehicle, e Side by Side para estacionar vários em fila |
 | Harbor & Village Parts | Piece |
-| Bridge | Bridge, Structure, Deck & Details, Underside & Details |
-| Billboard / Sign | Sign, Content & Neon, LED Rows |
-| Maze | Maze Size, Layout, Details |
+| Bridge | Shape & Size, Structure, Deck & Details, Underside & Details |
+| Billboard / Sign | Content & Neon, Shape & Size, LED Rows |
+| Maze | Shape & Size, Layout, Details |

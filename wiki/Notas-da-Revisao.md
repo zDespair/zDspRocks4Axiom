@@ -2,6 +2,15 @@
 
 O que uma revisão do mod inteiro encontrou e o que foi feito. Tudo foi testado fora do jogo: cerca de 1.270 predefinições de construções, 410 de áreas, árvores, terrenos, caminhos, rochas, tecidos e loft, a maioria também com valores aleatórios nas opções.
 
+## 3.83.0
+
+- **Uma ordem só para todas as janelas.** Botões, Type, Preset, favoritos, tamanho, cores e blocos, estilo, posicionamento, seed, e **Technical** bem no fim. Veja [Opções de Cada Ferramenta](Opcoes-das-Ferramentas). Nenhuma opção sumiu: 138 janelas foram comparadas com as antigas, também com valores aleatórios.
+- **As cores vêm logo depois do tamanho** em toda construção e área: paleta, ruína, blocos avulsos e depois as listas completas.
+- **As opções que ficavam soltas ganharam títulos,** principalmente no Construtor de Áreas.
+- **Coisas fora do lugar** mudaram: base elevada, janelas em arco e escada externa estavam no meio dos blocos, e o tamanho das manchas do navio estava em Water.
+- **Load Missing Chunks se desligava sozinho** assim que a seção dele era aberta. Agora fica ligado.
+- **O botão Reset dos favoritos** também mexia em opções que não eram dele.
+
 ## 3.82.0
 
 - **Mais 75 redesenhadas, de volta ao menu:** 12 casas, 59 peças para vilas, jardins, portos e fundo do mar, e 4 efeitos (fumaça de chaminé, anéis de fumaça, neblina e explosão com onda de choque).

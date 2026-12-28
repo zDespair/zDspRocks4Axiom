@@ -29,7 +29,7 @@ Em Placement: **Fixed Base Height** monta o terreno no Y que você escolher (**F
 
 ## Direções
 
-- **Runs To** (seção Shape): a direção do cânion, vale, rio ou crista. Existe em todos os Great Lands e nos relevos Canyon, Mountains e Dunes. By Seed = outra direção a cada seed.
+- **Runs To** (seção Shape & Size): a direção do cânion, vale, rio ou crista. Existe em todos os Great Lands e nos relevos Canyon, Mountains e Dunes. By Seed = outra direção a cada seed.
 - **Stand In The** (seção Landmarks): o lado do terreno onde ficam os landmarks.
 - **Look To** (seção Landmarks): para onde as lajes sobem, os chifres se inclinam e os arcos abrem.
 
