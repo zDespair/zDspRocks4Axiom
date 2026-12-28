@@ -2,13 +2,22 @@
 
 What a look through the whole mod found, and what was done about it. Everything was tested outside the game: about 1,270 building presets, 410 area presets, trees, terrain, paths, rocks, cloth and loft, most of them also with random values in the options.
 
+## 3.85.0
+
+- **Closed halls have doors.** 174 structures had a hall on the ground floor that nothing led into: churches, works, villas, towers, schools. Each gets a door or an open arch in the middle of its front, and the rooms beside it are linked from inside when they can be.
+- **Flights of whole blocks are real stairs now,** at the desert fort, the elven towers, the hanging gardens and others. Flights that ended one block too low reach their floor.
+- **Every door has its step.** All low doors of the favelas can be walked to, about half of them could not. Benches, pots and slabs no longer stand right before a door.
+- **Villages, cities, harbours and ready scenes** are set into the ground too. In the 63 village types 623 of 636 low doors are reached on foot (181 of 378 before), in the cities 98% of the ground floor space (72% before).
+- **Mistakes found on the way:** the gate of the Tower House Town was filled by a tower, ten oriental houses had their railing across the steps, and pagodas had painted doors.
+- **New pictures for all 938 presets** in the menus and here, without the old grass. New page: [Gallery of All Builds](Building-Gallery).
+- Still without a good way in: 7 that fly and 13 odd ones, such as the rose window, the sky pier and the alien hive.
+
 ## 3.84.0
 
 - **Builds sit in the ground.** 938 presets were placed on flat land and walked into. Before, about 240 buildings had their floor one block or more above the land, with no way in but a jump. Now their floor or yard is level with it, or steps lead up to the door.
 - **No more plates of grass** under villas, windmills, mausoleums, power plants, the airport and others.
 - **Steps go on down a slope** until they touch the land.
 - New option **Settle Into The Ground** under Placement, on at the start. See [Options of Each Tool](Tool-Options).
-- The small pictures in the menus still show some presets with their old grass.
 
 ## 3.83.0
 

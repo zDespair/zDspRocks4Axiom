@@ -48,7 +48,7 @@ Set **Fill** to **Brush** to paint the forest instead of clicking corners.
 
 ![30 more places from all over the world](images/features/villages-world.png)
 
-The area is cut into blocks by streets. Big buildings go near the middle, and houses line the streets with their fronts to them. Each house has a foundation and a path from its door.
+The area is cut into blocks by streets. Big buildings go near the middle, and houses line the streets with their fronts to them. Each house has a foundation and a path from its door. In villages, towns, cities, harbours and ready scenes every build is set into the ground like in **Structures**: floors level with the land, steps where they are needed, and a way into every ground floor.
 
 - **Style**: every style builds in one single way: its houses, big buildings, streets, trees and lamps belong together. The menu is sorted by building style (table below), and Naples, Amsterdam, Paris and the other cities are right under European Town. It also sets the usual sizes.
 - **Which Houses**: untick the houses you do not want in this village. Every house has its picture.

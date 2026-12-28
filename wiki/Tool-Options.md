@@ -36,7 +36,8 @@ Inside a section it is the same: sizes and numbers first, then the choices, then
 
 - The floor or the yard lies level with the ground you click, so you walk in without a jump.
 - Grass, earth and gravel that came with a preset are left away. Paths, pools and paving stay.
-- Where the floor is higher, steps are laid before the door, in the blocks of the build.
+- Where the floor is higher, steps are laid before the door, in the blocks of the build. Flights made of whole blocks become real stairs.
+- A hall that nothing leads into gets a door: two leaves in a wall of even width, one leaf in a small odd one, an open arch in a great one. Rooms behind it are linked from inside when they can be.
 - On a slope those steps go on down until they reach the land. This needs **Extend To Ground** and a quarter turn.
 - Off: the build stands on top of the ground, as the preset has it.
 

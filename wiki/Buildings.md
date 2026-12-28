@@ -2,6 +2,8 @@
 
 Houses, streets, towers, churches, palaces, temples and fantasy builds. Every kind of structure is its own entry in the Type menu, with its own presets and only the options it uses; everything stays editable. Each open section has a **Reset** button.
 
+Every preset with a picture: [Gallery of All Builds](Building-Gallery).
+
 Pick the **Type** first (the titles below), then the preset: the numbers are the ones you see in that menu. Pictures use one fixed seed; every click in game gives a slightly different result.
 
 Useful options: **Build Variation** (sizes change a little with every click), **Wall Paint → Smooth Gradient** (colour falls slowly from the top of each wall), **Windows on the Front Only**, **Staggered Fronts**, **Hillside**, **Passages** (walk under a house) and **Raised Ground Floor** (plinth with front steps).

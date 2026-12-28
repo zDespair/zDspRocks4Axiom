@@ -31,4 +31,4 @@ First row / primeira linha: **Terrain**, **Biome Land**, **Rivers & Paths**, **R
 | Rocks | [Presets](Presets) | [Galeria de Presets](Galeria-de-Presets) |
 | Terrain | [Terrain Presets](Terrain) · [Rivers & Paths](River-and-Path) | [Presets de Terreno](Terrenos) · [Rios e Caminhos](Rios-e-Caminhos) |
 | Trees | [Trees, Bushes & Mushrooms](Trees) | [Árvores, Arbustos e Cogumelos](Arvores) |
-| Buildings | [Structures](Buildings) · [Utilities](Building-Utilities) | [Estruturas](Construcoes) · [Utilitários](Utilitarios) |
+| Buildings | [Structures](Buildings) · [Utilities](Building-Utilities) · [Gallery](Building-Gallery) | [Estruturas](Construcoes) · [Utilitários](Utilitarios) · [Galeria](Galeria-de-Construcoes) |

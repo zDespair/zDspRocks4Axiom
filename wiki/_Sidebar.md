@@ -33,6 +33,7 @@
 - [Trees & Bushes](Trees)
 - [Buildings: Structures](Buildings)
 - [Buildings: Utilities](Building-Utilities)
+- [Gallery of All Builds](Building-Gallery)
 
 **Outras ferramentas**
 - [Presets de Terreno](Terrenos)
@@ -44,3 +45,4 @@
 - [Árvores e Cogumelos](Arvores)
 - [Construções: Estruturas](Construcoes)
 - [Construções: Utilitários](Utilitarios)
+- [Galeria de Todas as Construções](Galeria-de-Construcoes)

@@ -1,5 +1,7 @@
 # Utilities
 
+Every preset with a picture: [Gallery of All Builds](Building-Gallery).
+
 Ships, airships, submarines, spaceships, road vehicles, harbor and village parts, bridges, billboards and mazes. Bridges have **Cable Thickness** for cable-stayed and suspension types.
 
 Pick the **Type** first (the titles below), then the preset: the numbers are the ones you see in that menu. Pictures use one fixed seed; every click in game gives a slightly different result.

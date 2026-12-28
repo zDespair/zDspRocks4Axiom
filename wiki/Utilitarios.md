@@ -1,5 +1,7 @@
 # Utilitários
 
+Todos os presets com imagem: [Galeria de Todas as Construções](Galeria-de-Construcoes).
+
 Navios, dirigíveis, submarinos, naves espaciais, veículos de rua, brinquedos de parque, peças de porto e vila, pontes, placas e labirintos. As pontes estaiadas e suspensas têm **Cable Thickness** (espessura do cabo).
 
 Escolha primeiro o **Type** (os títulos abaixo) e depois o preset: os números são os mesmos do menu. As imagens usam uma seed fixa; no jogo, cada clique dá um resultado um pouco diferente. Os nomes ficam em inglês porque é assim que aparecem no mod.

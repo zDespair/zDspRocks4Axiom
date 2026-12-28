@@ -48,7 +48,7 @@ Coloque **Fill** em **Brush** para pintar a floresta em vez de clicar nos cantos
 
 ![Mais 30 lugares do mundo todo](images/features/villages-world.png)
 
-As ruas cortam a área em quarteirões. Os prédios grandes ficam perto do centro, e as casas se alinham às ruas, com a frente para elas. Cada casa tem fundação e um caminho saindo da porta.
+As ruas cortam a área em quarteirões. Os prédios grandes ficam perto do centro, e as casas se alinham às ruas, com a frente para elas. Cada casa tem fundação e um caminho saindo da porta. Em vilas, cidades, metrópoles, portos e cenas prontas, toda construção assenta no chão como em **Structures**: piso no nível do terreno, degraus onde precisa e entrada em todo térreo.
 
 - **Style**: cada estilo constrói de um jeito só: casas, prédios grandes, ruas, árvores e postes combinam entre si. O menu é separado por estilo de construção (tabela abaixo), e Naples, Amsterdam, Paris e as outras cidades ficam logo abaixo de European Town. Também ajusta os tamanhos usuais.
 - **Which Houses**: desmarque as casas que você não quer nessa vila. Cada casa tem sua miniatura.

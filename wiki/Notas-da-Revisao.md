@@ -2,13 +2,22 @@
 
 O que uma revisão do mod inteiro encontrou e o que foi feito. Tudo foi testado fora do jogo: cerca de 1.270 predefinições de construções, 410 de áreas, árvores, terrenos, caminhos, rochas, tecidos e loft, a maioria também com valores aleatórios nas opções.
 
+## 3.85.0
+
+- **Salões fechados ganharam porta.** 174 construções tinham um salão no térreo sem nenhuma entrada: igrejas, fábricas, villas, torres, escolas. Cada um recebe uma porta ou um arco aberto no meio da frente, e os cômodos ao lado são ligados por dentro quando dá.
+- **Escadarias de blocos inteiros viraram escadas de verdade,** no forte do deserto, nas torres élficas, nos jardins suspensos e em outras. As que terminavam um bloco abaixo do piso agora chegam até ele.
+- **Toda porta tem seu degrau.** Dá para andar até todas as portas baixas das favelas; antes, cerca de metade só se alcançava pulando. Bancos, vasos e lajes não ficam mais bem na frente da porta.
+- **Vilas, cidades, portos e cenas prontas** também assentam no chão. Nos 63 tipos de vila, dá para andar até 623 das 636 portas baixas (antes, 181 de 378). Nas metrópoles, até 98% do espaço do térreo (antes, 72%).
+- **Erros encontrados no caminho:** o portão da Tower House Town estava tapado por uma torre, dez casas orientais tinham a grade atravessada na escada, e as portas dos pagodes eram só desenho.
+- **Imagens novas dos 938 presets** nos menus e aqui, sem a grama antiga. Página nova: [Galeria de Todas as Construções](Galeria-de-Construcoes).
+- Ainda sem boa entrada: 7 que voam e 13 diferentes, como a rosácea, o píer no céu e a colmeia alienígena.
+
 ## 3.84.0
 
 - **As construções assentam no chão.** Os 938 presets foram colocados em terreno plano para testar a entrada. Antes, umas 240 construções tinham o piso um bloco ou mais acima do terreno, e só dava para entrar pulando. Agora o piso ou o quintal fica no nível do chão, ou há degraus até a porta.
 - **Sem placa de grama** embaixo das villas, moinhos, mausoléus, usinas, aeroporto e outros.
 - **As escadas continuam descendo** em terreno inclinado, até encostar no chão.
 - Opção nova **Settle Into The Ground** em Placement, ligada por padrão. Veja [Opções de Cada Ferramenta](Opcoes-das-Ferramentas).
-- As imagens pequenas dos menus ainda mostram alguns presets com a grama antiga.
 
 ## 3.83.0
 

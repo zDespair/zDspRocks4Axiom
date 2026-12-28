@@ -2,6 +2,8 @@
 
 Casas, ruas, torres, igrejas, palácios, templos e construções de fantasia. Cada tipo de estrutura é uma opção própria do menu Type, com seus presets e só os controles que ele usa; tudo continua editável. Cada seção aberta tem um botão **Reset**.
 
+Todos os presets com imagem: [Galeria de Todas as Construções](Galeria-de-Construcoes).
+
 Escolha primeiro o **Type** (os títulos abaixo) e depois o preset: os números são os mesmos do menu. As imagens usam uma seed fixa; no jogo, cada clique dá um resultado um pouco diferente. Os nomes ficam em inglês porque é assim que aparecem no mod.
 
 Opções úteis: **Build Variation** (o tamanho muda um pouco a cada clique), **Wall Paint → Smooth Gradient** (a cor escurece aos poucos do topo da parede para baixo), **Windows on the Front Only** (janelas só na frente), **Staggered Fronts** (fachadas desalinhadas), **Hillside** (ladeira), **Passages** (passagem por baixo da casa) e **Raised Ground Floor** (térreo elevado com degraus).

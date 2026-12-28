@@ -36,7 +36,8 @@ Dentro de cada seção vale o mesmo: tamanhos e quantidades primeiro, depois as 
 
 - O piso ou o quintal fica no nível do chão clicado, e dá para entrar sem pular.
 - Grama, terra e cascalho que vinham com o preset não são colocados. Caminhos, piscinas e calçadas ficam.
-- Quando o piso é mais alto, a construção ganha degraus na frente da porta, com os blocos dela.
+- Quando o piso é mais alto, a construção ganha degraus na frente da porta, com os blocos dela. Escadarias feitas de blocos inteiros viram escadas de verdade.
+- Um salão sem nenhuma entrada ganha uma porta: dupla em parede de largura par, simples em parede ímpar pequena, e arco aberto em parede ímpar grande. Quando dá, os cômodos vizinhos são ligados por dentro.
 - Em terreno inclinado, esses degraus continuam descendo até encostar no chão. Precisa do **Extend To Ground** ligado e de giro em ângulo reto.
 - Desligado: a construção fica em cima do chão, como no preset.
 
