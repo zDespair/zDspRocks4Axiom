@@ -1,6 +1,6 @@
 # Galeria de Todas as Construções
 
-Os 938 presets de **Structures** e **Utilities**, na ordem e com os números dos menus: primeiro o **Type**, depois o **Preset**. Cada imagem mostra uma seed; cores, tamanhos e plantas mudam a cada seed nova.
+Os 1.021 presets de **Structures** e **Utilities**, na ordem e com os números dos menus: primeiro o **Type**, depois o **Preset**. Cada imagem mostra uma seed; cores, tamanhos e plantas mudam a cada seed nova.
 
 ## Structures (Estruturas)
 
@@ -117,6 +117,24 @@ Os 938 presets de **Structures** e **Utilities**, na ordem e com os números dos
 ### Sea Floor Pieces
 
 ![Todos os presets do tipo Sea Floor Pieces](images/gallery/sea-floor-pieces.jpg)
+
+### Giant Things: Adventure
+
+**83 coisas gigantes**, com uns 20 a 40 blocos de altura em 100%. Tamanho de 25% a 600%, blocos à sua escolha, com ou sem base. **Shading** põe blocos mais claros onde bate a luz.
+
+![Todos os presets do tipo Giant Things: Adventure](images/gallery/giant-things-adventure.jpg)
+
+### Giant Things: Games, Sport & Music
+
+![Todos os presets do tipo Giant Things: Games, Sport & Music](images/gallery/giant-things-games-sport-music.jpg)
+
+### Giant Things: Food & Party
+
+![Todos os presets do tipo Giant Things: Food & Party](images/gallery/giant-things-food-party.jpg)
+
+### Giant Things: Signs & Home
+
+![Todos os presets do tipo Giant Things: Signs & Home](images/gallery/giant-things-signs-home.jpg)
 
 ### Explosions
 

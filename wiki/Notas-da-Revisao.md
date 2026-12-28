@@ -2,6 +2,14 @@
 
 O que uma revisão do mod inteiro encontrou e o que foi feito. Tudo foi testado fora do jogo: cerca de 1.270 predefinições de construções, 410 de áreas, árvores, terrenos, caminhos, rochas, tecidos e loft, a maioria também com valores aleatórios nas opções.
 
+## 3.86.0
+
+- **Ilhas flutuantes refeitas.** 42 presets no lugar de 17, 15 formas, 6 jeitos para as pequenas, 11 formatos de rocha, lagos, riachos, cachoeiras com respingo, nuvens, dirigíveis, cristais, correntes e raízes gigantes. Veja [Construtor de Áreas](Construtor-de-Areas).
+- **Lobby de servidor refeito.** 26 temas no lugar de 15, cinco plantas, cúpula de vidro no fundo do mar, caverna de cristal e estação espacial, 7 molduras de portal novas e coisas gigantes ao lado de cada portal, de acordo com o nome dele.
+- **83 coisas gigantes** na ferramenta de construção, em Utilities: espada na pedra, tesouro, xadrez, fliperama, bolos, balões, globo de neve e mais. Veja a [galeria](Galeria-de-Construcoes).
+- **Erros encontrados no caminho:** as casas do lobby ficavam de costas para a praça, as janelas do salão com cúpula estavam escondidas dentro da parede, nomes compridos de portais vizinhos se atravessavam, e os castelos não apareciam nas ilhas do céu porque passariam do limite do mundo.
+- Testado fora do jogo com valores aleatórios: 370 ilhas flutuantes e 235 lobbys nas últimas rodadas; o único erro que sobrou, uma porta cortada pelo limite do mundo, foi corrigido.
+
 ## 3.85.0
 
 - **Salões fechados ganharam porta.** 178 construções tinham um salão no térreo sem nenhuma entrada: igrejas, fábricas, villas, torres, escolas. Cada um recebe uma porta ou um arco aberto no meio da frente, e os cômodos ao lado são ligados por dentro quando dá.

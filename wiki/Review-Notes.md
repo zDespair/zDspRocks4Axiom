@@ -2,6 +2,14 @@
 
 What a look through the whole mod found, and what was done about it. Everything was tested outside the game: about 1,270 building presets, 410 area presets, trees, terrain, paths, rocks, cloth and loft, most of them also with random values in the options.
 
+## 3.86.0
+
+- **Floating Islands made anew.** 42 presets instead of 17, 15 forms, 6 ways for the little ones, 11 shapes of rock, lakes, streams, waterfalls with spray, clouds, airships, crystals, great chains and roots. See [Area Builder](Area-Builder).
+- **Server Lobby made anew.** 26 themes instead of 15, five plans, a glass dome under water, a crystal cave and a space station, 7 new portal frames, and giant things beside every portal that fit its name.
+- **83 giant things** in the Building tool, Utilities: sword in the stone, treasure, chess, arcade machine, cakes, balloons, snow globe and more. See the [gallery](Building-Gallery).
+- **Mistakes found on the way:** the houses of a lobby turned their backs to the square, the windows of the domed hall were hidden inside its wall, long names of neighbouring portals ran into each other, castles did not appear on sky islands because they would have reached over the end of the world.
+- Tested outside the game with random values: 370 floating islands and 235 lobbies in the last rounds; the one mistake left was a door cut off by the end of the world, and it is gone.
+
 ## 3.85.0
 
 - **Closed halls have doors.** 178 structures had a hall on the ground floor that nothing led into: churches, works, villas, towers, schools. Each gets a door or an open arch in the middle of its front, and the rooms beside it are linked from inside when they can be.

@@ -301,14 +301,20 @@ A whole place in two clicks: a middle, ways, everything that belongs there along
 
 ## Floating Islands
 
-![The 17 kinds of floating islands](images/features/floating-islands.png)
+![The 42 presets of floating islands](images/features/floating-islands.jpg)
 
-Click two corners (or more) on the ground they float over: 40 x 40 blocks and up, 120 and more for a village or a great build.
+Click two corners (or more) on the ground they float over: 40 x 40 blocks and up, 120 and more for a village, 170 and more for a castle.
 
-- **Islands**: 17 presets. **On The Big Island**: only trees, a village, a ready scene or a great build; you can change which.
-- **Height**, **Size Of The Big One**, **Little Islands**, **Up And Down**, **Shape Of The Rock** (layers, columns, cone, ragged), **Depth**, **Hills**, **Loose Rocks**.
-- **Bridges** (rope or stone), **Waterfalls** and their length, **Trees**, **Hanging Leaves**, **Glowing Rock**, **Builds On The Little Ones**.
-- **Blocks**: ground, rock and lights of your own.
+- **Preset**: 42. It sets everything below: form, rock, water, clouds, trees, blocks and what stands on it.
+- **Big Island** (15 forms): crescent of cliffs with a lake in it, mountain, terraces, crater lake, great arch, broken apart, ridge, ring, stone pillars, snail shell, river canyon, square block of land, volcano, or **As Clicked**: the outline you clicked.
+- **Little Islands** (6 ways): round it, a **Stairway Up**, **Floors Above** that pour their water on each other, a row, a circle, or **All Alike** with a build on each.
+- **Rock Below** (11 shapes): layers, columns, cone, ragged, slabs, hanging mountains, roots, crystals, basalt, cut out of the ground, stone teeth.
+- **On The Big Island**: only trees, a village, a ready scene, a great build or a giant tree. The island goes lower and gets thinner by itself when a great build needs the height.
+- **Water & Clouds**: **Lakes**, streams with little cascades, **Waterfalls** in strands with **Spray** of glass; the high islands fill the lakes of the lower ones. **Clouds** are of white glass, above 0.65 a whole sea of them.
+- **Details**: bridges, **Held Up By** great chains, roots, balloons or a beam of light, **Airships**, rock needles, crystals, hanging leaves, lights, loose rocks, **Turn**.
+- The rock never touches the ground: the islands go up by themselves. Nothing is built above 319.
+
+![Forms, ways of the little islands, shapes of the rock, and what holds them](images/features/floating-island-forms.jpg)
 
 ## Underground City
 
@@ -509,31 +515,36 @@ Repairs a build that already stands. Click two corners round it and tick what it
 
 ## Server Lobby
 
-![The 15 themes](images/features/lobby-themes.png)
+![The 26 themes](images/features/lobby-themes.jpg)
 
-The lobby of a server with one click: a round square with a mosaic, something great in the middle, a portal with its name for every game mode, houses and things of the theme all round, and a giant chest for cosmetics. The status line says where the spawn and every portal are.
+The lobby of a server with one click: a square with a mosaic, something great in the middle, a portal with its name for every game mode, houses and things of the theme all round, and a giant chest for cosmetics. The status line says where the spawn and every portal are.
 
-- **Theme**: 15, from a fairytale kingdom to a neon city. It sets blocks, trees, houses, portals and the middle; each can be changed by itself.
-- **Stands On**: a floating island, the ground, a valley with cliffs or a domed hall. **Size**: 28 to 110 from the middle to the edge.
-- **Portals**: 1 to 12, their **Names** with commas between them. Nine frames, four fillings, one colour or each its own. **Each On An Island Of Its Own** puts them on small islands with bridges.
+- **Theme**: 26. New: Olympus, Atlantis, Space Station, Candy Land, Haunted Manor, Viking Fjord, Wild West, Mushroom Forest, Toy Room, Crystal Cave, Sky Garden. It sets blocks, trees, houses, portals, plan, rock and the middle; each can be changed by itself.
+- **Stands On**: a floating island, the ground, a valley with cliffs, a hall with a dome and tall windows, a **Glass Dome Under Water**, a **Crystal Cave** or a **Space Station**.
+- **Plan**: round square, **Boulevard** (a street with portals on both sides and a great build at its end), half circle, **Round A Lake** with bridges to the middle, **Four Courts**. In a hall, a cave, a dome or in space only the round ones.
+- **Size**: 28 to 200 from the middle to the edge. **Rock Below** and its depth as with the floating islands.
+- **Portals**: 1 to 16, their **Names** with commas between them. 16 frames, four fillings, one colour or each its own. **Each On An Island Of Its Own** puts them on small islands with bridges.
+- **What Is Played Beside Them**: two giant things beside every portal, chosen by its name: a bed for BEDWARS, a football for FOOTBALL, dice for MINIGAMES, a sword in the stone for SURVIVAL. It knows about 40 modes; any other name gets a trophy, a compass, a star and the like.
 - **Round The Square**: how many houses, things of the theme, trees and hills.
 - **For The Server**: cosmetics chests, stands for NPCs and crates, blank boards, a parkour course, light everywhere, an invisible wall.
 
 NPCs, holograms and the way to other servers come from your plugins. The portals hold no real portal blocks, which would send players to the Nether.
 
-### Mountains and great lands
+### Places, plans, mountains and great lands
 
-![Relief and bases](images/features/lobby-relief.png)
+![Places, plans and relief](images/features/lobby-plans.jpg)
 
 **Relief** puts a mountain at the back, all round or here and there, with water coming down its cliffs, or lets the gardens climb in terraces.
 
 ![Great lands behind a lobby](images/features/lobby-lands.png)
 
-**A Great Land Behind It** grows one of the 106 real places and fantasy lands of the Terrain tool out of the back of the lobby. **Fits The Theme** picks one: Mount Fuji for the Cherry Temple, a volcano for the Infernal Court. Its size is 90 to 220 blocks. These lobbies have 1 to 2.4 million blocks.
+**A Great Land Behind It** grows one of the 106 real places and fantasy lands of the Terrain tool out of the back of the lobby. **Fits The Theme** picks one: Mount Fuji for the Cherry Temple, a volcano for the Infernal Court. Its size is 90 to 220 blocks.
 
 ### Middle, portals and letters
 
-![Pieces for the middle and portal frames](images/features/lobby-parts.png)
+With **Giant Thing** in the middle you choose any of the 83 [giant things](Building-Gallery).
+
+![Pieces for the middle and portal frames](images/features/lobby-parts.jpg)
 
 ![The 13 kinds of letters](images/features/letter-fonts.png)
 

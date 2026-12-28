@@ -302,14 +302,20 @@ Um lugar inteiro em dois cliques: um centro, caminhos, tudo que combina ao longo
 
 ## Ilhas flutuantes (Floating Islands)
 
-![Os 17 tipos de ilhas flutuantes](images/features/floating-islands.png)
+![Os 42 presets de ilhas flutuantes](images/features/floating-islands.jpg)
 
-Clique em dois cantos (ou mais) no chão embaixo delas: a partir de 40 x 40 blocos, e 120 ou mais para vila ou construção grande.
+Clique em dois cantos (ou mais) no chão embaixo delas: a partir de 40 x 40 blocos, 120 ou mais para vila e 170 ou mais para castelo.
 
-- **Islands**: 17 presets. **On The Big Island**: só árvores, uma vila, uma cena pronta ou uma construção grande; dá para trocar qual.
-- **Height** (altura), **Size Of The Big One** (tamanho da principal), **Little Islands** (quantas pequenas), **Up And Down** (variação de altura), **Shape Of The Rock** (camadas, colunas, cone, irregular), **Depth**, **Hills**, **Loose Rocks**.
-- **Bridges** (corda ou pedra), **Waterfalls** (cachoeiras) e o comprimento, **Trees**, **Hanging Leaves**, **Glowing Rock**, **Builds On The Little Ones**.
-- **Blocks**: chão, rocha e luzes à sua escolha.
+- **Preset**: 42. Define tudo abaixo: forma, rocha, água, nuvens, árvores, blocos e o que fica em cima.
+- **Big Island** (15 formas): meia-lua de penhascos com lago, montanha, terraços, lago de cratera, arco gigante, quebrada em pedaços, crista, anel, pilares de pedra, caracol, cânion com rio, bloco quadrado de terra, vulcão, ou **As Clicked**: o contorno que você clicou.
+- **Little Islands** (6 jeitos): em volta, **Stairway Up** (escadaria no ar), **Floors Above** (andares que despejam água um no outro), em fila, em círculo, ou **All Alike**, com uma construção em cada.
+- **Rock Below** (11 formatos): camadas, colunas, cone, irregular, lajes, montanhas penduradas, raízes, cristais, basalto, recortada do chão, dentes de pedra.
+- **On The Big Island**: só árvores, uma vila, uma cena pronta, uma construção grande ou uma árvore gigante. A ilha desce e fica mais fina sozinha quando a construção precisa da altura.
+- **Water & Clouds**: **Lakes** (lagos), riachos com pequenas quedas, **Waterfalls** (cachoeiras) em fios com **Spray** (respingo) de vidro; as ilhas altas enchem os lagos das mais baixas. As nuvens são de vidro branco, e acima de 0.65 viram um mar de nuvens.
+- **Details**: pontes, **Held Up By** (presa por correntes gigantes, raízes, balões ou feixe de luz), **Airships** (dirigíveis), agulhas de rocha, cristais, folhas penduradas, luzes, pedras soltas e **Turn** (giro).
+- A rocha nunca encosta no chão: as ilhas sobem sozinhas. Nada é construído acima de 319.
+
+![Formas, jeitos das ilhas pequenas, formatos da rocha e o que as segura](images/features/floating-island-forms.jpg)
 
 ## Cidade subterrânea (Underground City)
 
@@ -510,31 +516,36 @@ Conserta uma construção pronta. Clique em dois cantos em volta e marque o que 
 
 ## Lobby de servidor (Server Lobby)
 
-![Os 15 temas](images/features/lobby-themes.png)
+![Os 26 temas](images/features/lobby-themes.jpg)
 
-Um lobby de servidor com um clique: praça redonda com mosaico, uma peça grande no meio, um portal com nome para cada modo de jogo, casas e objetos do tema em volta e um baú gigante de cosméticos. A linha de status diz onde ficam o spawn e cada portal.
+Um lobby de servidor com um clique: praça com mosaico, uma peça grande no meio, um portal com nome para cada modo de jogo, casas e objetos do tema em volta e um baú gigante de cosméticos. A linha de status diz onde ficam o spawn e cada portal.
 
-- **Theme**: 15, do reino de conto de fadas à cidade neon. Define blocos, árvores, casas, portais e a peça do meio; cada um pode ser trocado separadamente.
-- **Stands On**: ilha flutuante, chão, vale com penhascos ou salão com cúpula. **Size**: de 28 a 110, do meio até a borda.
-- **Portals**: de 1 a 12, com os nomes em **Names** separados por vírgula. Nove molduras, quatro recheios, uma cor só ou uma para cada. **Each On An Island Of Its Own** põe cada um numa ilhota com ponte.
+- **Theme**: 26. Novos: Olimpo, Atlântida, estação espacial, terra dos doces, mansão assombrada, fiorde viking, velho oeste, floresta de cogumelos, quarto de brinquedos, caverna de cristal e jardim no céu. Define blocos, árvores, casas, portais, planta, rocha e a peça do meio; cada um pode ser trocado separadamente.
+- **Stands On**: ilha flutuante, chão, vale com penhascos, salão com cúpula e janelas altas, **Glass Dome Under Water** (cúpula de vidro no fundo do mar), **Crystal Cave** (caverna de cristal) ou **Space Station** (estação espacial).
+- **Plan** (planta): praça redonda, **Boulevard** (rua com portais dos dois lados e uma construção grande no fim), meio círculo, **Round A Lake** (em volta de um lago, com pontes até o meio), **Four Courts** (quatro pátios). No salão, na caverna, na cúpula e no espaço, só as redondas.
+- **Size**: de 28 a 200, do meio até a borda. **Rock Below** e a profundidade, como nas ilhas flutuantes.
+- **Portals**: de 1 a 16, com os nomes em **Names** separados por vírgula. 16 molduras, quatro recheios, uma cor só ou uma para cada. **Each On An Island Of Its Own** põe cada um numa ilhota com ponte.
+- **What Is Played Beside Them**: duas coisas gigantes ao lado de cada portal, escolhidas pelo nome: cama no BEDWARS, bola no FOOTBALL, dados no MINIGAMES, espada na pedra no SURVIVAL. Conhece uns 40 modos; qualquer outro nome recebe troféu, bússola, estrela e afins.
 - **Round The Square**: quantidade de casas, objetos do tema, árvores e morros.
 - **For The Server**: baús de cosméticos, lugares para NPCs e crates, painéis vazios, parkour, luz em tudo e parede invisível.
 
 NPCs, hologramas e a ida para outros servidores vêm dos seus plugins. Os portais não têm blocos de portal de verdade, que mandariam os jogadores para o Nether.
 
-### Montanhas e grandes terrenos
+### Lugares, plantas, montanhas e grandes terrenos
 
-![Relevos e bases](images/features/lobby-relief.png)
+![Lugares, plantas e relevos](images/features/lobby-plans.jpg)
 
 **Relief** põe montanha no fundo, em volta ou espalhada, com cascatas nos paredões, ou faz os jardins subirem em terraços.
 
 ![Grandes terrenos atrás do lobby](images/features/lobby-lands.png)
 
-**A Great Land Behind It** faz um dos 106 lugares reais e fantásticos da ferramenta de terreno crescer atrás do lobby. **Fits The Theme** escolhe sozinho: Monte Fuji no Cherry Temple, vulcão no Infernal Court. O tamanho vai de 90 a 220 blocos. Esses lobbys têm de 1 a 2,4 milhões de blocos.
+**A Great Land Behind It** faz um dos 106 lugares reais e fantásticos da ferramenta de terreno crescer atrás do lobby. **Fits The Theme** escolhe sozinho: Monte Fuji no Cherry Temple, vulcão no Infernal Court. O tamanho vai de 90 a 220 blocos.
 
 ### Meio, portais e letras
 
-![Peças do meio e molduras de portal](images/features/lobby-parts.png)
+Com **Giant Thing** no meio você escolhe qualquer uma das 83 [coisas gigantes](Galeria-de-Construcoes).
+
+![Peças do meio e molduras de portal](images/features/lobby-parts.jpg)
 
 ![Os 13 tipos de letra](images/features/letter-fonts.png)
 
