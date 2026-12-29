@@ -6,7 +6,7 @@ O que uma revisão do mod inteiro encontrou e o que foi feito. Tudo foi testado 
 
 - **As paredes internas de castelos, palácios e igrejas** vão direto do claro no chão ao escuro no teto, em todo cômodo com 7 blocos de altura ou mais. **As colunas** sempre têm cor diferente da parede: quartzo, dark oak ou deepslate. O lado de fora não muda. Desligue em **Walls Fade To Dark**, ao lado de *Great Halls And Corridors*.
 - **Walls Fade Outside**, em *Blocks* de castelos, muralhas e igrejas, faz o mesmo nas paredes externas. Começa desligado.
-- **Sem grama em chão queimado:** na *Fallen Star Crater* e em outros 7 terrenos, grama, samambaias, flores e arbustos nasciam em rocha nua, cristal, vidro ou gelo.
+- **Sem grama em chão queimado:** na *Fallen Star Crater* e em outros 9 terrenos, grama, samambaias, flores e arbustos nasciam em rocha nua, cristal, vidro ou gelo.
 
 ![Salões com paredes do claro ao escuro](images/features/inner-walls.jpg)
 
