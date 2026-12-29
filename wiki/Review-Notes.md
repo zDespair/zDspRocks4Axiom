@@ -2,6 +2,14 @@
 
 What a look through the whole mod found, and what was done about it. Everything was tested outside the game: about 1,270 building presets, 410 area presets, trees, terrain, paths, rocks, cloth and loft, most of them also with random values in the options.
 
+## 3.91.0
+
+- **Walls inside castles, palaces and churches** go straight from light over the floor to dark under the ceiling in every room 7 blocks high or more. **Columns** always have another colour than the wall: quartz, dark oak or deepslate. The outside of the build does not change. Off with **Walls Fade To Dark**, beside *Great Halls And Corridors*.
+- **Walls Fade Outside**, under *Blocks* of castles, high walls and churches, does the same for the outer walls. It is off at the start.
+- **No grass on burnt ground:** in the *Fallen Star Crater* and 7 other lands, grass, ferns, flowers and bushes grew on bare rock, crystals, glass or ice.
+
+![Halls with walls from light to dark](images/features/inner-walls.jpg)
+
 ## 3.90.0
 
 - New tool **[Schematics](Schematics)**: opens schematics of any Minecraft version, replaces blocks that are missing, and saves files for older versions.

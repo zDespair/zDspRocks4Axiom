@@ -2,6 +2,14 @@
 
 O que uma revisão do mod inteiro encontrou e o que foi feito. Tudo foi testado fora do jogo: cerca de 1.270 predefinições de construções, 410 de áreas, árvores, terrenos, caminhos, rochas, tecidos e loft, a maioria também com valores aleatórios nas opções.
 
+## 3.91.0
+
+- **As paredes internas de castelos, palácios e igrejas** vão direto do claro no chão ao escuro no teto, em todo cômodo com 7 blocos de altura ou mais. **As colunas** sempre têm cor diferente da parede: quartzo, dark oak ou deepslate. O lado de fora não muda. Desligue em **Walls Fade To Dark**, ao lado de *Great Halls And Corridors*.
+- **Walls Fade Outside**, em *Blocks* de castelos, muralhas e igrejas, faz o mesmo nas paredes externas. Começa desligado.
+- **Sem grama em chão queimado:** na *Fallen Star Crater* e em outros 7 terrenos, grama, samambaias, flores e arbustos nasciam em rocha nua, cristal, vidro ou gelo.
+
+![Salões com paredes do claro ao escuro](images/features/inner-walls.jpg)
+
 ## 3.90.0
 
 - Nova ferramenta **[Schematics](Conversor-de-Schematics)**: abre schematics de qualquer versão do Minecraft, troca os blocos que faltam e salva arquivos para versões antigas.
