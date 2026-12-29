@@ -2,6 +2,17 @@
 
 O que uma revisão do mod inteiro encontrou e o que foi feito. Tudo foi testado fora do jogo: cerca de 1.270 predefinições de construções, 410 de áreas, árvores, terrenos, caminhos, rochas, tecidos e loft, a maioria também com valores aleatórios nas opções.
 
+## 3.89.0
+
+- **A porta do castelo agora fica no alto da escada,** e é bem maior: portão principal, pátio, uma escada larga, portal, corredor e trono ficam numa linha só. Funciona nas quatro cidadelas com todas as sementes testadas.
+- **Portas das catedrais:** a porta do meio tinha uns 5 blocos de altura, sob um arco tapado. Agora tem 27 de altura por 11 de largura, a nave ficou mais alta para combinar, a rosácea cresceu e a nave ganhou piso. Todos os portais grandes (igrejas, salões, torres) também têm portas altas.
+- **Escadas de mão que não levavam a nada:** contadas em 892 construções com cômodos. Antes, 2.126 de 16.784 acabavam num telhado ou começavam no ar; agora são 26 de umas 2.200. A maioria das antigas nem precisava existir: levava a vãos sob o telhado.
+- **Escadas:** espaço para virar antes do primeiro e depois do último degrau, nada por cima e nenhum móvel no caminho. As escadas em volta das torres de relógio têm patamares na altura certa e terminam num piso.
+- **Buracos em cima de portas** são fechados com a parede do lado.
+- **Submarines** voltou a ter imagem na lista.
+
+![Portões, escadas e portas de três cidadelas e uma catedral](images/features/castle-doors.jpg)
+
 ## 3.88.0
 
 - **Todas as letras olhadas uma a uma,** e refeitas onde estavam difíceis de ler. Antes eram desenhos pequenos de pontos; agora 34 fontes de verdade são encaixadas nos blocos com escadas, lajes, alçapões e postes, em qualquer altura.

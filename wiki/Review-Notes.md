@@ -2,6 +2,17 @@
 
 What a look through the whole mod found, and what was done about it. Everything was tested outside the game: about 1,270 building presets, 410 area presets, trees, terrain, paths, rocks, cloth and loft, most of them also with random values in the options.
 
+## 3.89.0
+
+- **The door of the castle stands at the top of the stairs now,** and is far bigger: great gate, court, one broad stair, portal, corridor and throne lie in one line. It works in all four citadels with any seed that was tried.
+- **Cathedral doors:** the middle door was about 5 blocks high under a filled arch. It is 27 high and 11 wide now, the nave is higher to go with it, the rose window is bigger, and the nave has a floor. All big portals (churches, halls, towers) have tall doors too.
+- **Ladders that led nowhere:** counted in 892 builds with rooms inside. Before, 2,126 of 16,784 ladders ended at a roof or began in the air; now it is 26 of about 2,200. Most of the old ones were not needed at all: they led into cracks under roofs.
+- **Stairs:** room to turn before the first and behind the last step, nothing over them, and no furniture in their way. The winding stairs of the clock towers have landings at the right height and end on a floor.
+- **Holes over doors** are closed with the wall beside them.
+- **Submarines** have their picture in the list again.
+
+![Gates, stairs and doors of three citadels and a cathedral](images/features/castle-doors.jpg)
+
 ## 3.88.0
 
 - **All letters looked at one by one,** and made anew where they were hard to read. Before, letters were a few small drawings of dots; now 34 real typefaces are fitted to the blocks with stairs, slabs, trapdoors and posts, at any height.
