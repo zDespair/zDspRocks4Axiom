@@ -2,6 +2,11 @@
 
 What a look through the whole mod found, and what was done about it. Everything was tested outside the game: about 1,270 building presets, 410 area presets, trees, terrain, paths, rocks, cloth and loft, most of them also with random values in the options.
 
+## 3.92.1
+
+- **The entrance hall has a ceiling.** In fortresses and gothic castles the way through the great gate could end in a gap between the gate house and the castle: open to the sky, without a floor in places, and before a bare wall. That gap is now a hall with walls, floor and vault, and a lesser gate leads on into the first real room. Yards that are meant to lie under the open sky stay open.
+- **Small rooms at the foot of a hollow tower** get a ceiling at a height that suits them, away from windows.
+
 ## 3.92.0
 
 - **Seats stay free:** nothing hangs or stands in the two blocks over a chair any more. The mirrors of the ballroom were glass panes over the benches; now they are framed and flat on the wall, with the benches between them.

@@ -2,6 +2,11 @@
 
 O que uma revisão do mod inteiro encontrou e o que foi feito. Tudo foi testado fora do jogo: cerca de 1.270 predefinições de construções, 410 de áreas, árvores, terrenos, caminhos, rochas, tecidos e loft, a maioria também com valores aleatórios nas opções.
 
+## 3.92.1
+
+- **O hall de entrada tem teto.** Em fortalezas e castelos góticos, a passagem do portão grande podia acabar num vão entre a casa do portão e o castelo: a céu aberto, sem chão em alguns pontos e de frente para uma parede lisa. Esse vão agora é um hall com paredes, chão e abóbada, e um portão menor leva ao primeiro cômodo de verdade. Os pátios que são mesmo a céu aberto continuam abertos.
+- **Cômodos pequenos na base de uma torre oca** ganham teto numa altura que combina com eles, longe das janelas.
+
 ## 3.92.0
 
 - **Assentos livres:** nada mais fica pendurado ou parado nos dois blocos acima de uma cadeira. Os espelhos do salão de baile eram glass panes em cima dos bancos; agora têm moldura e ficam rentes à parede, com os bancos entre eles.
