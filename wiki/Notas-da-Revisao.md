@@ -2,6 +2,14 @@
 
 O que uma revisão do mod inteiro encontrou e o que foi feito. Tudo foi testado fora do jogo: cerca de 1.270 predefinições de construções, 410 de áreas, árvores, terrenos, caminhos, rochas, tecidos e loft, a maioria também com valores aleatórios nas opções.
 
+## 3.95.0
+
+- **Rio pela vila**, com pontes e casas nas duas margens; também em City Blocks e Theme Park, no mod e no World Studio.
+- **World Studio: pincel para as towns.** Pinte a vila em qualquer forma, e depois aumente ou corte. O chão só é nivelado embaixo do que foi pintado.
+- **Vilas grandes saem mais rápido:** o calçamento olhava todas as ruas para cada coluna. Os blocos são os mesmos.
+- **Vilas pintadas ganham ruas em cada curva.** No World Studio, ruas e rios um pouco abaixo do terreno voltaram a aparecer no mapa.
+- O caminho de uma casa não atravessa mais a água até uma rua da outra margem.
+
 ## 3.94.0
 
 - **Main Street Runs To:** vilas, quarteirões e o parque de diversão podem ser virados para um lado do mundo.

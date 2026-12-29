@@ -21,12 +21,17 @@ It uses the same biomes, landscapes, trees, towns and buildings as the mod. The 
 | 4 | **Smooth** | Takes away bumps. |
 | 5 | **Flatten** | Brings the land to the height where you started. |
 | 6 | **River** | Draw a line. The water runs to the lower end and cuts its own valley. **Let Them Find Their Way** adds rivers by itself. |
-| 7 | **Town** | Draw a rectangle: towns, high-rise cities, harbors, gardens, tree villages, floating islands and more of the [Area Builder](Area-Builder). |
+| 7 | **Town** | Draw a rectangle, or paint any shape with a brush: towns, high-rise cities, harbors, gardens, tree villages, floating islands and more of the [Area Builder](Area-Builder). |
 | 8 | **Build** | One click sets a castle, house, tower, ship or any other preset of [Buildings](Buildings). |
 | 9 | **World** | Heights, sea, trees, rain and size of the whole map. |
 
 - **Mouse:** right drag moves the map, the wheel zooms, Ctrl + wheel changes the brush, a right click takes the biome that is there.
 - **In 3D** (Tab) shows the land from the air. Every tool works there too. Right drag looks around, W A S D flies.
+- **Town brush:** set **Draw With** to **Brush** and paint the town. **Brush, Add To The Chosen One** makes it bigger, **Brush, Cut From The Chosen One** takes a part away. For towns, scenes, city blocks, high-rise cities, theme parks, gardens and tree villages.
+- **River in a town:** choose the town and set **River**. Bridges come by themselves.
+
+![Towns painted with the brush, with rivers](images/features/town-brush.jpg)
+
 - **Towns and buildings:** click one to choose it, drag it to move it, Delete removes it. Its options are below the presets.
 - Undo is Ctrl + Z. The map saves itself every minute and a half; the start window offers it again.
 

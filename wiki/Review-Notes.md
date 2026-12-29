@@ -2,6 +2,14 @@
 
 What a look through the whole mod found, and what was done about it. Everything was tested outside the game: about 1,270 building presets, 410 area presets, trees, terrain, paths, rocks, cloth and loft, most of them also with random values in the options.
 
+## 3.95.0
+
+- **River through a town**, with bridges and houses on both banks; also in City Blocks and Theme Park, in the mod and in World Studio.
+- **World Studio: brush for towns.** Paint a town in any shape, add to it or cut from it later. The ground is levelled only under what is painted.
+- **Big towns are made faster:** the paving looked at every street for every column. The blocks are the same.
+- **Painted towns get streets in every bend.** In World Studio the streets and rivers that lie a little lower than the land are shown on the map again.
+- The path of a house no longer crosses water to a street on the other bank.
+
 ## 3.94.0
 
 - **Main Street Runs To:** towns, city blocks and the theme park can be turned to a side of the world.

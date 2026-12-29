@@ -86,6 +86,7 @@ The villages are built from the newer houses now: storybook and timber manors, l
 
 - **Street Plan**: Blocks (Grid), Rings Round The Square, Winding Lanes, One Main Street or Along The Hillside. **As The Place** picks the one that suits the style: medieval and old European towns grow in rings, mountain and seaside towns follow the slope, Viking and pirate places stand on one street, cities have a grid.
 - **Main Street Runs To**: the side of the world the first and longest street leads to, in eight directions. With rings it is the first gate. In a grid, in City Blocks and in the Theme Park the streets are straight, so it chooses only between north-south and east-west. World Studio has it too, for a town that is chosen on the map.
+- **River**: a Stream, River or Wide River through the town, city blocks or theme park. Streets cross it on bridges, both banks get houses and the square stays dry. **River Runs To** sets its line, **River Banks** gives it green banks with beaches or stone quays.
 - **Poles**: Electric Poles With Lines (some lines also run to the houses), Poles With Flags, **Little Flags Over The Streets** or **Lanterns Over The Streets**: strings that go from pole to pole across the street. Two flag colours of your choice. **As The Place** picks lines for modern places, little flags for old towns and lanterns for Asian ones.
 ![Strings of lanterns and of little flags](images/features/street-strings.png)
 

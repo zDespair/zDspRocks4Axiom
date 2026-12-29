@@ -86,6 +86,7 @@ As vilas agora usam as casas mais novas: casarões de enxaimel, salões viking, 
 
 - **Street Plan**: Blocks (Grid) em grade, Rings Round The Square em anéis, Winding Lanes com ruelas, One Main Street com uma rua só ou Along The Hillside pela encosta. **As The Place** escolhe o que combina: cidades medievais e europeias antigas crescem em anéis, as de montanha e de praia seguem a encosta, as vikings e piratas ficam em uma rua, e cidades grandes usam grade.
 - **Main Street Runs To**: o lado para onde vai a primeira e mais longa rua, em oito direções. Nos anéis é o primeiro portão. Em grade, em City Blocks e no Theme Park as ruas são retas, então só escolhe entre norte-sul e leste-oeste. O World Studio também tem, para uma vila escolhida no mapa.
+- **River**: um riacho (Stream), rio (River) ou rio largo (Wide River) pela vila, pelos quarteirões ou pelo parque de diversão. As ruas passam em pontes, as duas margens ganham casas e a praça fica no seco. **River Runs To** define a linha, **River Banks** escolhe margem verde com praia ou cais de pedra.
 - **Poles**: postes com fios elétricos (alguns fios vão até as casas), postes com bandeiras, **Little Flags Over The Streets** (bandeirinhas) ou **Lanterns Over The Streets** (lanternas): cordões que vão de poste a poste por cima da rua. Dá para escolher as duas cores das bandeiras. **As The Place** usa fios nos lugares modernos, bandeirinhas nas cidades antigas e lanternas nas asiáticas.
 
 ![Cordões de lanternas e de bandeirinhas](images/features/street-strings.png)

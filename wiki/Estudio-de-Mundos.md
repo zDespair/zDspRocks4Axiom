@@ -21,9 +21,14 @@ Ele usa os mesmos biomas, paisagens, árvores, cidades e construções do mod. O
 | 4 | **Smooth** | Tira as ondulações. |
 | 5 | **Flatten** | Deixa o terreno na altura do ponto onde você começou. |
 | 6 | **River** | Desenhe uma linha. A água corre para a ponta mais baixa e abre o próprio vale. **Let Them Find Their Way** cria rios sozinho. |
-| 7 | **Town** | Desenhe um retângulo: cidades, cidades de prédios altos, portos, jardins, vilas nas árvores, ilhas flutuantes e mais coisas do [Construtor de Áreas](Construtor-de-Areas). |
+| 7 | **Town** | Desenhe um retângulo, ou pinte qualquer forma com o pincel: cidades, cidades de prédios altos, portos, jardins, vilas nas árvores, ilhas flutuantes e mais coisas do [Construtor de Áreas](Construtor-de-Areas). |
 | 8 | **Build** | Um clique coloca castelo, casa, torre, navio ou qualquer outro preset de [Construções](Construcoes). |
 | 9 | **World** | Alturas, mar, árvores, chuva e tamanhos do mapa inteiro. |
+
+- **Pincel de town:** ponha **Draw With** em **Brush** e pinte a vila. **Brush, Add To The Chosen One** aumenta, **Brush, Cut From The Chosen One** tira um pedaço. Vale para vilas, cenas, quarteirões, cidades de prédios, parques de diversão, jardins e vilas nas árvores.
+- **Rio na vila:** escolha a vila e ajuste **River**. As pontes aparecem sozinhas.
+
+![Vilas pintadas com o pincel, com rios](images/features/town-brush.jpg)
 
 - **Mouse:** arrastar com o botão direito move o mapa, a roda dá zoom, Ctrl + roda muda o pincel, e um clique direito pega o bioma que está ali.
 - **In 3D** (Tab) mostra o terreno do alto. Todas as ferramentas funcionam ali também. O botão direito olha em volta, W A S D voa.
