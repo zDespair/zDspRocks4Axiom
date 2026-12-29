@@ -2,6 +2,10 @@
 
 O que uma revisão do mod inteiro encontrou e o que foi feito. Tudo foi testado fora do jogo: cerca de 1.270 predefinições de construções, 410 de áreas, árvores, terrenos, caminhos, rochas, tecidos e loft, a maioria também com valores aleatórios nas opções.
 
+## 3.94.0
+
+- **Main Street Runs To:** vilas, quarteirões e o parque de diversão podem ser virados para um lado do mundo.
+
 ## 3.93.0
 
 - **Parque eólico sem grade.** Cinco disposições, oito direções, distância, altura e alturas variadas. Moinhos, cataventos e campos solares das outras cenas também podem ser virados.

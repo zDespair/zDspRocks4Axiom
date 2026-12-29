@@ -2,6 +2,10 @@
 
 What a look through the whole mod found, and what was done about it. Everything was tested outside the game: about 1,270 building presets, 410 area presets, trees, terrain, paths, rocks, cloth and loft, most of them also with random values in the options.
 
+## 3.94.0
+
+- **Main Street Runs To:** towns, city blocks and the theme park can be turned to a side of the world.
+
 ## 3.93.0
 
 - **Wind farms are no grid any more.** Five layouts, eight directions, distance, height and different heights. Windmills, wind pumps and solar fields of other scenes can be turned too.
