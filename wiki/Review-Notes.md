@@ -2,6 +2,13 @@
 
 What a look through the whole mod found, and what was done about it. Everything was tested outside the game: about 1,270 building presets, 410 area presets, trees, terrain, paths, rocks, cloth and loft, most of them also with random values in the options.
 
+## 3.92.0
+
+- **Seats stay free:** nothing hangs or stands in the two blocks over a chair any more. The mirrors of the ballroom were glass panes over the benches; now they are framed and flat on the wall, with the benches between them.
+- **Decoration grows with the hall.** In halls 9 blocks high or more, and more so from 15: chandeliers like cart wheels, tapestries, tall mirrors, landscapes in gilded frames, a fireplace up to 9 wide with a mantelpiece, a throne with a high back and braziers, a second bowl on the fountain, and columns three blocks thick.
+
+![Ballroom, gallery and throne hall](images/features/great-decor.jpg)
+
 ## 3.91.0
 
 - **Walls inside castles, palaces and churches** go straight from light over the floor to dark under the ceiling in every room 7 blocks high or more. **Columns** always have another colour than the wall: quartz, dark oak or deepslate. The outside of the build does not change. Off with **Walls Fade To Dark**, beside *Great Halls And Corridors*.

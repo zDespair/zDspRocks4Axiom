@@ -2,6 +2,13 @@
 
 O que uma revisão do mod inteiro encontrou e o que foi feito. Tudo foi testado fora do jogo: cerca de 1.270 predefinições de construções, 410 de áreas, árvores, terrenos, caminhos, rochas, tecidos e loft, a maioria também com valores aleatórios nas opções.
 
+## 3.92.0
+
+- **Assentos livres:** nada mais fica pendurado ou parado nos dois blocos acima de uma cadeira. Os espelhos do salão de baile eram glass panes em cima dos bancos; agora têm moldura e ficam rentes à parede, com os bancos entre eles.
+- **A decoração cresce com o salão.** Em salões com 9 blocos de altura ou mais, e ainda mais a partir de 15: lustres em roda, tapeçarias, espelhos altos, paisagens em molduras douradas, lareira de até 9 de largura com consolo, trono de encosto alto com braseiros, segunda bacia na fonte e colunas de três blocos de espessura.
+
+![Salão de baile, galeria e sala do trono](images/features/great-decor.jpg)
+
 ## 3.91.0
 
 - **As paredes internas de castelos, palácios e igrejas** vão direto do claro no chão ao escuro no teto, em todo cômodo com 7 blocos de altura ou mais. **As colunas** sempre têm cor diferente da parede: quartzo, dark oak ou deepslate. O lado de fora não muda. Desligue em **Walls Fade To Dark**, ao lado de *Great Halls And Corridors*.
