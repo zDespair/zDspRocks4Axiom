@@ -41,3 +41,5 @@ Sim. **Blocks From**, em **Technical**, no fim de todas as ferramentas, limita c
 Não. As ferramentas sempre colocam cobre waxed, mesmo se você escolher o normal.
 
 **Qual o tamanho máximo?** Não há mais limite fixo. Os controles crescem quando você puxa até o fim, Ctrl+clique digita qualquer número, e a memória dada ao jogo decide o que cabe.
+
+**Um schematic de versão mais nova não abre.** Use a ferramenta [Schematics](Conversor-de-Schematics): os blocos que faltam são trocados por parecidos.

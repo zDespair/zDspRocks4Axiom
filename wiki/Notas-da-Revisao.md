@@ -2,6 +2,11 @@
 
 O que uma revisão do mod inteiro encontrou e o que foi feito. Tudo foi testado fora do jogo: cerca de 1.270 predefinições de construções, 410 de áreas, árvores, terrenos, caminhos, rochas, tecidos e loft, a maioria também com valores aleatórios nas opções.
 
+## 3.90.0
+
+- Nova ferramenta **[Schematics](Conversor-de-Schematics)**: abre schematics de qualquer versão do Minecraft, troca os blocos que faltam e salva arquivos para versões antigas.
+- O *Import Schematic* do próprio Axiom também troca os blocos que faltam, em vez de parar neles.
+
 ## 3.89.0
 
 - **A porta do castelo agora fica no alto da escada,** e é bem maior: portão principal, pátio, uma escada larga, portal, corredor e trono ficam numa linha só. Funciona nas quatro cidadelas com todas as sementes testadas.

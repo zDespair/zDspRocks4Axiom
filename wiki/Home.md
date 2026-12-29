@@ -8,9 +8,9 @@ Ferramentas de construção de mundo para o Axiom em um mod só: rochas, terreno
 
 ## The tool bar / A barra de ferramentas
 
-![The ten tools](images/features/toolbar.png)
+![The eleven tools](images/features/toolbar.png)
 
-First row / primeira linha: **Terrain**, **Biome Land**, **Rivers & Paths**, **Rocks**, **Trees**. Second row / segunda linha: **Buildings**, **Vehicles, Ships & Bridges**, **Area Builder**, **Cloth**, **Loft**.
+First row / primeira linha: **Terrain**, **Biome Land**, **Rivers & Paths**, **Rocks**, **Trees**. Second row / segunda linha: **Buildings**, **Vehicles, Ships & Bridges**, **Area Builder**, **Cloth**, **Loft**. Then / depois: **Schematics** ([English](Schematics) · [Português](Conversor-de-Schematics)).
 
 ## Choose your language / Escolha o idioma
 

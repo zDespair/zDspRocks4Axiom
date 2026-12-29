@@ -41,3 +41,5 @@ Yes. **Blocks From**, under **Technical** at the end of every tool, limits colou
 No. Every tool always places waxed copper, even if you pick the normal one.
 
 **How big can it be?** There is no fixed limit any more. Sliders grow when you pull them to the end, Ctrl+click types any number, and the memory given to the game decides what fits.
+
+**A schematic from a newer version does not open.** Use the [Schematics](Schematics) tool: missing blocks are replaced by similar ones.

@@ -2,6 +2,11 @@
 
 What a look through the whole mod found, and what was done about it. Everything was tested outside the game: about 1,270 building presets, 410 area presets, trees, terrain, paths, rocks, cloth and loft, most of them also with random values in the options.
 
+## 3.90.0
+
+- New tool **[Schematics](Schematics)**: opens schematics of any Minecraft version, replaces blocks that are missing, and saves files for older versions.
+- Axiom's own *Import Schematic* replaces missing blocks too, instead of stopping at them.
+
 ## 3.89.0
 
 - **The door of the castle stands at the top of the stairs now,** and is far bigger: great gate, court, one broad stair, portal, corridor and throne lie in one line. It works in all four citadels with any seed that was tried.
