@@ -4,6 +4,7 @@ O que uma revisão do mod inteiro encontrou e o que foi feito. Tudo foi testado 
 
 ## 3.92.1
 
+- **[Estúdio de Mundos](Estudio-de-Mundos)**, um programa fora do Minecraft para mapas de 8.192 x 8.192 blocos e maiores, com os biomas, cidades e construções do mod.
 - **O hall de entrada tem teto.** Em fortalezas e castelos góticos, a passagem do portão grande podia acabar num vão entre a casa do portão e o castelo: a céu aberto, sem chão em alguns pontos e de frente para uma parede lisa. Esse vão agora é um hall com paredes, chão e abóbada, e um portão menor leva ao primeiro cômodo de verdade. Os pátios que são mesmo a céu aberto continuam abertos.
 - **Cômodos pequenos na base de uma torre oca** ganham teto numa altura que combina com eles, longe das janelas.
 

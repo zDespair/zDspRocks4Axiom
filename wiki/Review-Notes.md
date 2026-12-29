@@ -4,6 +4,7 @@ What a look through the whole mod found, and what was done about it. Everything 
 
 ## 3.92.1
 
+- **[World Studio](World-Studio)**, a program outside Minecraft for maps of 8,192 x 8,192 blocks and more, with the biomes, towns and buildings of the mod.
 - **The entrance hall has a ceiling.** In fortresses and gothic castles the way through the great gate could end in a gap between the gate house and the castle: open to the sky, without a floor in places, and before a bare wall. That gap is now a hall with walls, floor and vault, and a lesser gate leads on into the first real room. Yards that are meant to lie under the open sky stay open.
 - **Small rooms at the foot of a hollow tower** get a ceiling at a height that suits them, away from windows.
 
