@@ -298,7 +298,11 @@ Um lugar inteiro em dois cliques: um centro, caminhos, tudo que combina ao longo
 - **Old Trees**: o que fazer com as árvores que já estão ali.
 - **Colours And Blocks**: madeira, duas cores de tecido, blocos dos caminhos e do chão.
 
-**Wind Farm Fields** cobre o terreno com plantações, celeiros e fileiras de turbinas grandes, todas viradas para o mesmo vento. **Energy Park** liga por ruas uma subestação, campos solares, baterias, um reator e mais.
+**Wind Farm Fields** cobre o terreno com plantações, celeiros e turbinas grandes, todas viradas para o mesmo vento. Em **Wind Turbines** você escolhe a disposição em **Layout** (Scattered, Loose Rows, Curved Lines, On The High Ground, Straight Rows), o lado para onde olham, a distância, a altura e o quanto as alturas variam. As outras cenas com moinhos, cataventos ou campos solares também têm a opção do lado. **Energy Park** liga por ruas uma subestação, campos solares, baterias, um reator e mais.
+
+**Qualquer forma, não só retângulo.** Ponha **Fill** em **Brush** e pinte o lugar no chão: pode fazer curvas, ter buracos e várias partes, e os caminhos seguem cada curva. Ou fique em **Corners** e ponha **Edge** em **Round** ou **Natural**. Vale para Ready Scene, Village / Town, City Blocks, High-Rise City, Theme Park, Garden / Square e Tree Village.
+
+![Um parque eólico e uma feira pintados com o pincel](images/features/scene-brush.jpg)
 
 ## Ilhas flutuantes (Floating Islands)
 

@@ -2,6 +2,12 @@
 
 What a look through the whole mod found, and what was done about it. Everything was tested outside the game: about 1,270 building presets, 410 area presets, trees, terrain, paths, rocks, cloth and loft, most of them also with random values in the options.
 
+## 3.93.0
+
+- **Wind farms are no grid any more.** Five layouts, eight directions, distance, height and different heights. Windmills, wind pumps and solar fields of other scenes can be turned too.
+- **Brush for scenes, towns, city blocks, high-rise cities, theme parks, gardens and tree villages.** The paths of a theme park stay inside of what was painted.
+- **Edge: Round or Natural** for the same places when they are clicked by corners. World Studio has both, too.
+
 ## 3.92.1
 
 - **[World Studio](World-Studio)**, a program outside Minecraft for maps of 8,192 x 8,192 blocks and more, with the biomes, towns and buildings of the mod.

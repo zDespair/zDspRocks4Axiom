@@ -2,6 +2,12 @@
 
 O que uma revisão do mod inteiro encontrou e o que foi feito. Tudo foi testado fora do jogo: cerca de 1.270 predefinições de construções, 410 de áreas, árvores, terrenos, caminhos, rochas, tecidos e loft, a maioria também com valores aleatórios nas opções.
 
+## 3.93.0
+
+- **Parque eólico sem grade.** Cinco disposições, oito direções, distância, altura e alturas variadas. Moinhos, cataventos e campos solares das outras cenas também podem ser virados.
+- **Pincel para cenas, vilas, quarteirões, cidades de prédios, parques de diversão, jardins e vilas nas árvores.** Os caminhos do parque de diversão ficam dentro do que foi pintado.
+- **Edge: Round ou Natural** para os mesmos lugares quando são clicados por cantos. O World Studio também tem.
+
 ## 3.92.1
 
 - **[Estúdio de Mundos](Estudio-de-Mundos)**, um programa fora do Minecraft para mapas de 8.192 x 8.192 blocos e maiores, com os biomas, cidades e construções do mod.

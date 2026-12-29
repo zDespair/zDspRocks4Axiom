@@ -297,7 +297,11 @@ A whole place in two clicks: a middle, ways, everything that belongs there along
 - **Old Trees**: what happens to trees that already grow there.
 - **Colours And Blocks**: wood, two cloth colours, the blocks of the ways and of the ground.
 
-**Wind Farm Fields** covers the land with crops, barns and rows of great wind turbines that all face the same wind. **Energy Park** joins a substation, solar fields, batteries, a reactor and more by roads.
+**Wind Farm Fields** covers the land with crops, barns and great wind turbines that all face the same wind. Under **Wind Turbines** you choose their **Layout** (Scattered, Loose Rows, Curved Lines, On The High Ground, Straight Rows), the side they face, their distance, their height and how much the heights differ. Other scenes with windmills, wind pumps or solar fields have the side as well. **Energy Park** joins a substation, solar fields, batteries, a reactor and more by roads.
+
+**Any shape, not only a rectangle.** Set **Fill** to **Brush** and paint the place on the ground: it may wind, have holes and consist of several parts, and the ways follow every bend. Or keep **Corners** and set **Edge** to **Round** or **Natural**. This works for Ready Scene, Village / Town, City Blocks, High-Rise City, Theme Park, Garden / Square and Tree Village.
+
+![A wind farm and a fair painted with the brush](images/features/scene-brush.jpg)
 
 ## Floating Islands
 
